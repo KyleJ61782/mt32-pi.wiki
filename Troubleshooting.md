@@ -15,14 +15,14 @@ We'll prepare a Linux environment on the Raspberry Pi running [Munt](https://git
    ```
 3. We need to install some prerequisites for compiling Munt from source. Issue the following command in the terminal:
    ```
-   $ sudo apt-get install git cmake libasound2-dev libglib2.0-dev libpulse-dev qt5-default qtbase5-dev qtmultimedia5-dev
+   $ sudo apt-get install git cmake libasound2-dev libglib2.0-dev libpulse-dev portaudio19-dev qt5-default qtbase5-dev qtmultimedia5-dev
    ```
 4. Check out the latest Munt source code and compile it:
    ```
    $ git clone https://github.com/munt/munt.git
    $ cd munt
    $ mkdir build && cd build
-   $ cmake ..
+   $ cmake .. -DCMAKE_BUILD_TYPE=Release
    $ cmake --build .
    ```
 5. If compilation was successful, you can now start Munt by running `./mt32emu_qt/mt32emu-qt` from inside the `build` directory, or double-clicking it from a file explorer.
