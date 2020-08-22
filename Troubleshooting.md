@@ -26,7 +26,7 @@ We'll prepare a Linux environment on the Raspberry Pi running [Munt](https://git
    $ cmake --build .
    $ sudo make install
    ```
-5. If compilation was successful, you can now start Munt by running `./mt32emu_qt/mt32emu-qt` from inside the `build` directory, or double-clicking it from a file explorer.
+5. If compilation was successful, you can now start Munt by running `mt32emu-qt`.
 6. Copy your `MT32_CONTROL.ROM` and `MT32_PCM.ROM` files somewhere convenient, and use the *Options -> ROM Configuration* menu to locate and enable them.
 
 ### Setting up and testing a GPIO MIDI interface
