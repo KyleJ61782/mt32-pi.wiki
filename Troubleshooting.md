@@ -1,5 +1,3 @@
-# Troubleshooting
-
 On this page we'll provide some troubleshooting tips to help you try and find the cause of any problems when using `mt32-pi`. This helps us if it can prevent the need to open an issue unnecessarily, or it might help us understand your issue better if you have tried some of the procedures here.
 
 One of the most basic tests is to ensure that all of your hardware is working properly outside of `mt32-pi` by testing it under Linux. If similar unexpected behaviour is experienced under Linux, then the issue is most likely **not** with `mt32-pi`, and you will need to correct any hardware problems or replace faulty components.
