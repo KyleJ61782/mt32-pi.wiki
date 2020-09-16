@@ -1,0 +1,21 @@
+USB MIDI interfaces are commonly used to send and receive MIDI data from a modern PC. You can also use a USB MIDI interface to receive data on `mt32-pi`.
+
+## Cheap/generic USB interfaces
+
+[<img width="280rem" align="right" src="images/generic_usb_midi.jpg">](images/generic_usb_midi.jpg)
+
+If you are looking to purchase a USB MIDI interface, it is **strongly recommended** that you avoid no-name cheap interfaces. Don't be tempted by their cheap price. The device pictured on the right is still widely available from online sellers, and is particularly notorious for its poor quality.
+
+These devices are well known to corrupt System Exclusive data or just not function at all because of crucial missing components [[1](http://www.arvydas.co.uk/2013/07/cheap-usb-midi-cable-some-self-assembly-may-be-required/), [2](https://karusisemus.wordpress.com/2017/01/02/cheap-usb-midi-cable-how-to-modify-it/), [3](http://www.fm-alive.com/Pages/DXMidi.aspx)]. A quick Google search for "Chinese MIDI interface" will reveal several accounts of these devices behaving unreliably.
+
+Some of these devices will appear to work just fine for sending simple Note On/Off commands or Control Change messages, which are only two or three bytes long. The problems occur when longer messages such as SysEx are transmitted.
+
+The reason behind this seems to be that these devices declare that they can support packet sizes of over 4 bytes, but don't actually work with large packets. Operating systems/drivers that are unaware of this (e.g. Windows) will attempt to send large packets, and they will be corrupted in transit by the MIDI interface, which results in the connected MIDI device receiving garbage.
+
+### Workarounds
+
+The Linux USB MIDI driver has a list of USB Vendor/Product IDs that are known to suffer from this problem, and implements a workaround/quirk for them [[1](https://github.com/torvalds/linux/blob/master/sound/usb/midi.c#L1394), [2](https://lists.debian.org/debian-kernel/2011/05/msg00119.html)].
+
+If your only option is one of these devices, try using a Linux computer to send data using your cheap MIDI interface. A user in [issue #25](../issues/25) reported successfully being able to send SysEx data after connecting their cheap interface to a Linux machine, confirming that the quirk works.
+
+Otherwise, consider purchasing a MIDI interface from a trusted manufacturer.
