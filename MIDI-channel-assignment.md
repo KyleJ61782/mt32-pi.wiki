@@ -75,7 +75,7 @@ If the MT-32 is powered off, the channels revert back to the standard assignment
 
 As of version 0.6.0, `mt32-pi` allows you to change the default channel assignment used on startup - see the `midi_channels` option in the config file.
 
-As an alternative, you can use a PC to send the emulated MT-32 a special SysEx command to reassign the channels.
+As an alternative, you can use a PC to send the emulated MT-32 a special SysEx command to reassign the channels at runtime.
 
 ### Using a SysEx tool that can send .SYX files
 
