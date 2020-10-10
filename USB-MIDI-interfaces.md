@@ -1,5 +1,18 @@
 USB MIDI interfaces are commonly used to send and receive MIDI data from a modern PC. You can also use a USB MIDI interface to receive data on `mt32-pi`.
 
+## Compatibility
+
+If you're shopping for a USB MIDI interface, the following devices have been confirmed as working properly by our testers. Feel free to contribute test results with your own MIDI interfaces and we can list known working ones!
+ 
+| Manufacturer | Device                                                           | Send | Receive | Comments                                               |
+|--------------|------------------------------------------------------------------|------|---------|--------------------------------------------------------|
+| M-Audio      | [MIDISport 1x1](https://m-audio.com/products/view/midisport-1x1) | ✔    | ✔       | 1 in, 1 out; female DIN sockets. Tested by @nswaldman. |
+| M-Audio      | [Uno](https://m-audio.com/products/view/uno)                     | ✔    | ✔       | 1 in, 1 out; male DIN plugs. Tested by @dwhinham.      |
+| Roland       | [UM-1EX](https://www.roland.com/global/products/um-1ex/)         | ✔    | ❓       | 1 in, 1 out; male DIN plugs. Tested by @Higgy69.       |
+| Roland       | [UM-ONE mk2](https://www.roland.com/global/products/um-one_mk2/) | ✔    | ✔       | 1 in, 1 out; male DIN plugs. Tested by @nswaldman.     |
+
+> ⚠️ **Note:** The **Send** column indicates that the device has been tested for **sending** data to `mt32-pi` (i.e. the USB connection is made with a PC or other device). The **Receive** column indicates that the device has been tested for **receiving** data (the USB connection is with the Raspberry Pi).
+
 ## Cheap/generic USB interfaces
 
 [<img width="280rem" align="right" src="images/generic_usb_midi.jpg">](images/generic_usb_midi.jpg)
