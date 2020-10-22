@@ -2,7 +2,7 @@ Some vintage computers (e.g. old laptops, "thin client" machines) lack a game po
 
 Fortunately, many of these machines feature the venerable serial port (aka. RS-232 port, or COM port). With appropriate driver software and hardware interfacing, you can use the serial port to get MIDI out of the machine and into `mt32-pi`.
 
-The catch is that the receiving equipment must be able to handle PC baud rates. MIDI uses a baud rate of 31250bps, which is not a standard PC baud rate. The closest baud rate is 38400, and most synthesizers with a "PC" connection such as the Roland SC-55MkII or SC55-ST will use this baud rate.
+The catch is that the receiving equipment must be able to handle PC baud rates. MIDI uses a baud rate of 31250bps, which is not a standard PC baud rate. The closest standard PC baud rate is 38400bps, and most synthesizers with a "PC" connection such as the Roland SC-55MkII or SC55-ST will use this baud rate.
 
 `mt32-pi` supports a wide range of baud rates, which can be configured with the `gpio_baud_rate` option in the configuration file.
 
