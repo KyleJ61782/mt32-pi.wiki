@@ -23,7 +23,7 @@ Connect the module as follows:
 | RXD           | 10 (UART RXD)               |
 | TXD           | 8 (UART TXD) - not required |
 
-You can now connect the module to the host computer's serial port. It may be convenient to use a serial port extension cable, or maybe even a null modem cable between the PC and the module, but you will need to ensure that that cable genders are correct and that the RXD/TXD signals are going to the right places.
+You can now connect the module to the host computer's serial port. It may be convenient to use a serial port extension cable, or maybe even a null modem cable between the PC and the module, but you will need to ensure that the cable connector genders are correct and that the RXD/TXD signals are going to the right places.
 
 ## Serial port MIDI under MS-DOS with SoftMPU
 
