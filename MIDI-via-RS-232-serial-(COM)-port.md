@@ -1,6 +1,6 @@
 Some vintage computers (e.g. old laptops, "thin client" machines) lack a game port or any sort of way to give the machine an MPU-401-like interface for connecting MIDI hardware the usual way.
 
-Fortunately, many of these machines feature the venerable serial port (aka. RS-232 port, or COM port). With an appropriate driver, you can use the serial port to get MIDI out of the machine.
+Fortunately, many of these machines feature the venerable serial port (aka. RS-232 port, or COM port). With appropriate driver software and hardware interfacing, you can use the serial port to get MIDI out of the machine and into `mt32-pi`.
 
 The catch is that the receiving equipment must be able to handle PC baud rates. MIDI uses a baud rate of 31250bps, which is not a standard PC baud rate. The closest baud rate is 38400, and most synthesizers with a "PC" connection such as the Roland SC-55MkII or SC55-ST will use this baud rate.
 
