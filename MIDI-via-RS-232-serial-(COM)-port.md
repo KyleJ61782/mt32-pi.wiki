@@ -1,0 +1,36 @@
+Some vintage computers (e.g. old laptops, "thin client" machines) lack a game port or any sort of way to give the machine an MPU-401-like interface for connecting MIDI hardware the usual way.
+
+Fortunately, many of these machines feature the venerable serial port (aka. RS-232 port, or COM port). With an appropriate driver, you can use the serial port to get MIDI out of the machine.
+
+The catch is that the receiving equipment must be able to handle PC baud rates. MIDI uses a baud rate of 31250bps, which is not a standard PC baud rate. The closest baud rate is 38400, and most synthesizers with a "PC" connection such as the Roland SC-55MkII or SC55-ST will use this baud rate.
+
+`mt32-pi` supports a wide range of baud rates, which can be configured with the `gpio_baud_rate` option in the configuration file.
+
+## Interfacing with the Raspberry Pi
+
+RS-232 ports use signalling voltages that are **dangerous to the Raspberry Pi**! In order to safely connect a Raspberry Pi to a PC's serial port, you must use an appropriate level shifter to convert the signals to appropriate levels.
+
+One example is a simple module based on the MAX3232 chip - search for an "RS-232 to TTL converter". These are available very cheaply from various online suppliers.
+
+Connect the module as follows:
+
+| Converter pin | Raspberry Pi pin            |
+|---------------|-----------------------------|
+| VCC           | 1 (3.3V)                    |
+| GND           | 6 (GND)                     |
+| RXD           | 10 (UART RXD)               |
+| TXD           | 8 (UART TXD) - not required |
+
+You can now connect a [null modem cable](https://en.wikipedia.org/wiki/Null_modem) between the Raspberry Pi and the host computer's serial port.
+
+## Serial port MIDI under MS-DOS with SoftMPU
+
+[SoftMPU](http://bjt42.github.io/softmpu/) is a clever piece of software for MS-DOS that emulates an "intelligent-mode" MPU-401 interface, which solves the problem of older games failing to work properly with later "non-intelligent" interfaces found on Sound Blaster cards and similar.
+
+One of its features is to allow MIDI output via the serial port instead of the game port. To use this feature with `mt32-pi`:
+
+1. Set the `gpio_baud_rate` option in the configuration file to **38400**.
+2. Connect a null modem cable between the host computer and the Raspberry Pi and power it on.
+3. Install SoftMPU onto the MS-DOS machine and start it with `SOFTMPU.EXE /MPU:330 /OUTPUT:COM1`.
+   - If your machine has multiple COM ports, you may need to change the output switch to `COM2` or another value.
+4. Start your game. You should see the status LED on the Raspberry Pi blinking to indicate MIDI reception, and hear MIDI being played from `mt32-pi`.
