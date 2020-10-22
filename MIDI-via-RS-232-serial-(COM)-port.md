@@ -10,7 +10,7 @@ The catch is that the receiving equipment must be able to handle PC baud rates. 
 
 [<img width="280rem" align="right" src="images/max3232_module.jpg">](images/max3232_module.jpg)
 
-RS-232 ports use signalling voltages that are **dangerous to the Raspberry Pi**! In order to safely connect a Raspberry Pi to a PC's serial port, you must use an appropriate level shifter to convert the signals to appropriate levels.
+RS-232 ports use signalling voltages that are **dangerous to the Raspberry Pi!** In order to safely connect a Raspberry Pi to a PC's serial port, you must use an appropriate level shifter to convert the signals to appropriate levels.
 
 One example is a simple module based on the MAX3232 chip - search for "MAX3232" or "RS-232 to TTL converter". These are available very cheaply from various online suppliers.
 
