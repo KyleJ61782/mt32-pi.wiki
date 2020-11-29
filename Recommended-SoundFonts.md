@@ -1,0 +1,37 @@
+On this page you can find a collection of SoundFonts recommended for use with `mt32-pi`.
+
+Feel free to edit this page to help other users find good SoundFonts!
+
+## High-quality SoundFonts
+
+These SoundFonts don't necessarily try to mimic any particular synthesizer, but instead provide a high-quality General MIDI compatible bank with their own unique style.
+
+- [32MbGMStereo by NTONYX](http://ntonyx.com/sf_f.htm)
+- [Arachno SoundFont by Arachnosoft](http://www.arachnosoft.com/main/soundfont.php)
+- [Chorium openwrld](https://www.pistonsoft.com/soundfonts.html)
+- [Crisis General MIDI by Christophe Maricourt](http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php)
+- [GeneralUser GS by S. Christian Collins](http://schristiancollins.com/generaluser.php) - included with `mt32-pi`.
+- [SGM by Shan](https://archive.org/details/SGM-V2.01)
+- [Timbres of Heaven by Don Allen](http://midkar.com/soundfonts)
+
+## Roland SC-55/Sound Canvas
+
+The [SC-55](https://en.wikipedia.org/wiki/Roland_SC-55) was the first in the Sound Canvas family of synthesizers from Roland Corporation, released in 1991. It is famous for being the first General MIDI compliant synthesizer to become available, and due to its widespread adoption, is often considered the "de facto" implementation of General MIDI. Many pieces of GM music were composed using the SC-55, and so listening to them on this synthesizer means that you are hearing them as the composer intended.
+
+A nice overview of the Sound Canvas can be found at [ctrl.alt.rees' website](https://ctrl-alt-rees.com/2020-01-22-all-about-the-roland-sound-canvas-sc88-sc55.html).
+
+There are some SoundFonts that attempt to recreate the sound of the Sound Canvas with varying levels of accuracy/quality:
+
+- [SC-55 by EmperorGrieferus](https://archive.org/details/SC55EmperorGrieferus)
+- [SC-55 by Patch93](https://musical-artifacts.com/artifacts/1228)
+- ["Default Windows MIDI SoundFont"](https://musical-artifacts.com/artifacts/713) - Sound Canvas sounds converted from the Microsoft/Roland synthesizer included with Windows.
+
+## E-mu Systems/Creative Labs and Ensoniq
+
+Being the creators of the SoundFont standard, E-mu Systems and Creative Labs offered some of their own SoundFonts which came bundled as part of the driver software for the Sound Blaster series of PC sound cards. If you ever owned a Sound Blaster AWE32, AWE64, Live!, or Audigy card, you may remember some of these SoundFonts.
+
+A list of known General MIDI SoundFonts from Creative Labs can be found on [this web page](http://gmsynths.blogspot.com/2016/02/list-of-known-creative-gm-soundfonts.html).
+
+- `1MGM.SF2` is a SoundFont version of the AWE32's ROM samples and can be found included with Creative's [SoundFont Librarian](https://web.archive.org/web/20120501160846/http://connect.creativelabs.com/developer/SoundFont/SoundFont%20Librarian.zip).
+- `CT2MGM.SF2`, `CT4MGM.SF2` and `CT8MGM.SF2` can be found on the [Sound Blaster Audigy driver CD](https://archive.org/details/cd-sb-audigy) in the `Audio/Common/SFBank` directory.
+- [EAPCI8M](https://archive.org/details/EAPCI8M-SF2) - SoundFont conversion of the Ensoniq AudioPCI sound bank.
