@@ -27,7 +27,7 @@ The reason behind this seems to be that these devices declare that they can supp
 
 ### Workarounds
 
-The Linux USB MIDI driver has a list of USB Vendor/Product IDs that are known to suffer from this problem, and implements a workaround/quirk for them [[1](https://github.com/torvalds/linux/blob/master/sound/usb/midi.c#L1394), [2](https://lists.debian.org/debian-kernel/2011/05/msg00119.html)].
+The Linux USB MIDI driver has a list of USB Vendor/Product IDs that are known to suffer from this problem, and implements a workaround/quirk for them [[1](https://github.com/torvalds/linux/blob/bbf5c979011a099af5dc76498918ed7df445635b/sound/usb/midi.c#L1394-L1406), [2](https://lists.debian.org/debian-kernel/2011/05/msg00119.html)].
 
 If your only option is one of these devices, try using a Linux computer to send data using your cheap MIDI interface. A user in [issue #25](../issues/25) reported successfully being able to send SysEx data after connecting their cheap interface to a Linux machine, confirming that the quirk works.
 
