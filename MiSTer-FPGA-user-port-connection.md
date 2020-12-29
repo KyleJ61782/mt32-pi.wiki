@@ -1,0 +1,92 @@
+[<img width="280rem" align="right" src="images/mister_logo.svg">][MiSTer]
+
+The [MiSTer FPGA platform][MiSTer] is an open-source project that can emulate vintage computing and gaming systems. The FPGA approach has the potential for greater accuracy and lower latency than what would be possible with traditional software-based emulation, and MiSTer provides an affordable route to benefitting from it, with community-supported hardware and emulation cores.
+
+Many cores are available, and some are able to use external MIDI hardware, such as the [Atari ST], [Amiga], and [AO486] cores. This makes it possible to use `mt32-pi` with these cores.
+
+## User port connection
+
+For convenience, `mt32-pi` and the MiSTer project have collaborated to develop a solution to directly connect the Raspberry Pi to the MiSTer, without the need for separate power, audio, or MIDI cabling.
+
+MiSTer provides a "user port" that provides direct access to some of the FPGA's GPIO pins, as well as power. The physical connector is a USB 3.0 Standard-A receptacle.
+
+> ⚠ **Note**: MiSTer's user port is **not** a USB port - the USB receptacle was chosen because they are inexpensive and widely available.
+
+The user port connection offers the following benefits:
+
+- Can power the Raspberry Pi.
+- Transmits MIDI data directly to the Raspberry Pi's UART.
+- Receives digital audio back from the Raspberry Pi via I²S and mixes it with the FPGA core's audio output.
+- Provides a control channel via I²C so that `mt32-pi` settings can be changed from the MiSTer's OSD menu system.
+- MiSTer can simulate an SSD1306 OLED display so that you can see `mt32-pi`'s output right on your MiSTer's display!
+
+## Custom hardware
+
+An official MiSTer-endorsed HAT PCB design for the Raspberry Pi is available for a plug and play solution. You can purchase one from your favorite MiSTer supplier.
+
+## `mt32-pi` setup
+
+You must ensure the following options in your `mt32-pi.cfg` are set to make the MiSTer user port interface fully functional. The rest of the settings are assumed to be set to the defaults.
+
+```ini
+[audio]
+output_device = i2s
+
+[control]
+mister = on
+
+[lcd]
+type = ssd1306_i2c
+
+# Optional; can use either 32 or 64 pixel height
+height = 64
+```
+
+## Low voltage warnings
+
+It is possible that some voltage drop may occur if the Raspberry Pi is being powered by the MiSTer, which could cause `mt32-pi` to display `Low voltage! Chk PSU` on the LCD. Although it's not ideal, in practice there shouldn't be any issues so long as the voltage reaching the Pi isn't too far below +4.8V.
+
+This message is triggered by the Raspberry Pi's GPU-based firmware, which will also throttle the CPU when it notices a low voltage condition. This will cause the audio to stutter. This mechanism exists to prevent data loss when using the Raspberry Pi as a computer, but for `mt32-pi` we should be able to safely disable it.
+
+To do this, edit your `config.txt` and add the following line above the `[pi3]` section. This disables the warnings and the throttling:
+
+```ini
+avoid_warnings=2
+```
+
+> ⚠ **Note**: This is not recommended; a better solution would be to find a stronger PSU that doesn't suffer as much voltage drop under load, and/or a less resistive cable between the user port and the Raspberry Pi. Please ensure your Raspberry Pi's CPU is heatsinked, as it's not known if this option disables thermal throttling!
+
+Alternatively, you can cut the +5V connection between MiSTer and Raspberry Pi, and use a dedicated power supply for the Raspberry Pi.
+
+## Pinout
+
+Use this pinout if you'd like to build your own custom MiSTer interface. This pinout can be interpreted as if you had cut off the Standard-B plug from a USB cable and were attaching the exposed wires to the Raspberry Pi.
+
+| USB pin | USB name  | Signal        | Wire color | Raspberry Pi pin   |
+|---------|-----------|---------------|:----------:|--------------------|
+| 1       | VBUS      | +5V           |   ![Red]   | 2 (see note below) |
+| 2       | D-        | TX (MIDI out) |  ![White]  | 10                 |
+| 3       | D+        | I²C SDA       |  ![Green]  | 3                  |
+| 4       | GND       | GND           |  ![Black]  | 6                  |
+| 5       | TX-       | I²S WS        |  ![Blue]   | 35                 |
+| 6       | TX+       | N/C           | ![Yellow]  | N/C                |
+| 7       | GND_DRAIN | I²C SCL       |    N/A     | 5                  |
+| 8       | RX-       | I²S DAT       | ![Purple]  | 40                 |
+| 9       | RX+       | I²S BCLK      | ![Orange]  | 12                 |
+
+> ⚠ **Note**: Do not connect +5V if you want to use an external power supply for the Raspberry Pi.
+
+[Black]: https://via.placeholder.com/64x16/000000/000000?text=+
+[Blue]: https://via.placeholder.com/64x16/0000ff/000000?text=+
+[Green]: https://via.placeholder.com/64x16/008000/000000?text=+
+[Orange]: https://via.placeholder.com/64x16/ffa500/000000?text=+
+[Purple]: https://via.placeholder.com/64x16/800080/000000?text=+
+[Red]: https://via.placeholder.com/64x16/ff0000/000000?text=+
+[White]: https://via.placeholder.com/64x16/ffffff/000000?text=+
+[Yellow]: https://via.placeholder.com/64x16/ffff00/000000?text=+
+
+[Amiga]: https://github.com/MiSTer-devel/Minimig-AGA_MiSTer
+[AO486]: https://github.com/MiSTer-devel/ao486_MiSTer
+[Atari ST]: https://github.com/MiSTer-devel/AtariST_MiSTer
+[MiSTer]: https://misterfpga.org/
+
