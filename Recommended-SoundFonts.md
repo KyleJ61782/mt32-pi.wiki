@@ -34,7 +34,7 @@ A list of known General MIDI SoundFonts from Creative Labs can be found on [this
 
 - `1MGM.SF2` is a SoundFont version of the AWE32's ROM samples and can be found included with Creative's [SoundFont Librarian](https://web.archive.org/web/20120501160846/http://connect.creativelabs.com/developer/SoundFont/SoundFont%20Librarian.zip).
 - `CT2MGM.SF2`, `CT4MGM.SF2` and `CT8MGM.SF2` can be found on the [Sound Blaster Audigy driver CD](https://archive.org/details/cd-sb-audigy) in the `Audio/Common/SFBank` directory.
-- [EAPCI8M](https://archive.org/details/EAPCI8M-SF2) - SoundFont conversion of the Ensoniq AudioPCI sound bank.
+- [EAPCI8M](https://archive.org/details/EAPCI8M-SF2) - SoundFont conversion of the Ensoniq AudioPCI sound bank.  NOTE: It is worth pointing out that due to differences in implementation to SF2, [ECW cannot be completely converted](https://web.archive.org/web/20160820042202/http://johnengelmann.net/technology/ecw/)
 
 ## Yamaha XG
 
