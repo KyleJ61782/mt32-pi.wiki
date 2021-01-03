@@ -35,3 +35,13 @@ A list of known General MIDI SoundFonts from Creative Labs can be found on [this
 - `1MGM.SF2` is a SoundFont version of the AWE32's ROM samples and can be found included with Creative's [SoundFont Librarian](https://web.archive.org/web/20120501160846/http://connect.creativelabs.com/developer/SoundFont/SoundFont%20Librarian.zip).
 - `CT2MGM.SF2`, `CT4MGM.SF2` and `CT8MGM.SF2` can be found on the [Sound Blaster Audigy driver CD](https://archive.org/details/cd-sb-audigy) in the `Audio/Common/SFBank` directory.
 - [EAPCI8M](https://archive.org/details/EAPCI8M-SF2) - SoundFont conversion of the Ensoniq AudioPCI sound bank.
+
+## Yamaha XG
+
+[Yamaha's own extension](https://en.wikipedia.org/wiki/Yamaha_XG) to the General MIDI standard, XG, was made available in the form of the [Yamaha MU80](https://en.wikipedia.org/wiki/Yamaha_MU-series) in 1994. XG has featured in many synthesizer modules, keyboards and sound cards since then.
+
+None of the following SoundFonts seem perfect, but may get you close enough.
+
+- [OmegaGMGS2 by Ricsim78](https://musescore.org/en/node/109371)
+- [Phoenix GS/XG/GM2/MT-32 by Jexu](https://musical-artifacts.com/artifacts/1356)
+- [Yamaha XG Sound Set Ver. 2.0 by Logue](https://logue.dev/smfplayer.js/Yamaha%20XG%20Sound%20Set%20Ver.2.0.sf2)
