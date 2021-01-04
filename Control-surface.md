@@ -36,7 +36,7 @@ The following schemes will eventually gain additional actions through combinatio
 	<a href="images/gpio_map.svg"><img width="80%" src="images/gpio_map.svg"></a>
 </p>
 
-> ⚠ **Note**: No pull-up resistors are required for the buttons or encoder pins; the Raspberry Pi's internal pull-up resistors are enabled.
+> ⚠ **Note**: Buttons should be connected between the appropriate GPIO pin and `GND`. No pull-up resistors are required for the buttons or encoder pins; the Raspberry Pi's internal pull-up resistors are enabled.
 
 ## Rotary encoder
 
