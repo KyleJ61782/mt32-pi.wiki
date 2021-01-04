@@ -24,7 +24,7 @@ The user port connection offers the following benefits:
 
 An official MiSTer-endorsed HAT PCB design for the Raspberry Pi is available for a plug and play solution. You should soon be able to purchase one from your favorite MiSTer supplier.
 
-If you have the means to assemble your own, you can find the PCB designs over at the [MiSTer hardware repository](https://github.com/MiSTer-devel/Hardware_MiSTer).
+If you have the means to assemble your own, you can find the PCB designs and further information over at the [MiSTer hardware repository](https://github.com/MiSTer-devel/Hardware_MiSTer/tree/master/Addons/MT32PiHat).
 
 ## `mt32-pi` setup
 
