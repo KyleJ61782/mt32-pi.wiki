@@ -27,3 +27,11 @@ Connect your module to the Raspberry Pi as follows:
 | `LCK`          | 35                        | 19      |
 | `GND`          | 6                         | N/A     |
 | `VIN`          | 2                         | N/A     |
+
+## `mt32-pi` setup
+
+This DAC requires no special configuration; simply enable I²S output in your `mt32-pi.cfg`:
+```ini
+[audio]
+output_device = i2s
+```
