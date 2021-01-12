@@ -2,7 +2,7 @@
 
 The [MiSTer FPGA platform][MiSTer] is an open-source project that can emulate vintage computing and gaming systems. The FPGA approach has the potential for greater accuracy and lower latency than what would be possible with traditional software-based emulation, and MiSTer provides an affordable route to benefitting from it, with community-supported hardware and emulation cores.
 
-Many cores are available, and some are able to use external MIDI hardware, such as the [Atari ST], [Amiga], and [AO486] cores. This makes it possible to use `mt32-pi` with these cores.
+Many cores are available, and some are able to use external MIDI hardware, such as the [AO486], [Atari ST], and [Minimig (Amiga)][Amiga] cores. This makes it possible to use `mt32-pi` with these cores.
 
 ## User port connection
 
@@ -28,6 +28,8 @@ If you have the means to assemble your own, you can find the PCB designs and fur
 
 ## `mt32-pi` setup
 
+Follow the [quick-start guide in the main README](https://github.com/dwhinham/mt32-pi#-quick-start-guide), but ignore the last two steps regarding MIDI and audio connections.
+
 You must ensure the following options in your `mt32-pi.cfg` are set to make the MiSTer user port interface fully functional. The rest of the settings are assumed to be set to the defaults.
 
 ```ini
@@ -35,14 +37,42 @@ You must ensure the following options in your `mt32-pi.cfg` are set to make the 
 output_device = i2s
 
 [control]
+# Required for OSD controls
 mister = on
 
 [lcd]
+# Required for OSD "LCD-On" and "LCD-Auto" modes even if you don't have a real OLED display connected 
 type = ssd1306_i2c
 
-# Optional; can use either 32 or 64 pixel height
+# You can use either 32 or 64 pixel height
 height = 64
 ```
+
+## Usage
+
+1. Connect the Raspberry Pi to the user port on the MiSTer and switch it on. `mt32-pi` should start up.
+2. If you see `Low voltage! Chk PSU` on the Raspberry Pi's LCD, see the [next section](#low-voltage-warnings).
+3. On the MiSTer, start a core that includes `mt32-pi` support (currently AO486, Atari ST, or Minimig).
+4. You should see the MiSTer logo appear on the Raspberry Pi's LCD briefly - this means that I²C communications between Pi and MiSTer are working.
+5. `mt32-pi` is now ready for use - try some games!
+
+### MiSTer OSD options
+
+If `mt32-pi` is detected by the MiSTer, a new "MT32-pi" submenu will appear in the MiSTer's OSD.
+
+When changing these options, remember to save your configuration to ensure they persist.
+
+- **Use MT32-pi**: Enables/disables MIDI output to `mt32-pi`.
+- **Show Info**: Selects OSD information display mode.
+  * **No**: Disables information display.
+  * **Yes**: Brief "pop-up" notifications (similar to video mode/joystick notifications) are shown when `mt32-pi`'s synthesizer/MT-32 ROM/SoundFont are changed, e.g. via button press, or sending a custom SysEx message from within the core.
+  * **LCD-On(non-FB)**: Shows a copy of `mt32-pi`'s LCD display on your MiSTer's video output (may not work for certain higher-resolution video modes).
+  * **LCD-Auto(non-FB)**: As above, but automatically hides when the display is idle.
+- **Default Config** section: Allows you to set the synth, MT-32 ROM and SoundFont you'd like the core to start up with. `mt32-pi` will switch immediately when you change these from the OSD, and will also switch when the core is re-loaded.
+- **Current Config**: Shows the currently selected configuration as reported by `mt32-pi`. This may not necessarily match the **Default Config** above if you have changed the configuration from a button press or custom SysEx message.
+- **Reset Hanging Notes**: Tells `mt32-pi` to switch off all notes on all synthesizers. Useful for if a game crashes and you want to silence any stuck notes.
+
+> 💡 **Tip**: If you reset the AO486 core using **CTRL-ALT-ALT** instead of **CTRL-ALT-DEL**, a core hardware reset will be performed, and `mt32-pi` will silence all notes. This may be a more convenient way to recover from a crashed system with hanging notes.
 
 ## Low voltage warnings
 
@@ -63,6 +93,8 @@ Alternatively, you can cut the +5V connection between MiSTer and Raspberry Pi, a
 ## Pinout
 
 Use this pinout if you'd like to build your own custom MiSTer interface. This pinout can be interpreted as if you had cut off the Standard-B plug from a USB cable and were attaching the exposed wires to the Raspberry Pi.
+
+You can omit some of the connections if you don't want certain features. For example, if you don't want to use the MiSTer OSD integration, don't connect the I²C SDA and SCL signals. If you don't want to send audio back to the MiSTer for mixing, don't connect any of the I²S signals.
 
 | USB pin | USB name  | Signal        | Wire color | Raspberry Pi pin   |
 |---------|-----------|---------------|:----------:|--------------------|
@@ -91,4 +123,3 @@ Use this pinout if you'd like to build your own custom MiSTer interface. This pi
 [AO486]: https://github.com/MiSTer-devel/ao486_MiSTer
 [Atari ST]: https://github.com/MiSTer-devel/AtariST_MiSTer
 [MiSTer]: https://misterfpga.org/
-
