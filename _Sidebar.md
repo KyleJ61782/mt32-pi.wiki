@@ -30,6 +30,16 @@
 
 ---
 
+### ❤ Support mt32-pi
+
 <p align="center">
-<a href='https://ko-fi.com/I3I020CC2' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi1.png?v=2' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+<a href="https://ko-fi.com/I3I020CC2" target="_blank">
+<img alt="Buy Me a Coffee at ko-fi.com" title="Buy Me a Coffee at ko-fi.com" height="36" src="https://cdn.ko-fi.com/cdn/kofi1.png?v=2" />
+</a>
+<br>
+<a href="https://www.paypal.com/donate?hosted_button_id=33BTN6G2BX4HS">
+<img alt="Donate with PayPal" title="Donate with PayPal" src="https://www.paypalobjects.com/en_GB/i/btn/btn_donate_SM.gif" />
+</a>
+<br>
+<a href="https://www.amazon.co.uk/hz/wishlist/ls/3A9VGWD2V8PIE">Amazon wishlist</a>
 </p>
