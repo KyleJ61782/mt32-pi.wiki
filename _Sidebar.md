@@ -5,16 +5,16 @@
 - [[MIDI via RS 232 serial (COM) port]]
 - [[MiSTer FPGA user port connection]]
 
-### 🔊 [[I²S DACs]]
+### [[🔊 I²S DACs|I²S DACs]]
 - [[GY PCM5102 DAC module]]
 
-### 🔩 [[Custom hardware]]
+### [[🔩 Custom hardware|Custom hardware]]
 - [[Control surface]]
 
-### 🎶 MT-32 information
+### [[🎶 MT-32 synthesis|MT-32 synthesis]]
 - [[MIDI channel assignment]]
 
-### 🎺 SoundFont information
+### [[🎺 SoundFont synthesis|SoundFont synthesis]]
 - [[Recommended SoundFonts]]
 
 ### 💬 [[Custom SysEx messages|Custom System Exclusive messages]]
