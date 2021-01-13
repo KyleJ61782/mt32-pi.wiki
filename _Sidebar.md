@@ -1,12 +1,13 @@
 ### [[🏠 Home|Home]]
 
-### 🎹 MIDI connectivity
+### [[🎹 MIDI connectivity|MIDI connectivity]]
 - [[USB MIDI interfaces]]
+- [[GPIO MIDI interface]]
 - [[MIDI via RS 232 serial (COM) port]]
 - [[MiSTer FPGA user port connection]]
 
 ### [[🔊 I²S DACs|I²S DACs]]
-- [[GY PCM5102 DAC module]]
+- [[GY-PCM5102 DAC module]]
 
 ### [[🔩 Custom hardware|Custom hardware]]
 - [[Control surface]]
