@@ -30,7 +30,7 @@
 
 ---
 
-### ❤ Support mt32-pi
+### [[❤ Support mt32-pi|Support mt32-pi]]
 
 <p align="center">
 <a href="https://ko-fi.com/I3I020CC2" target="_blank">
