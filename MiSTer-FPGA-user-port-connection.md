@@ -2,11 +2,11 @@
 
 The [MiSTer FPGA platform][MiSTer] is an open-source project that can emulate vintage computing and gaming systems. The FPGA approach has the potential for greater accuracy and lower latency than what would be possible with traditional software-based emulation, and MiSTer provides an affordable route to benefitting from it, with community-supported hardware and emulation cores.
 
-Many cores are available, and some are able to use external MIDI hardware, such as the [AO486], [Atari ST], and [Minimig (Amiga)][Amiga] cores. This makes it possible to use `mt32-pi` with these cores.
+Many cores are available, and some are able to use external MIDI hardware, such as the [AO486], [Atari ST], and [Minimig (Amiga)][Amiga] cores. This makes it possible to use mt32-pi with these cores.
 
 ## User port connection
 
-For convenience, `mt32-pi` and the MiSTer project have collaborated to develop a solution to directly connect the Raspberry Pi to the MiSTer, without the need for separate power, audio, or MIDI cabling.
+For convenience, mt32-pi and the MiSTer project have collaborated to develop a solution to directly connect the Raspberry Pi to the MiSTer, without the need for separate power, audio, or MIDI cabling.
 
 MiSTer provides a "user port" that provides direct access to some of the FPGA's GPIO pins, as well as power. The physical connector is a USB 3.0 Standard-A receptacle.
 
@@ -17,8 +17,8 @@ The user port connection offers the following benefits:
 - Can power the Raspberry Pi.
 - Transmits MIDI data directly to the Raspberry Pi's UART.
 - Receives digital audio back from the Raspberry Pi via I²S and mixes it with the FPGA core's audio output.
-- Provides a control channel via I²C so that `mt32-pi` settings can be changed from the MiSTer's OSD menu system.
-- MiSTer can simulate an SSD1306 OLED display so that you can see `mt32-pi`'s output right on your MiSTer's display!
+- Provides a control channel via I²C so that mt32-pi settings can be changed from the MiSTer's OSD menu system.
+- MiSTer can simulate an SSD1306 OLED display so that you can see mt32-pi's output right on your MiSTer's display!
 
 ## Custom hardware
 
@@ -26,7 +26,7 @@ An official MiSTer-endorsed HAT PCB design for the Raspberry Pi is available for
 
 If you have the means to assemble your own, you can find the PCB designs and further information over at the [MiSTer hardware repository](https://github.com/MiSTer-devel/Hardware_MiSTer/tree/master/Addons/MT32PiHat).
 
-## `mt32-pi` setup
+## Setup
 
 Follow the [quick-start guide in the main README](https://github.com/dwhinham/mt32-pi#-quick-start-guide), but ignore the last two steps regarding MIDI and audio connections.
 
@@ -50,35 +50,35 @@ height = 64
 
 ## Usage
 
-1. Connect the Raspberry Pi to the user port on the MiSTer and switch it on. `mt32-pi` should start up.
+1. Connect the Raspberry Pi to the user port on the MiSTer and switch it on. mt32-pi should start up.
 2. If you see `Low voltage! Chk PSU` on the Raspberry Pi's LCD, see the [next section](#low-voltage-warnings).
-3. On the MiSTer, start a core that includes `mt32-pi` support (currently AO486, Atari ST, or Minimig).
+3. On the MiSTer, start a core that includes mt32-pi support (currently AO486, Atari ST, or Minimig).
 4. You should see the MiSTer logo appear on the Raspberry Pi's LCD briefly - this means that I²C communications between Pi and MiSTer are working.
-5. `mt32-pi` is now ready for use - try some games!
+5. mt32-pi is now ready for use - try some games!
 
 ### MiSTer OSD options
 
-If `mt32-pi` is detected by the MiSTer, a new "MT32-pi" submenu will appear in the MiSTer's OSD.
+If mt32-pi is detected by the MiSTer, a new "MT32-pi" submenu will appear in the MiSTer's OSD.
 
 When changing these options, remember to save your configuration to ensure they persist.
 
-- **Use MT32-pi**: Enables/disables MIDI output to `mt32-pi`.
+- **Use MT32-pi**: Enables/disables MIDI output to mt32-pi.
 - **Show Info**: Selects OSD information display mode.
   * **No**: Disables information display.
-  * **Yes**: Brief "pop-up" notifications (similar to video mode/joystick notifications) are shown when `mt32-pi`'s synthesizer/MT-32 ROM/SoundFont are changed, e.g. via button press, or sending a custom SysEx message from within the core.
-  * **LCD-On(non-FB)**: Shows a copy of `mt32-pi`'s LCD display on your MiSTer's video output (may not work for certain higher-resolution video modes).
+  * **Yes**: Brief "pop-up" notifications (similar to video mode/joystick notifications) are shown when mt32-pi's synthesizer/MT-32 ROM/SoundFont are changed, e.g. via button press, or sending a custom SysEx message from within the core.
+  * **LCD-On(non-FB)**: Shows a copy of mt32-pi's LCD display on your MiSTer's video output (may not work for certain higher-resolution video modes).
   * **LCD-Auto(non-FB)**: As above, but automatically hides when the display is idle.
-- **Default Config** section: Allows you to set the synth, MT-32 ROM and SoundFont you'd like the core to start up with. `mt32-pi` will switch immediately when you change these from the OSD, and will also switch when the core is re-loaded.
-- **Current Config**: Shows the currently selected configuration as reported by `mt32-pi`. This may not necessarily match the **Default Config** above if you have changed the configuration from a button press or custom SysEx message.
-- **Reset Hanging Notes**: Tells `mt32-pi` to switch off all notes on all synthesizers. Useful for if a game crashes and you want to silence any stuck notes.
+- **Default Config** section: Allows you to set the synth, MT-32 ROM and SoundFont you'd like the core to start up with. mt32-pi will switch immediately when you change these from the OSD, and will also switch when the core is re-loaded.
+- **Current Config**: Shows the currently selected configuration as reported by mt32-pi. This may not necessarily match the **Default Config** above if you have changed the configuration from a button press or custom SysEx message.
+- **Reset Hanging Notes**: Tells mt32-pi to switch off all notes on all synthesizers. Useful for if a game crashes and you want to silence any stuck notes.
 
-> 💡 **Tip**: If you reset the AO486 core using **CTRL-ALT-ALT** instead of **CTRL-ALT-DEL**, a core hardware reset will be performed, and `mt32-pi` will silence all notes. This may be a more convenient way to recover from a crashed system with hanging notes.
+> 💡 **Tip**: If you reset the AO486 core using **CTRL-ALT-ALT** instead of **CTRL-ALT-DEL**, a core hardware reset will be performed, and mt32-pi will silence all notes. This may be a more convenient way to recover from a crashed system with hanging notes.
 
 ## Low voltage warnings
 
-It is possible that some voltage drop may occur if the Raspberry Pi is being powered by the MiSTer, which could cause `mt32-pi` to display `Low voltage! Chk PSU` on the LCD. Although it's not ideal, in practice there shouldn't be any issues so long as the voltage reaching the Pi isn't too far below +4.8V.
+It is possible that some voltage drop may occur if the Raspberry Pi is being powered by the MiSTer, which could cause mt32-pi to display `Low voltage! Chk PSU` on the LCD. Although it's not ideal, in practice there shouldn't be any issues so long as the voltage reaching the Pi isn't too far below +4.8V.
 
-This message is triggered by the Raspberry Pi's GPU-based firmware, which will also throttle the CPU when it notices a low voltage condition. This will cause the audio to stutter. This mechanism exists to prevent data loss when using the Raspberry Pi as a computer, but for `mt32-pi` we should be able to safely disable it.
+This message is triggered by the Raspberry Pi's GPU-based firmware, which will also throttle the CPU when it notices a low voltage condition. This will cause the audio to stutter. This mechanism exists to prevent data loss when using the Raspberry Pi as a computer, but for mt32-pi we should be able to safely disable it.
 
 To do this, edit your `config.txt` and add the following line above the `[pi3]` section. This disables the warnings and the throttling:
 

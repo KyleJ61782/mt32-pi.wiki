@@ -1,10 +1,10 @@
-On this page we'll provide some troubleshooting tips to help you try and find the cause of any problems when using `mt32-pi`. This helps us if it can prevent the need to open an issue unnecessarily, or it might help us understand your issue better if you have tried some of the procedures here.
+On this page we'll provide some troubleshooting tips to help you try and find the cause of any problems when using mt32-pi. This helps us if it can prevent the need to open an issue unnecessarily, or it might help us understand your issue better if you have tried some of the procedures here.
 
-One of the most basic tests is to ensure that all of your hardware is working properly outside of `mt32-pi` by testing it under Linux. If similar unexpected behaviour is experienced under Linux, then the issue is most likely **not** with `mt32-pi`, and you will need to correct any hardware problems or replace faulty components.
+One of the most basic tests is to ensure that all of your hardware is working properly outside of mt32-pi by testing it under Linux. If similar unexpected behaviour is experienced under Linux, then the issue is most likely **not** with mt32-pi, and you will need to correct any hardware problems or replace faulty components.
 
 ## Raspberry Pi OS setup
 
-We'll prepare a Linux environment on the Raspberry Pi running [Munt](https://github.com/munt/munt) that we can use to check behaviour against `mt32-pi`.
+We'll prepare a Linux environment on the Raspberry Pi running [Munt](https://github.com/munt/munt) that we can use to check behavior against mt32-pi.
 
 1. Begin by preparing an SD card with a desktop-enabled edition of [Raspberry Pi OS](https://www.raspberrypi.org/downloads/raspberry-pi-os/) (formerly known as Raspbian). Ensure that you can reach the desktop and that you have internet connectivity.
 2. Update your OS packages and reboot the Raspberry Pi by issuing the following commands in a terminal:

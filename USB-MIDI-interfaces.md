@@ -1,8 +1,8 @@
-USB MIDI interfaces are commonly used to send and receive MIDI data from a modern PC. You can also use a USB MIDI interface to receive data on `mt32-pi`.
+USB MIDI interfaces are commonly used to send and receive MIDI data from a modern PC. You can also use a USB MIDI interface to receive data on mt32-pi.
 
 ## Compatibility
 
-If you want to receive MIDI on the Pi using a USB MIDI interface, any class-compliant interface should work fine. If the interface works on Windows or Linux PCs without requiring any drivers, there's a high chance it will work with `mt32-pi`.
+If you want to receive MIDI on the Pi using a USB MIDI interface, any class-compliant interface should work fine. If the interface works on Windows or Linux PCs without requiring any drivers, there's a high chance it will work with mt32-pi.
 
 If you're shopping for a USB MIDI interface, the following devices have been confirmed as working properly by our testers. Feel free to contribute test results with your own MIDI interfaces and we can list known working ones!
  
@@ -14,7 +14,7 @@ If you're shopping for a USB MIDI interface, the following devices have been con
 | Roland       | [UM-ONE mk2](https://www.roland.com/global/products/um-one_mk2/) | ✔    | ✔       | 1 in, 1 out; male DIN plugs. Tested by @nswaldman.     |
 | Yamaha       | [UX16](https://uk.yamaha.com/en/products/musical_instruments/keyboards/accessories/ux16) | ❓    | ❌       | Discontinued. Not class compliant. Tested by @jake_worrell.     |
 
-> ⚠️ **Note:** The **Send** column indicates that the device has been tested for **sending** data to `mt32-pi` (i.e. the USB connection is made with a PC or other device). The **Receive** column indicates that the device has been tested for **receiving** data (the USB connection is with the Raspberry Pi).
+> ⚠️ **Note:** The **Send** column indicates that the device has been tested for **sending** data to mt32-pi (i.e. the USB connection is made with a PC or other device). The **Receive** column indicates that the device has been tested for **receiving** data (the USB connection is with the Raspberry Pi).
 
 ## Cheap/generic USB interfaces
 

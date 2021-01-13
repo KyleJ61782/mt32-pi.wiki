@@ -69,11 +69,11 @@ This will result in a more natural channel assignment:
 
 If the MT-32 is powered off, the channels revert back to the standard assignment.
 
-## Reassigning channels with `mt32-pi`
+## Reassigning channels with mt32-pi
 
-`mt32-pi` does not currently support control panel buttons, so you cannot use the shortcut described above just yet, although [this is planned](/dwhinham/mt32-pi/issues/16).
+mt32-pi does not currently support control panel buttons, so you cannot use the shortcut described above just yet, although [this is planned](/dwhinham/mt32-pi/issues/16).
 
-As of version 0.6.0, `mt32-pi` allows you to change the default channel assignment used on startup - see the `midi_channels` option in the config file.
+As of version 0.6.0, mt32-pi allows you to change the default channel assignment used on startup - see the `midi_channels` option in the config file.
 
 As an alternative, you can use a PC to send the emulated MT-32 a special SysEx command to reassign the channels at runtime.
 

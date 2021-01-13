@@ -1,4 +1,4 @@
-On this page you can find a collection of SoundFonts recommended for use with `mt32-pi`.
+On this page you can find a collection of SoundFonts recommended for use with mt32-pi.
 
 Feel free to edit this page to help other users find good SoundFonts!
 
@@ -10,7 +10,7 @@ These SoundFonts don't necessarily try to mimic any particular synthesizer, but 
 - [Arachno SoundFont by Arachnosoft](http://www.arachnosoft.com/main/soundfont.php)
 - [Chorium by openwrld](https://www.pistonsoft.com/soundfonts.html)
 - [Crisis General MIDI by Christophe Maricourt](http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php)
-- [GeneralUser GS by S. Christian Collins](http://schristiancollins.com/generaluser.php) - included with `mt32-pi`.
+- [GeneralUser GS by S. Christian Collins](http://schristiancollins.com/generaluser.php) - included with mt32-pi.
 - [SGM by Shan](https://archive.org/details/SGM-V2.01)
 - [Timbres of Heaven by Don Allen](http://midkar.com/soundfonts)
 

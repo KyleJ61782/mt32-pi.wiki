@@ -1,4 +1,4 @@
-As of version 0.8.0, you can connect buttons and/or a rotary encoder to your Raspberry Pi to control `mt32-pi`.
+As of version 0.8.0, you can connect buttons and/or a rotary encoder to your Raspberry Pi to control mt32-pi.
 
 Controls are enabled by setting the `scheme` option in the `[control]` section of configuration file. Only one of the following schemes may be enabled at a time.
 

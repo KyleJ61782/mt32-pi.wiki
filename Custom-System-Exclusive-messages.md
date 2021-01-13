@@ -1,4 +1,4 @@
-`mt32-pi` responds to MT-32 SysEx messages as you would expect, but it can also respond to its own commands. `mt32-pi` listens for manufacturer ID `0x7D`, or the "non-commercial/educational use" special ID. Therefore, a complete `mt32-pi` SysEx message looks like:
+mt32-pi responds to MT-32 SysEx messages as you would expect, but it can also respond to its own commands. mt32-pi listens for manufacturer ID `0x7D`, or the "non-commercial/educational use" special ID. Therefore, a complete mt32-pi SysEx message looks like:
 
 ```
 F0 7D { command } { parameters } F7

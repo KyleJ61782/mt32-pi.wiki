@@ -1,12 +1,12 @@
-The community has been designing some excellent custom hardware for use with `mt32-pi`. If you have created something cool that works with `mt32-pi`, please feel free to edit this page and add it!
+The community has been designing some excellent custom hardware for use with mt32-pi. If you have created something cool that works with mt32-pi, please feel free to edit this page and add it!
 
-> ⚠️ **Note:** If you are designing custom hardware for `mt32-pi`, and want to add features that are not documented here, open an issue so we can work together on supporting it.
+> ⚠️ **Note:** If you are designing custom hardware for mt32-pi, and want to add features that are not documented here, open an issue so we can work together on supporting it.
 
 ### clumsyMIDI
 
 [<img width="180rem" align="right" src="https://raw.githubusercontent.com/gmcn42/clumsyMIDI/main/pictures/IMGP8907-1.jpg">][clumsyMIDI]
 
-[clumsyMIDI] is a free and open source PCB by @gmcn42 aimed at DIYers, which features an OLED display, MIDI input, MIDI output (or thru), and space for an inexpensive DAC module with stereo 3.5mm output. The board is designed to be easy to assemble, using only through-hole components so that even the "clumsiest" electronics enthusiasts can build their own interface for `mt32-pi`!
+[clumsyMIDI] is a free and open source PCB by @gmcn42 aimed at DIYers, which features an OLED display, MIDI input, MIDI output (or thru), and space for an inexpensive DAC module with stereo 3.5mm output. The board is designed to be easy to assemble, using only through-hole components so that even the "clumsiest" electronics enthusiasts can build their own interface for mt32-pi!
 
 <br clear="right"/>
 
@@ -30,7 +30,7 @@ The [PI-MIDI] by @arananet is a pre-assembled device which provides an OLED disp
 
 [<img width="180rem" align="right" src="images/blokas_pisound.jpg">][Pisound]
 
-The [Pisound] by Blokas is a commercial Raspberry Pi sound card with DAC, ADC (recording device) and MIDI interface, and is the closest product available to a "professional" audio device. Currently, only the MIDI input and audio output is supported by `mt32-pi`.
+The [Pisound] by Blokas is a commercial Raspberry Pi sound card with DAC, ADC (recording device) and MIDI interface, and is the closest product available to a "professional" audio device. Currently, only the MIDI input and audio output is supported by mt32-pi.
 
 <br clear="right"/>
 
