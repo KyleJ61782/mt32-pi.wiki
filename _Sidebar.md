@@ -9,6 +9,8 @@
 ### [[🔊 I²S DACs|I²S DACs]]
 - [[GY-PCM5102 DAC module]]
 
+### [[📺 LCD and OLED displays|LCD and OLED displays]]
+
 ### [[🔩 Custom hardware|Custom hardware]]
 - [[Control surface]]
 
