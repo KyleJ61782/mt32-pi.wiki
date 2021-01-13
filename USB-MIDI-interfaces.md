@@ -2,6 +2,8 @@ USB MIDI interfaces are commonly used to send and receive MIDI data from a moder
 
 ## Compatibility
 
+If you want to receive MIDI on the Pi using a USB MIDI interface, any class-compliant interface should work fine. If the interface works on Windows or Linux PCs without requiring any drivers, there's a high chance it will work with `mt32-pi`.
+
 If you're shopping for a USB MIDI interface, the following devices have been confirmed as working properly by our testers. Feel free to contribute test results with your own MIDI interfaces and we can list known working ones!
  
 | Manufacturer | Device                                                           | Send | Receive | Comments                                               |
