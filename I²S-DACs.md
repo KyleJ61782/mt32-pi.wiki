@@ -23,16 +23,16 @@ Feel free to open an issue if you'd like to help us support your DAC, or even ju
 
 The following models of DAC have been confirmed as working by our testers. Please note the necessary configuration file options.
 
-| Manufacturer | Device             | DAC chip | Additional config file options                         | Comments                                                                                                               |
-|--------------|--------------------|----------|--------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
-| Arananet     | [PI-MIDI]          | UDA1334  | None required                                          | Stereo RCA output. Custom design by @arananet also with GPIO MIDI in. Tested by @dwhinham.                             |
-| Blokas       | [Pisound]          | PCM5102A | Ensure `sample_rate` is set to 48000, 96000, or 192000 | Stereo 6.35mm output, volume knob, and integrated SPI MIDI interface. Tested by @dwhinham and @sigkill.                |
-| chris-jh     | [mt32-pi-midi-hat] | PCM5102A | None required                                          | Stereo 3.5mm output. Custom free/open source design by @chris-jh also with GPIO MIDI in. Tested by @gmcn42.            |
-| Generic      | [GY-PCM5102]       | PCM5102A | None required                                          | Stereo 3.5mm output. Found very cheaply on AliExpress and other sites. Tested by @dwhinham.                            |
-| Generic      | [Pi-Fi DAC+ v2.0]  | PCM5122  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4d`       | Stereo RCA and 3.5mm output. Tested by @rc55.                                                                          |
-| gmcn42       | [clumsyMIDI]       | PCM5102A | None required                                          | Stereo 3.5mm output. Custom free/open source design by @gmcn42 also with GPIO MIDI in and out/thru. Tested by @gmcn42. |
-| innomaker    | [HiFi DAC HAT]     | PCM5122  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4d`       | Stereo RCA and 3.5mm output. Tested by @calvinmorrow.                                                                  |
-| IQaudIO      | [Pi-DAC Pro]       | PCM5242  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4c`       | Stereo RCA and 3.5mm output. Tested by @dwhinham.                                                                      |
+| Manufacturer | Device                                | DAC chip | Additional config file options                         | Comments                                                                                                               |
+|--------------|---------------------------------------|----------|--------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
+| Arananet     | [PI-MIDI]                             | UDA1334  | None required                                          | Stereo RCA output. Custom design by @arananet also with GPIO MIDI in. Tested by @dwhinham.                             |
+| Blokas       | [Pisound]                             | PCM5102A | Ensure `sample_rate` is set to 48000, 96000, or 192000 | Stereo 6.35mm output, volume knob, and integrated SPI MIDI interface. Tested by @dwhinham and @sigkill.                |
+| chris-jh     | [mt32-pi-midi-hat]                    | PCM5102A | None required                                          | Stereo 3.5mm output. Custom free/open source design by @chris-jh also with GPIO MIDI in. Tested by @gmcn42.            |
+| Generic      | [[GY-PCM5102\|GY PCM5102 DAC module]] | PCM5102A | None required                                          | Stereo 3.5mm output. Found very cheaply on AliExpress and other sites. Tested by @dwhinham.                            |
+| Generic      | [Pi-Fi DAC+ v2.0]                     | PCM5122  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4d`       | Stereo RCA and 3.5mm output. Tested by @rc55.                                                                          |
+| gmcn42       | [clumsyMIDI]                          | PCM5102A | None required                                          | Stereo 3.5mm output. Custom free/open source design by @gmcn42 also with GPIO MIDI in and out/thru. Tested by @gmcn42. |
+| innomaker    | [HiFi DAC HAT]                        | PCM5122  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4d`       | Stereo RCA and 3.5mm output. Tested by @calvinmorrow.                                                                  |
+| IQaudIO      | [Pi-DAC Pro]                          | PCM5242  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4c`       | Stereo RCA and 3.5mm output. Tested by @dwhinham.                                                                      |
 
 ## Finding the I²C address of your DAC
 
@@ -60,6 +60,7 @@ If your DAC does not appear in the compatibility table above, you can help by ca
 - In this example, the address is **4d**. Make a note of this and set `i2c_dac_address` in `mt32-pi.cfg`.
 - If your DAC now works, edit this page and add it to the table! Otherwise, open an issue, and we can try to work out how to support it.
 
+[Circle]: https://github.com/rsta2/circle
 [clumsyMIDI]: https://github.com/gmcn42/clumsyMIDI
 [digital-to-analog converter]: https://en.wikipedia.org/wiki/Digital-to-analog_converter
 [GY-PCM5102]: https://www.aliexpress.com/item/4000049720221.html
