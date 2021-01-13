@@ -1,5 +1,7 @@
 ### [[🏠 Home|Home]]
 
+### [[📝 Configuration file|Configuration file]]
+
 ### [[🎹 MIDI connectivity|MIDI connectivity]]
 - [[USB MIDI interfaces]]
 - [[GPIO MIDI interface]]
