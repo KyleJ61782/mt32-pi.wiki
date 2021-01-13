@@ -18,6 +18,7 @@
 - [[Recommended SoundFonts]]
 
 ### ❓ Help
+- [[FAQ]]
 - [[Troubleshooting]]
 
 ---
