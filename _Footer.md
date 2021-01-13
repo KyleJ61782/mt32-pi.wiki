@@ -1,1 +1,1 @@
-<a href="https://github.com/dwhinham/mt32-pi"><img align="top" height="22rem" src="https://raw.githubusercontent.com/dwhinham/mt32-pi/master/images/mt32pi_logo.svg" /></a> © Dale Whinham 2020-2021
+<a href="https://github.com/dwhinham/mt32-pi"><img align="top" height="22rem" src="https://raw.githubusercontent.com/dwhinham/mt32-pi/master/images/mt32pi_logo.svg" /></a> © Dale Whinham 2020-2021. Released under the [GNU General Public License v3.0](https://github.com/dwhinham/mt32-pi/blob/master/LICENSE).
