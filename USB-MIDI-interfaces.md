@@ -22,7 +22,7 @@ If you're shopping for a USB MIDI interface, the following devices have been con
 
 If you are looking to purchase a USB MIDI interface, it is **strongly recommended** that you avoid no-name cheap interfaces. Don't be tempted by their cheap price. The device pictured on the right is still widely available from online sellers, and is particularly notorious for its poor quality.
 
-These devices are well known to corrupt System Exclusive data or just not function at all because of crucial missing components [[1](http://www.arvydas.co.uk/2013/07/cheap-usb-midi-cable-some-self-assembly-may-be-required/), [2](https://karusisemus.wordpress.com/2017/01/02/cheap-usb-midi-cable-how-to-modify-it/), [3](http://www.fm-alive.com/Pages/DXMidi.aspx)]. A quick Google search for "Chinese MIDI interface" will reveal several accounts of these devices behaving unreliably.
+These devices are well known to corrupt System Exclusive data or just not function at all because of crucial missing components [[1], [2], [3]]. A quick Google search for "Chinese MIDI interface" will reveal several accounts of these devices behaving unreliably.
 
 Some of these devices will appear to work just fine for sending simple Note On/Off commands or Control Change messages, which are only two or three bytes long. The problems occur when longer messages such as SysEx are transmitted.
 
@@ -30,8 +30,14 @@ The reason behind this seems to be that these devices declare that they can supp
 
 ### Workarounds
 
-The Linux USB MIDI driver has a list of USB Vendor/Product IDs that are known to suffer from this problem, and implements a workaround/quirk for them [[1](https://github.com/torvalds/linux/blob/bbf5c979011a099af5dc76498918ed7df445635b/sound/usb/midi.c#L1394-L1406), [2](https://lists.debian.org/debian-kernel/2011/05/msg00119.html)].
+The Linux USB MIDI driver has a list of USB Vendor/Product IDs that are known to suffer from this problem, and implements a workaround/quirk for them [[4], [5]].
 
 If your only option is one of these devices, try using a Linux computer to send data using your cheap MIDI interface. A user in [issue #25](../issues/25) reported successfully being able to send SysEx data after connecting their cheap interface to a Linux machine, confirming that the quirk works.
 
 Otherwise, consider purchasing a MIDI interface from a trusted manufacturer.
+
+[1]: http://www.arvydas.co.uk/2013/07/cheap-usb-midi-cable-some-self-assembly-may-be-required/
+[2]: https://karusisemus.wordpress.com/2017/01/02/cheap-usb-midi-cable-how-to-modify-it/
+[3]: http://www.fm-alive.com/Pages/DXMidi.aspx
+[4]: https://github.com/torvalds/linux/blob/bbf5c979011a099af5dc76498918ed7df445635b/sound/usb/midi.c#L1394-L1406
+[5]: https://lists.debian.org/debian-kernel/2011/05/msg00119.html
