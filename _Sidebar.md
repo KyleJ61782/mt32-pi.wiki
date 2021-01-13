@@ -8,7 +8,7 @@
 ### 🔊 [[I²S DACs]]
 - [[GY PCM5102 DAC module]]
 
-### 🔩 Custom hardware
+### 🔩 [[Custom hardware]]
 - [[Control surface]]
 
 ### 🎶 MT-32 information
@@ -17,7 +17,7 @@
 ### 🎺 SoundFont information
 - [[Recommended SoundFonts]]
 
-### 💬 [[Custom System Exclusive messages]]
+### 💬 [[Custom SysEx messages|Custom System Exclusive messages]]
 
 ### ❓ Help
 - [[FAQ]]
