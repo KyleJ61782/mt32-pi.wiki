@@ -17,6 +17,8 @@
 ### 🎺 SoundFont information
 - [[Recommended SoundFonts]]
 
+### 💬 [[Custom System Exclusive messages]]
+
 ### ❓ Help
 - [[FAQ]]
 - [[Troubleshooting]]
