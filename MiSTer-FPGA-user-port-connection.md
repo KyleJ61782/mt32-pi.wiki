@@ -96,6 +96,8 @@ Use this pinout if you'd like to build your own custom MiSTer interface. This pi
 
 You can omit some of the connections if you don't want certain features. For example, if you don't want to use the MiSTer OSD integration, don't connect the I²C SDA and SCL signals. If you don't want to send audio back to the MiSTer for mixing, don't connect any of the I²S signals.
 
+You can connect a real SSD1306 too, if you'd like to have both a real display and make use of the OSD integration. Just connect your display as usual to the I²C SCL and SDA signals of both the Pi and the MiSTer.
+
 | USB pin | USB name  | Signal        | Wire color | Raspberry Pi pin   |
 |---------|-----------|---------------|:----------:|--------------------|
 | 1       | VBUS      | +5V           |   ![Red]   | 2 (see note below) |
