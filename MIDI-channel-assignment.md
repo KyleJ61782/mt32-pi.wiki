@@ -77,34 +77,14 @@ As of version 0.6.0, mt32-pi allows you to change the default channel assignment
 
 As an alternative, you can use a PC to send the emulated MT-32 a special SysEx command to reassign the channels at runtime.
 
-### Using a SysEx tool that can send .SYX files
+### Using a System Exclusive utility
 
-The following files can be used to set the channel assignments as described above:
+You can use one of many [[System Exclusive utilities]] to send a channel reassignment message to the MT-32. The following files can be used to set the channel assignments as described above:
 
 - [mt32_standard_channels.syx](sysex/mt32_standard_channels.syx) - set default channel assignment.
 - [mt32_alternate_channels.syx](sysex/mt32_alternate_channels.syx) - set alternate channel assignment.
-
-Examples of software that can handle .SYX files:
-
-- **MS-DOS:** [MIDI Data Filer], [DUMP]
-- **Windows:** [MIDI-OX], [SendSX]
-- **Linux:** [amidi]
-
-### Using a SysEx tool that allows direct input
 
 Some tools allow you to directly type or paste in a SysEx command to send. The byte sequences you need to send are:
 
 - `F0 41 10 16 12 10 00 0D 01 02 03 04 05 06 07 08 09 36 F7` - set default channel assignment.
 - `F0 41 10 16 12 10 00 0D 00 01 02 03 04 05 06 07 09 3E F7` - set alternate channel assignment.
-
-Examples of software that can be used to send strings of bytes:
-
-- **Windows:** [Pocket MIDI], [MIDI-OX], [SendSX]
-- **Linux:** [amidi]
-
-[amidi]: https://linux.die.net/man/1/amidi
-[DUMP]: http://www.midimusicadventures.com/queststudios/mt32-resource/utilities/
-[MIDI Data Filer]: http://www.hitsquad.com/smm/programs/MIDI_Data_Filer/
-[MIDI-OX]: http://www.midiox.com/
-[Pocket MIDI]: https://www.morson.jp/pocketmidi-webpage/
-[SendSX]: https://www.bome.com/products/sendsx
