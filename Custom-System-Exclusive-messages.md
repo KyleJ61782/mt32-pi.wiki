@@ -4,6 +4,8 @@ mt32-pi responds to MT-32 SysEx messages as you would expect, but it can also re
 F0 7D { command } { parameters } F7
 ```
 
+Take a look at the [[System Exclusive utilities]] page for examples of utilities you can use for sending these messages.
+
 > ⚠️ **Note:** These commands are subject to change until the project reaches a mature state.
 
 | Command   | Description              | Parameters                                                                                  |
