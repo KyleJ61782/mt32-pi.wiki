@@ -23,6 +23,7 @@
 - [[Recommended SoundFonts]]
 
 ### 💬 [[Custom SysEx messages|Custom System Exclusive messages]]
+- [[System Exclusive utilities]]
 
 ### ❓ Help
 - [[FAQ]]
