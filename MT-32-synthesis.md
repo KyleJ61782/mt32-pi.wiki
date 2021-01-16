@@ -21,6 +21,28 @@ As for PCM ROMs, there are only two known versions - the MT-32 version (common t
 
 To summarize, to get the most out of mt32-pi, you'll need **5 ROM files in total** - old/new/CM-32L control ROMs, and MT-32/CM-32L PCM ROMs.
 
+The following tables lists all compatible ROM files:
+
+### Control ROMs
+
+| Name            | mt32-pi ROM set | SHA-1 hash                                 |
+|-----------------|-----------------|--------------------------------------------|
+| MT-32 v1.04     | Old             | `5a5cb5a77d7d55ee69657c2f870416daed52dea7` |
+| MT-32 v1.05     | Old             | `e17a3a6d265bf1fa150312061134293d2b58288c` |
+| MT-32 v1.06     | Old             | `a553481f4e2794c10cfe597fef154eef0d8257de` |
+| MT-32 v1.07     | Old             | `b083518fffb7f66b03c23b7eb4f868e62dc5a987` |
+| MT-32 BlueRidge | Old             | `7b8c2a5ddb42fd0732e2f22b3340dcf5360edf92` |
+| MT-32 v2.04     | New             | `2c16432b6c73dd2a3947cba950a0f4c19d6180eb` |
+| CM-32L v1.00    | CM-32L          | `73683d585cd6948cc19547942ca0e14a0319456d` |
+| CM-32L v1.02    | CM-32L          | `a439fbb390da38cada95a7cbb1d6ca199cd66ef8` |
+
+### PCM ROMs
+
+| Name       | mt32-pi ROM set | SHA-1 hash                                 |
+|------------|-----------------|--------------------------------------------|
+| MT-32 PCM  | Old/New         | `f6b1eebc4b2d200ec6d3d21d51325d5b48c60252` |
+| CM-32L PCM | CM-32L          | `289cc298ad532b702461bfc738009d9ebe8025ea` |
+
 ## ROM scanning
 
 On startup, mt32-pi will scan the `roms` directory and load the first ROM it encounters that matches each category. In other words, if you have two "old" control ROMs (e.g. version 1.05 and 1.07), only one of them will be used and assigned to the "old" category slot. Therefore, it's recommended that you only place **one ROM per category** in the `roms` directory.
