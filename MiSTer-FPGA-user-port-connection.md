@@ -37,6 +37,9 @@ You must ensure the following options in your `mt32-pi.cfg` are set to make the 
 output_device = i2s
 
 [control]
+# Required for physical buttons
+scheme = simple_buttons
+
 # Required for OSD controls
 mister = on
 
