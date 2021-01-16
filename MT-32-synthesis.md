@@ -11,7 +11,7 @@ A ROM set consists of:
 - a **control ROM** (contains the code that runs on the MT-32's CPU).
 - a **PCM ROM** (contains the sound samples).
 
-For simplicity, mt32-pi categorizes the known control ROMs into three types:
+For simplicity, mt32-pi categorizes the known control ROMs into three ROM sets:
 
 1. **MT-32 (old)**: The original version of the MT-32, ROM versions 1.xx.
 2. **MT-32 (new)**: The later version of the MT-32, ROM versions 2.xx.
@@ -57,7 +57,7 @@ You can use a [[custom SysEx message|Custom System Exclusive messages]] to make 
 
 It may be useful to create scripts (e.g. a DOS batch file) that send mt32-pi ROM set swap messages before launching a game.
 
-If you add a [[control surface]] to your Raspberry Pi, ROMs can be switched using Button 2.
+If you add a [[control surface]] to your Raspberry Pi, ROM sets can be switched using Button 2.
 
 [Munt]: https://github.com/munt/munt
 [MT-32 game compatibility list]: https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#IBM_PC_compatibles
