@@ -25,6 +25,8 @@ To summarize, to get the most out of mt32-pi, you'll need **5 ROM files in total
 
 On startup, mt32-pi will scan the `roms` directory and load the first ROM it encounters that matches each category. In other words, if you have two "old" control ROMs (e.g. version 1.05 and 1.07), only one of them will be used and assigned to the "old" category slot. Therefore, it's recommended that you only place **one ROM per category** in the `roms` directory.
 
+The file names or extensions of the ROMs don't matter and will have no effect on the ROM scanner; mt32-pi will scan and detect their types automatically using the SHA-1 hash of the file.
+
 When multiple ROM sets are available, the default set to load on startup can be set in the [[configuration file]].
 
 ## Switching ROM sets
