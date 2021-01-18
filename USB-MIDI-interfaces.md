@@ -4,17 +4,33 @@ USB MIDI interfaces are commonly used to send and receive MIDI data from a moder
 
 If you want to receive MIDI on the Pi using a USB MIDI interface, any class-compliant interface should work fine. If the interface works on Windows or Linux PCs without requiring any drivers, there's a high chance it will work with mt32-pi.
 
-If you're shopping for a USB MIDI interface, the following devices have been confirmed as working properly by our testers. Feel free to contribute test results with your own MIDI interfaces and we can list known working ones!
- 
-| Manufacturer | Device                                                           | Send | Receive | Comments                                               |
-|--------------|------------------------------------------------------------------|------|---------|--------------------------------------------------------|
-| M-Audio      | [MIDISport 1x1](https://m-audio.com/products/view/midisport-1x1) | ✔    | ✔       | 1 in, 1 out; female DIN sockets. Tested by @nswaldman. |
-| M-Audio      | [Uno](https://m-audio.com/products/view/uno)                     | ✔    | ✔       | 1 in, 1 out; male DIN plugs. Tested by @dwhinham.      |
-| Roland       | [UM-1EX](https://www.roland.com/global/products/um-1ex/)         | ✔    | ❓       | 1 in, 1 out; male DIN plugs. Tested by @Higgy69.       |
-| Roland       | [UM-ONE mk2](https://www.roland.com/global/products/um-one_mk2/) | ✔    | ✔       | 1 in, 1 out; male DIN plugs. Tested by @nswaldman.     |
-| Yamaha       | [UX16](https://uk.yamaha.com/en/products/musical_instruments/keyboards/accessories/ux16) | ❓    | ❌       | Discontinued. Not class compliant. Tested by @jake_worrell.     |
+If you're shopping for a USB MIDI interface, the following devices have been confirmed as working properly (or not) by our testers. Feel free to contribute test results with your own MIDI interfaces and we can list known working ones!
 
-> ⚠️ **Note:** The **Send** column indicates that the device has been tested for **sending** data to mt32-pi (i.e. the USB connection is made with a PC or other device). The **Receive** column indicates that the device has been tested for **receiving** data (the USB connection is with the Raspberry Pi).
+| Manufacturer  | Device          | Send* | Receive† | Comments                                                                                       |
+|---------------|-----------------|-------|----------|------------------------------------------------------------------------------------------------|
+| iConnectivity | [mio]           | ❓     | ✔        | 1 in, 1 out; male DIN plugs. May need [power-up delay](#power-up-delay). Tested by @sdstrowes. |
+| M-Audio       | [MIDISport 1x1] | ✔     | ✔        | 1 in, 1 out; female DIN sockets. Tested by @nswaldman.                                         |
+| M-Audio       | [Uno]           | ✔     | ✔        | 1 in, 1 out; male DIN plugs. May need [power-up delay](#power-up-delay). Tested by @dwhinham.  |
+| Roland        | [UM-1EX]        | ✔     | ❓        | 1 in, 1 out; male DIN plugs. Tested by @Higgy69.                                               |
+| Roland        | [UM-ONE mk2]    | ✔     | ✔        | 1 in, 1 out; male DIN plugs. Tested by @nswaldman.                                             |
+| Yamaha        | [UX16]          | ❓     | ❌        | Discontinued. Not class compliant. Tested by @jake_worrell.                                    |
+
+### Notes
+- __*__ The **Send** column indicates that the device has been tested for **sending** data to mt32-pi (i.e. the **USB connection is made with a PC** or other device).
+- __†__ The **Receive** column indicates that the device has been tested for **receiving** data (the **USB connection is made with the Raspberry Pi**).
+
+## Power-up delay
+
+If you are trying to use a class-compliant USB MIDI interface and it doesn't seem to work or only works in certain ports, it may need some extra time to power up.
+
+Try editing your `cmdline.txt` on the SD card to add `usbpowerdelay=2000` to the end of the first line, i.e. so that it reads:
+```
+fast=true usbpowerdelay=2000
+```
+
+This sets the number of milliseconds to wait between powering on the device and attempting to access it. The default value used when this option isn't set is **510**.
+
+If this works, you can try lowering it in increments to optimize startup time.
 
 ## Cheap/generic USB interfaces
 
@@ -41,3 +57,9 @@ Otherwise, consider purchasing a MIDI interface from a trusted manufacturer.
 [3]: http://www.fm-alive.com/Pages/DXMidi.aspx
 [4]: https://github.com/torvalds/linux/blob/bbf5c979011a099af5dc76498918ed7df445635b/sound/usb/midi.c#L1394-L1406
 [5]: https://lists.debian.org/debian-kernel/2011/05/msg00119.html
+[MIDISport 1x1]: https://m-audio.com/products/view/midisport-1x1
+[mio]: https://www.iconnectivity.com/products/midi/mio
+[UM-1EX]: https://www.roland.com/global/products/um-1ex/
+[UM-ONE mk2]: https://www.roland.com/global/products/um-one_mk2/
+[Uno]: https://m-audio.com/products/view/uno
+[UX16]: https://uk.yamaha.com/en/products/musical_instruments/keyboards/accessories/ux1
