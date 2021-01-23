@@ -36,14 +36,16 @@ The **maximum** USB cable length that has been tested successfully is ~50cm, and
 
 The following USB cables have been tested by users of the MiSTer HAT PCB.
 
-| Name                                            | Length | Success? | Comments                                                           |
-|-------------------------------------------------|--------|----------|--------------------------------------------------------------------|
-| [Innov8 blue A-A]                               | 50cm   | ✔        | Tested by @dwhinham.                                               |
-| [Innov8 white A-A]                              | 30cm   | ✔        | Tested by @dwhinham.                                               |
-| [Ugreen 10369]                                  | 50cm   | ❌        | Sold on Amazon US as "1.5ft". I²C corruption. Tested by @dwhinham. |
-| [USB 3.0 extension] with [male-to-male coupler] | 15cm   | ✔        | Tested by @anakin.                                                 |
-| [TUPower K55 USB 3.0 connector cable super speed A-A](https://www.amazon.de/gp/product/B07TMK4RBJ/) | 50cm   | ❌       | Sold by Amazon DE. I²C corruption/oled screen black. Power+I²S ok. Tested by @bzeiss.               |
-| [AFUNTA A-A USB 3.0-Adapter](https://www.amazon.de/gp/product/B073PWP5FW)  | adapter | ✔ | Sold by Amazon DE. Note: no cable, adapter only! Tested by @bzeiss. | 
+| Name                                                  | Length | Success? | Comments                                                                                             |
+|-------------------------------------------------------|--------|----------|------------------------------------------------------------------------------------------------------|
+| [AFUNTA A-A USB 3.0 adaptor]                          | N/A    | ✔        | Available on Amazon in a few countries. Note: tested with adapter only, no cable! Tested by @bzeiss. |
+| [deleyCON black/blue A-A]                             | 50cm   | ❌        | I²C corruption. Tested by @anakin.                                                                   |
+| [Innov8 blue A-A]                                     | 50cm   | ✔        | Tested by @dwhinham.                                                                                 |
+| [Innov8 white A-A]                                    | 30cm   | ✔        | Tested by @dwhinham.                                                                                 |
+| [TUPower TP-U3-K55]                                   | 50cm   | ❌        | Sold by Amazon DE. I²C corruption/OLED screen black. Power & I²S ok. Tested by @bzeiss.              |
+| [Ugreen 10369]                                        | 50cm   | ❌        | Sold on Amazon US as "1.5ft". I²C corruption. Tested by @dwhinham.                                   |
+| [Ugreen 80789]                                        | 50cm   | ❌        | I²C corruption. Tested by @anakin.                                                                   |
+| [USB 3.0 extension] with [AFUNTA A-A USB 3.0 adaptor] | 15cm   | ✔        | Tested by @anakin.                                                                                   |
 
 ## Setup
 
@@ -149,8 +151,11 @@ You can connect a real SSD1306 too, if you'd like to have both a real display an
 [Issue #59]: https://github.com/dwhinham/mt32-pi/issues/59
 [MiSTer]: https://misterfpga.org/
 
+[AFUNTA A-A USB 3.0 adaptor]: https://www.amazon.com/AFUNTA-Adapters-Micro-B-Extension-Connector/dp/B073PWP5FW
+[deleyCON black/blue A-A]: https://www.amazon.de/dp/B00WHZ6VEU
 [Innov8 blue A-A]: https://www.innov8wholesale.com/p/new-arrivals/usb3-typea-male-usb-adapter-cable/
 [Innov8 white A-A]: https://www.ebay.co.uk/itm/0-3m-White-USB-3-0-Type-A-Male-to-Male-Cable-Connector-for-Radiator-Car-Speaker/233757709167
-[Male-to-male coupler]: https://www.amazon.com/AFUNTA-Adapters-Micro-B-Extension-Connector/dp/B073PWP5FW
+[TUPower TP-U3-K55]: https://www.amazon.de/gp/product/B07TMK4RBJ/
 [Ugreen 10369]: https://www.amazon.co.uk/UGREEN-10369-Data-Transfer-SuperSpeed-etc-Gold-plated/dp/B00P0E3954
+[Ugreen 80789]: https://www.amazon.de/dp/B089FBV4DQ
 [USB 3.0 extension]: https://www.amazon.com/Seadream-SuperSpeed-Female-Extension-2Pack/dp/B06VWQVHZC
