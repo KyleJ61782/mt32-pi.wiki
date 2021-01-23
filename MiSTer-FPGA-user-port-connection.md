@@ -36,16 +36,16 @@ The **maximum** USB cable length that has been tested successfully is ~50cm, and
 
 The following USB cables have been tested by users of the MiSTer HAT PCB.
 
-| Name                                                  | Length | Success? | Comments                                                                                             |
-|-------------------------------------------------------|--------|----------|------------------------------------------------------------------------------------------------------|
-| [AFUNTA A-A USB 3.0 adaptor]                          | N/A    | ✔        | Available on Amazon in a few countries. Note: tested with adapter only, no cable! Tested by @bzeiss. |
-| [deleyCON black/blue A-A]                             | 50cm   | ❌        | I²C corruption. Tested by @anakin.                                                                   |
-| [Innov8 blue A-A]                                     | 50cm   | ✔        | Tested by @dwhinham.                                                                                 |
-| [Innov8 white A-A]                                    | 30cm   | ✔        | Tested by @dwhinham.                                                                                 |
-| [TUPower TP-U3-K55]                                   | 50cm   | ❌        | Sold by Amazon DE. I²C corruption/OLED screen black. Power & I²S ok. Tested by @bzeiss.              |
-| [Ugreen 10369]                                        | 50cm   | ❌        | Sold on Amazon US as "1.5ft". I²C corruption. Tested by @dwhinham.                                   |
-| [Ugreen 80789]                                        | 50cm   | ❌        | I²C corruption. Tested by @anakin.                                                                   |
-| [USB 3.0 extension] with [AFUNTA A-A USB 3.0 adaptor] | 15cm   | ✔        | Tested by @anakin.                                                                                   |
+| Name                                                  | Length | Success? | Comments                                                                                          |
+|-------------------------------------------------------|--------|----------|---------------------------------------------------------------------------------------------------|
+| [AFUNTA A-A USB 3.0 adaptor]                          | N/A    | ✔        | Sold by Amazon in several countries. Note: tested with adapter only, no cable! Tested by @bzeiss. |
+| [deleyCON black/blue A-A]                             | 50cm   | ❌        | I²C corruption. Tested by @anakin.                                                                |
+| [Innov8 blue A-A]                                     | 50cm   | ✔        | Tested by @dwhinham.                                                                              |
+| [Innov8 white A-A]                                    | 30cm   | ✔        | Tested by @dwhinham.                                                                              |
+| [TUPower TP-U3-K55]                                   | 50cm   | ❌        | Sold by Amazon DE. I²C corruption/OLED screen black. Power & I²S ok. Tested by @bzeiss.           |
+| [Ugreen 10369]                                        | 50cm   | ❌        | Sold on Amazon US as "1.5ft". I²C corruption. Tested by @dwhinham.                                |
+| [Ugreen 80789]                                        | 50cm   | ❌        | I²C corruption. Tested by @anakin.                                                                |
+| [USB 3.0 extension] with [AFUNTA A-A USB 3.0 adaptor] | 15cm   | ✔        | Tested by @anakin.                                                                                |
 
 ## Setup
 
