@@ -42,8 +42,8 @@ The following USB cables have been tested by users of the MiSTer HAT PCB.
 | [Innov8 white A-A]                              | 30cm   | ✔        | Tested by @dwhinham.                                               |
 | [Ugreen 10369]                                  | 50cm   | ❌        | Sold on Amazon US as "1.5ft". I²C corruption. Tested by @dwhinham. |
 | [USB 3.0 extension] with [male-to-male coupler] | 15cm   | ✔        | Tested by @anakin.                                                 |
-| [TUPower K55 USB 3.0 connector cable super speed A-A](https://www.amazon.de/gp/product/B07TMK4RBJ/) | 50cm   | ❌       | Sold by Amazon DE. I²C corruption/oled screen black. Power+I²S ok. Tested by @bzeiss               |
-| [AFUNTA A-A USB 3.0-Adapter](https://www.amazon.de/gp/product/B073PWP5FW)  | adapter | ✔ | Sold by Amazon DE. Note: no cable, adapter only! Tested by @bzeiss | 
+| [TUPower K55 USB 3.0 connector cable super speed A-A](https://www.amazon.de/gp/product/B07TMK4RBJ/) | 50cm   | ❌       | Sold by Amazon DE. I²C corruption/oled screen black. Power+I²S ok. Tested by @bzeiss.               |
+| [AFUNTA A-A USB 3.0-Adapter](https://www.amazon.de/gp/product/B073PWP5FW)  | adapter | ✔ | Sold by Amazon DE. Note: no cable, adapter only! Tested by @bzeiss. | 
 
 ## Setup
 
