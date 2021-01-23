@@ -26,6 +26,23 @@ An official MiSTer-endorsed HAT PCB design for the Raspberry Pi is available for
 
 If you have the means to assemble your own, you can find the PCB designs and further information over at the [MiSTer hardware repository](https://github.com/MiSTer-devel/Hardware_MiSTer/tree/master/Addons/MT32PiHat).
 
+## ⚠ IMPORTANT: Cabling considerations
+
+Whether you are connecting the Raspberry Pi to the MiSTer using an off-the-shelf USB 3.0 A-A cable and the MiSTer HAT PCB, or with home-made cabling (e.g. cutting up a USB 3.0 cable or using jumper wires), you **must** use a short cable to ensure reliable operation.
+
+This is because I²C is not really designed to be used over lengths of cable, and so signal degradation can occur due to capacitance in the cable and/or signal reflection. If you experience a corrupted OLED screen display or erratic synth switching behavior (e.g. as in [issue #59]), try a shorter cable.
+
+The **maximum** USB cable length that has been tested successfully is ~50cm, and so this should be considered an "extreme" configuration. It is recommended that you try to find a cable **<30cm** long for a reliable connection. Anything longer is very likely to fail, so please consider this carefully when choosing a cable. Some users have used short jumper wires and still experienced failures because of poor quality of the wires and lack of shielding.
+
+The following USB cables have been tested by users of the MiSTer HAT PCB.
+
+| Name                                            | Length | Success? | Comments                                                           |
+|-------------------------------------------------|--------|----------|--------------------------------------------------------------------|
+| [Innov8 blue A-A]                               | 50cm   | ✔        | Tested by @dwhinham.                                               |
+| [Innov8 white A-A]                              | 30cm   | ✔        | Tested by @dwhinham.                                               |
+| [Ugreen 10369]                                  | 50cm   | ❌        | Sold on Amazon US as "1.5ft". I²C corruption. Tested by @dwhinham. |
+| [USB 3.0 extension] with [male-to-male coupler] | 15cm   | ✔        | Tested by @anakin.                                                 |
+
 ## Setup
 
 Follow the [quick-start guide in the main README](https://github.com/dwhinham/mt32-pi#-quick-start-guide), but ignore the last two steps regarding MIDI and audio connections.
@@ -127,4 +144,11 @@ You can connect a real SSD1306 too, if you'd like to have both a real display an
 [Amiga]: https://github.com/MiSTer-devel/Minimig-AGA_MiSTer
 [AO486]: https://github.com/MiSTer-devel/ao486_MiSTer
 [Atari ST]: https://github.com/MiSTer-devel/AtariST_MiSTer
+[Issue #59]: https://github.com/dwhinham/mt32-pi/issues/59
 [MiSTer]: https://misterfpga.org/
+
+[Innov8 blue A-A]: https://www.innov8wholesale.com/p/new-arrivals/usb3-typea-male-usb-adapter-cable/
+[Innov8 white A-A]: https://www.ebay.co.uk/itm/0-3m-White-USB-3-0-Type-A-Male-to-Male-Cable-Connector-for-Radiator-Car-Speaker/233757709167
+[Male-to-male coupler]: https://www.amazon.com/AFUNTA-Adapters-Micro-B-Extension-Connector/dp/B073PWP5FW
+[Ugreen 10369]: https://www.amazon.co.uk/UGREEN-10369-Data-Transfer-SuperSpeed-etc-Gold-plated/dp/B00P0E3954
+[USB 3.0 extension]: https://www.amazon.com/Seadream-SuperSpeed-Female-Extension-2Pack/dp/B06VWQVHZC
