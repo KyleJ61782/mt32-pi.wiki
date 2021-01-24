@@ -4,6 +4,8 @@ The [MiSTer FPGA platform][MiSTer] is an open-source project that can emulate vi
 
 Many cores are available, and some are able to use external MIDI hardware, such as the [AO486], [Atari ST], and [Minimig (Amiga)][Amiga] cores. This makes it possible to use mt32-pi with these cores.
 
+Whilst MiSTer does allow you to run Munt and FluidSynth on its built-in Hard Processor System (HPS), there are severe limitations. See the [[FAQ]] for more information on why you might consider using mt32-pi with your MiSTer.
+
 ## User port connection
 
 For convenience, mt32-pi and the MiSTer project have collaborated to develop a solution to directly connect the Raspberry Pi to the MiSTer, without the need for separate power, audio, or MIDI cabling.
