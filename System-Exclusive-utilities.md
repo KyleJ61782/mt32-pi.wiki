@@ -8,6 +8,7 @@ These utilities have been written with mt32-pi in mind and offer specific comman
 |-------------------|---------------|--------------------------------------------------------------------|
 | [mpuctl]          | MS-DOS        | Included with the MiSTer FPGA project, aimed at AO486 users.       |
 | [mt32-pi-control] | Amiga, MS-DOS | Has some nice features for sending SC-55 graphics from .BMP files. |
+| [RaspMIDI]        | Amiga         | Graphical tool for Workbench built with MUI.                       |
 
 ## Generic SysEx utilities
 
@@ -29,4 +30,5 @@ These utilities can be used for either sending binary .SYX files, or ASCII hex s
 [mpuctl]: https://github.com/MiSTer-devel/ao486_MiSTer/tree/master/sw/mpuctl
 [mt32-pi-control]: https://github.com/gmcn42/mt32-pi-control
 [Pocket MIDI]: https://www.morson.jp/pocketmidi-webpage/
+[RaspMIDI]: http://aminet.net/package/mus/midi/RaspMIDI
 [SendSX]: https://www.bome.com/products/sendsx
