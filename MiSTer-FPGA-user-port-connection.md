@@ -30,6 +30,8 @@ An official MiSTer-endorsed HAT PCB design for the Raspberry Pi is available for
 
 If you have the means to assemble your own, you can find the PCB designs and further information over at the [MiSTer hardware repository](https://github.com/MiSTer-devel/Hardware_MiSTer/tree/master/Addons/MT32PiHat).
 
+<br clear="right"/>
+
 ## ⚠ IMPORTANT: Cabling considerations
 
 Whether you are connecting the Raspberry Pi to the MiSTer using an off-the-shelf USB 3.0 A-A cable and the MiSTer HAT PCB, or with home-made cabling (e.g. cutting up a USB 3.0 cable or using jumper wires), you **must** use a short cable to ensure reliable operation.
