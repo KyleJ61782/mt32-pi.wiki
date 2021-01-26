@@ -46,6 +46,7 @@ The following USB cables have been tested by users of the MiSTer HAT PCB.
 |-------------------------------------------------------|--------|----------|---------------------------------------------------------------------------------------------------|
 | [AFUNTA A-A USB 3.0 adaptor]                          | N/A    | ✔        | Sold by Amazon in several countries. Note: tested with adapter only, no cable! Tested by @bzeiss. |
 | [deleyCON black/blue A-A]                             | 50cm   | ❌        | I²C corruption. Tested by @anakin.                                                                |
+| [Good Connections black A-A]                          | 50cm   | ❌       | I²C corruption. Tested by @bzeiss.
 | [Innov8 blue A-A]                                     | 50cm   | ✔        | Tested by @dwhinham.                                                                              |
 | [Innov8 white A-A]                                    | 30cm   | ✔        | Tested by @dwhinham.                                                                              |
 | [TUPower TP-U3-K55]                                   | 50cm   | ❌        | Sold by Amazon DE. I²C corruption/OLED screen black. Power & I²S ok. Tested by @bzeiss.           |
@@ -165,3 +166,4 @@ You can connect a real SSD1306 too, if you'd like to have both a real display an
 [Ugreen 10369]: https://www.amazon.co.uk/UGREEN-10369-Data-Transfer-SuperSpeed-etc-Gold-plated/dp/B00P0E3954
 [Ugreen 80789]: https://www.amazon.de/dp/B089FBV4DQ
 [USB 3.0 extension]: https://www.amazon.com/Seadream-SuperSpeed-Female-Extension-2Pack/dp/B06VWQVHZC
+[Good Connections black A-A]: https://www.amazon.de/gp/product/B007GLGLQ8
