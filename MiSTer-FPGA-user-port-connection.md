@@ -43,7 +43,7 @@ The **maximum** USB cable length that has been tested successfully is ~50cm, and
 The following USB cables have been tested by users of the MiSTer HAT PCB.
 
 | Name                                                  | Length | Success? | Comments                                                                                          |
-|-------------------------------------------------------|--------|----------|---------------------------------------------------------------------------------------------------|
+|-------------------------------------------------------|:------:|:--------:|---------------------------------------------------------------------------------------------------|
 | [AFUNTA A-A USB 3.0 adaptor]                          | N/A    | ✔        | Sold by Amazon in several countries. Note: tested with adapter only, no cable! Tested by @bzeiss. |
 | [deleyCON black/blue A-A]                             | 50cm   | ❌        | I²C corruption. Tested by @anakin.                                                                |
 | [Good Connections black A-A]                          | 50cm   | ❌       | I²C corruption. Tested by @bzeiss.
@@ -123,34 +123,38 @@ Alternatively, you can cut the +5V connection between MiSTer and Raspberry Pi, a
 
 ## Pinout
 
-Use this pinout if you'd like to build your own custom MiSTer interface. This pinout can be interpreted as if you had cut off the Standard-B plug from a USB cable and were attaching the exposed wires to the Raspberry Pi.
+Use this pinout if you'd like to build your own custom MiSTer interface. This pinout can be interpreted as if you had cut a USB cable in half and were attaching the exposed wires to the Raspberry Pi.
 
 You can omit some of the connections if you don't want certain features. For example, if you don't want to use the MiSTer OSD integration, don't connect the I²C SDA and SCL signals. If you don't want to send audio back to the MiSTer for mixing, don't connect any of the I²S signals.
 
 You can connect a real SSD1306 too, if you'd like to have both a real display and make use of the OSD integration. Just connect your display as usual to the I²C SCL and SDA signals of both the Pi and the MiSTer.
 
-| USB pin | USB name  | Signal        | Wire color | Raspberry Pi pin   |
-|---------|-----------|---------------|:----------:|--------------------|
-| 1       | VBUS      | +5V           |   ![Red]   | 2 (see note below) |
-| 2       | D-        | TX (MIDI out) |  ![White]  | 10                 |
-| 3       | D+        | I²C SDA       |  ![Green]  | 3                  |
-| 4       | GND       | GND           |  ![Black]  | 6                  |
-| 5       | TX-       | I²S WS        |  ![Blue]   | 35                 |
-| 6       | TX+       | N/C           | ![Yellow]  | N/C                |
-| 7       | GND_DRAIN | I²C SCL       |    N/A     | 5                  |
-| 8       | RX-       | I²S DAT       | ![Purple]  | 40                 |
-| 9       | RX+       | I²S BCLK      | ![Orange]  | 12                 |
+| USB pin | USB name* |    Signal*    |      Wire color‡       | Raspberry Pi pin |
+|:-------:|:---------:|:-------------:|:----------------------:|:----------------:|
+|    1    |   VBUS    |     +5V†      |         ![Red]         |        2         |
+|    2    |    D-     | TX (MIDI out) |        ![White]        |        10        |
+|    3    |    D+     |    I²C SDA    |        ![Green]        |        3         |
+|    4    |    GND    |      GND      |        ![Black]        |        6         |
+|    5    |    RX-    |    I²S WS     |  ![Blue] or ![Purple]  |        35        |
+|    6    |    RX+    | RX (MIDI in)§ | ![Yellow] or ![Orange] |        8         |
+|    7    | GND_DRAIN |    I²C SCL    |       Bare wire        |        5         |
+|    8    |    TX-    |    I²S DAT    |  ![Purple] or ![Blue]  |        40        |
+|    9    |    TX+    |   I²S BCLK    | ![Orange] or ![Yellow] |        12        |
 
-> ⚠ **Note**: Do not connect +5V if you want to use an external power supply for the Raspberry Pi.
+### Notes
+- __*__ Signal names are as seen from the MiSTer side.
+- __†__ Do not connect +5V if you want to use an external power supply for the Raspberry Pi.
+- __‡__ Wire colors for the RX and TX differential pairs could be swapped depending on which half of a cut USB cable you may be using.
+- __§__ Optional, not currently used by mt32-pi.
 
 [Black]: https://via.placeholder.com/64x16/000000/000000?text=+
-[Blue]: https://via.placeholder.com/64x16/0000ff/000000?text=+
+[Blue]: https://via.placeholder.com/24x16/0000ff/000000?text=+
 [Green]: https://via.placeholder.com/64x16/008000/000000?text=+
-[Orange]: https://via.placeholder.com/64x16/ffa500/000000?text=+
-[Purple]: https://via.placeholder.com/64x16/800080/000000?text=+
+[Orange]: https://via.placeholder.com/24x16/ffa500/000000?text=+
+[Purple]: https://via.placeholder.com/24x16/800080/000000?text=+
 [Red]: https://via.placeholder.com/64x16/ff0000/000000?text=+
 [White]: https://via.placeholder.com/64x16/ffffff/000000?text=+
-[Yellow]: https://via.placeholder.com/64x16/ffff00/000000?text=+
+[Yellow]: https://via.placeholder.com/24x16/ffff00/000000?text=+
 
 [Amiga]: https://github.com/MiSTer-devel/Minimig-AGA_MiSTer
 [AO486]: https://github.com/MiSTer-devel/ao486_MiSTer
