@@ -10,7 +10,7 @@ Whilst MiSTer does allow you to run Munt and FluidSynth on its built-in Hard Pro
 
 For convenience, mt32-pi and the MiSTer project have collaborated to develop a solution to directly connect the Raspberry Pi to the MiSTer, without the need for separate power, audio, or MIDI cabling.
 
-MiSTer provides a "user port" that provides direct access to some of the FPGA's GPIO pins, as well as power. The physical connector is a USB 3.0 Standard-A receptacle.
+MiSTer's I/O board provides a "user port" that provides direct access to some of the FPGA's GPIO pins, as well as power. The physical connector is a USB 3.0 Standard-A receptacle.
 
 > ⚠ **Note**: MiSTer's user port is **not** a USB port - the USB receptacle was chosen because they are inexpensive and widely available.
 
@@ -123,29 +123,31 @@ Alternatively, you can cut the +5V connection between MiSTer and Raspberry Pi, a
 
 ## Pinout
 
-Use this pinout if you'd like to build your own custom MiSTer interface. This pinout can be interpreted as if you had cut a USB cable in half and were attaching the exposed wires to the Raspberry Pi.
+Use this pinout if you'd like to build your own custom MiSTer interface.
 
-You can omit some of the connections if you don't want certain features. For example, if you don't want to use the MiSTer OSD integration, don't connect the I²C SDA and SCL signals. If you don't want to send audio back to the MiSTer for mixing, don't connect any of the I²S signals.
+- The leftmost two columns are for when constructing a USB cable to connect to the user port.
+- If you want to connect a DE-10 Nano directly to a Raspberry Pi without an I/O board or USB cable, use the rightmost two columns and refer to your DE-10 Nano's manual for the pin positions.
+- You can omit some of the connections if you don't want certain features. For example, if you don't want to use the MiSTer OSD integration, don't connect the I²C SDA and SCL signals. If you don't want to send audio back to the MiSTer for mixing, don't connect any of the I²S signals.
+- You can connect a real SSD1306 OLED display too, if you'd like to have both a real display and make use of the OSD integration. Just connect your display as usual to the I²C SCL and SDA signals of both the Pi and the MiSTer.
 
-You can connect a real SSD1306 too, if you'd like to have both a real display and make use of the OSD integration. Just connect your display as usual to the I²C SCL and SDA signals of both the Pi and the MiSTer.
-
-| USB pin | USB name* |    Signal*    |      Wire color‡       | Raspberry Pi pin |
-|:-------:|:---------:|:-------------:|:----------------------:|:----------------:|
-|    1    |   VBUS    |     +5V†      |         ![Red]         |        2         |
-|    2    |    D-     | TX (MIDI out) |        ![White]        |        10        |
-|    3    |    D+     |    I²C SDA    |        ![Green]        |        3         |
-|    4    |    GND    |      GND      |        ![Black]        |        6         |
-|    5    |    RX-    |    I²S WS     |  ![Blue] or ![Purple]  |        35        |
-|    6    |    RX+    | RX (MIDI in)§ | ![Yellow] or ![Orange] |        8         |
-|    7    | GND_DRAIN |    I²C SCL    |       Bare wire        |        5         |
-|    8    |    TX-    |    I²S DAT    |  ![Purple] or ![Blue]  |        40        |
-|    9    |    TX+    |   I²S BCLK    | ![Orange] or ![Yellow] |        12        |
+| USB pin (user port) | USB signal name* | MiSTer signal name* |      Wire color‡       | Raspberry Pi pin | DE-10 Nano Arduino pin§ |
+|:-------------------:|:----------------:|:-------------------:|:----------------------:|:----------------:|:-----------------------:|
+|          1          |       VBUS       |        +5V          |         ![Red]         |        2†        |          VCC5           |
+|          2          |        D-        |    TX (MIDI out)    |        ![White]        |        10        |           SDA           |
+|          3          |        D+        |       I²C SDA       |        ![Green]        |        3         |           SCL           |
+|          4          |       GND        |         GND         |        ![Black]        |        6         |           GND           |
+|          5          |       RX-        |       I²S DAT       |  ![Blue] or ![Purple]  |        40        |         D10/SS          |
+|          6          |       RX+        |      I²S BCLK       | ![Yellow] or ![Orange] |        12        |        D11/MOSI         |
+|          7          |    GND_DRAIN     |       I²C SCL       |       Bare wire        |        5         |        D12/MISO         |
+|          8          |       TX-        |       I²S WS        |  ![Purple] or ![Blue]  |        35        |         D13/SCK         |
+|          9          |       TX+        |    RX (MIDI in)     | ![Orange] or ![Yellow] |        8¶        |           D8            |
 
 ### Notes
-- __*__ Signal names are as seen from the MiSTer side.
+- __*__ Signal names are as seen from the MiSTer side (i.e. USB pin 2 is MIDI out FROM the MiSTer).
 - __†__ Do not connect +5V if you want to use an external power supply for the Raspberry Pi.
 - __‡__ Wire colors for the RX and TX differential pairs could be swapped depending on which half of a cut USB cable you may be using.
-- __§__ Optional, not currently used by mt32-pi.
+- __¶__ Optional, not currently used by mt32-pi.
+- __§__ This column is for connecting a DE-10 Nano directly to a Raspberry Pi. Refer to page 30 of the [DE-10 Nano User Manual] to locate the pin positions.
 
 [Black]: https://via.placeholder.com/64x16/000000/000000?text=+
 [Blue]: https://via.placeholder.com/24x16/0000ff/000000?text=+
@@ -159,6 +161,7 @@ You can connect a real SSD1306 too, if you'd like to have both a real display an
 [Amiga]: https://github.com/MiSTer-devel/Minimig-AGA_MiSTer
 [AO486]: https://github.com/MiSTer-devel/ao486_MiSTer
 [Atari ST]: https://github.com/MiSTer-devel/AtariST_MiSTer
+[DE-10 Nano User Manual]: https://software.intel.com/content/www/us/en/develop/articles/de10-nano-development-board-user-manual.html
 [Issue #59]: https://github.com/dwhinham/mt32-pi/issues/59
 [MiSTer]: https://misterfpga.org/
 
