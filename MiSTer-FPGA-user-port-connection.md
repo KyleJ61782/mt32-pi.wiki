@@ -143,7 +143,7 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 |          9          |       TX+        |    RX (MIDI in)     | ![Orange] or ![Yellow] |        8¶        |           D8            |
 
 ### Notes
-- __*__ Signal names are as seen from the MiSTer side (i.e. USB pin 2 is MIDI out FROM the MiSTer).
+- __*__ Signal names are as seen from the MiSTer side (i.e. USB pin 2 is MIDI out FROM the MiSTer). The "USB signal name" is simply for cross-referencing the original purpose of the USB pin; the "MiSTer signal name" is what is **actually** being delivered on that pin.
 - __†__ Do not connect +5V if you want to use an external power supply for the Raspberry Pi.
 - __‡__ Wire colors for the RX and TX differential pairs could be swapped depending on which half of a cut USB cable you may be using.
 - __¶__ Optional, not currently used by mt32-pi.
