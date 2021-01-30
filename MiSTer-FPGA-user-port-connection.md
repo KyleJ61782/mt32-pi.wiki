@@ -125,7 +125,7 @@ Alternatively, you can cut the +5V connection between MiSTer and Raspberry Pi, a
 
 Use this pinout if you'd like to build your own custom MiSTer interface.
 
-- The leftmost two columns are for when constructing a USB cable to connect to the user port.
+- The leftmost five columns are for when constructing a USB cable to connect between the user port and a Raspberry Pi.
 - If you want to connect a DE-10 Nano directly to a Raspberry Pi without an I/O board or USB cable, use the rightmost two columns and refer to your DE-10 Nano's manual for the pin positions.
 - You can omit some of the connections if you don't want certain features. For example, if you don't want to use the MiSTer OSD integration, don't connect the I²C SDA and SCL signals. If you don't want to send audio back to the MiSTer for mixing, don't connect any of the I²S signals.
 - You can connect a real SSD1306 OLED display too, if you'd like to have both a real display and make use of the OSD integration. Just connect your display as usual to the I²C SCL and SDA signals of both the Pi and the MiSTer.
