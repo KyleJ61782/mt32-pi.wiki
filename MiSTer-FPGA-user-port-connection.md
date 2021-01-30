@@ -30,6 +30,8 @@ An official MiSTer-endorsed HAT PCB design for the Raspberry Pi is available for
 
 If you have the means to assemble your own, you can find the PCB designs and further information over at the [MiSTer hardware repository](https://github.com/MiSTer-devel/Hardware_MiSTer/tree/master/Addons/MT32PiHat).
 
+> ⚠ **Note**: A MiSTer I/O board verion 5.6 or later is required to use the HAT. It may be possible to use earlier versions with minor modifications.
+
 <br clear="right"/>
 
 ## ⚠ IMPORTANT: Cabling considerations
