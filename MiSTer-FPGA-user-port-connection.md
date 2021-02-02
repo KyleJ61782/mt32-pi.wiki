@@ -46,6 +46,7 @@ The following USB cables have been tested by users of the MiSTer HAT PCB.
 
 | Name                                                  | Length | Success? | Comments                                                                                          |
 |-------------------------------------------------------|:------:|:--------:|---------------------------------------------------------------------------------------------------|
+| [ADT-LINK USB 3.0 flat cable]                         | 5-20cm |    ❌     | I²C corruption. 5cm, 10cm, 15cm, and 20cm all fail. Tested by @anakin.                            |
 | [AFUNTA A-A USB 3.0 adaptor]                          |  N/A   |    ✔     | Sold by Amazon in several countries. Note: tested with adapter only, no cable! Tested by @bzeiss. |
 | [Good Connections black A-A]                          |  50cm  |    ❌     | I²C corruption. Tested by @bzeiss.                                                                |
 | [InLine USB 3.0 cable, A-A (35203)]                   |  30cm  |    ✔     | Tested by @bzeiss.                                                                                |
@@ -169,6 +170,7 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 [Issue #59]: https://github.com/dwhinham/mt32-pi/issues/59
 [MiSTer]: https://misterfpga.org/
 
+[ADT-LINK USB 3.0 flat cable]: https://www.aliexpress.com/item/4000300793063.html
 [AFUNTA A-A USB 3.0 adaptor]: https://www.amazon.com/AFUNTA-Adapters-Micro-B-Extension-Connector/dp/B073PWP5FW
 [deleyCON black/blue A-A]: https://www.amazon.de/dp/B00WHZ6VEU
 [Good Connections black A-A]: https://www.amazon.de/gp/product/B007GLGLQ8
