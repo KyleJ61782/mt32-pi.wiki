@@ -13,19 +13,19 @@ There are currently three different LCD drivers, which are detailed in the follo
 [<img width="280rem" align="right" src="images/hd44780_20x4.jpg">](images/hd44780_20x4.jpg)
 
 This driver is for connecting a traditional HD44780 or compatible (e.g. Winstar WS0010/Raystar RS0010) character display directly to the Pi's GPIO pins in 4-bit mode.
-Currently, only 20x2 and 20x4 displays are supported.
+Currently, only 20x2 and 20x4 displays are supported. Rotation is not supported.
 
 Consult your display's datasheet to determine the correct LCD pins to connect to the GPIOs. The current pinout is as follows:
 
 | LCD signal | Physical Raspberry Pi pin | BCM pin |
-|------------|---------------------------|---------|
-| `RS`       | 19                        | 10      |
-| `RW`       | 21                        | 9       |
-| `EN`       | 23                        | 11      |
-| `D4`       | 27                        | 0       |
-| `D5`       | 29                        | 5       |
-| `D6`       | 31                        | 6       |
-| `D7`       | 33                        | 13      |
+|:----------:|:-------------------------:|:-------:|
+|     RS     |            19             |   10    |
+|     RW     |            21             |    9    |
+|     EN     |            23             |   11    |
+|     D4     |            27             |    0    |
+|     D5     |            29             |    5    |
+|     D6     |            31             |    6    |
+|     D7     |            33             |   13    |
 
 You will also need to connect a power source and ground to your display. Consult its datasheet to see if it requires 3.3V or 5V. You should be able to use the Pi's 3.3V, 5V, and ground pins as necessary, but **check the datasheet** to ensure the display doesn't draw more current than the Pi can deliver safely.
 
@@ -47,7 +47,7 @@ As with all I²C devices, you must know the LCD's I²C address in order for it t
 
 The SSD1306 controller is found in mini 128x32 and 128x64 OLED displays, which are well-known for their use in FlashFloppy/Gotek devices. They can be found for very little money on eBay and AliExpress.
 
-Currently, only 128x32 and 128x64 variants are supported. These displays usually have an I²C address of `0x3c`.
+Currently, only 128x32 and 128x64 variants are supported. These displays can be inverted using the `rotation` configuration file option. These displays usually have an I²C address of `0x3c`.
 
 Some displays can be used with both I²C and SPI interfaces and may need to be reconfigured by setting some resistors on the back of the assembly. mt32-pi currently only supports I²C displays, so read your display's documentation to learn how to put it into I²C mode.
 
