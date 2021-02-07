@@ -6,14 +6,14 @@ If you want to receive MIDI on the Pi using a USB MIDI interface, any class-comp
 
 If you're shopping for a USB MIDI interface, the following devices have been confirmed as working properly (or not) by our testers. Feel free to contribute test results with your own MIDI interfaces and we can list known working ones!
 
-| Manufacturer  | Device          | Send* | Receive† | Comments                                                                                       |
-|---------------|-----------------|-------|----------|------------------------------------------------------------------------------------------------|
-| iConnectivity | [mio]           | ❓     | ✔        | 1 in, 1 out; male DIN plugs. May need [power-up delay](#power-up-delay). Tested by @sdstrowes. |
-| M-Audio       | [MIDISport 1x1] | ✔     | ✔        | 1 in, 1 out; female DIN sockets. Tested by @nswaldman.                                         |
-| M-Audio       | [Uno]           | ✔     | ✔        | 1 in, 1 out; male DIN plugs. May need [power-up delay](#power-up-delay). Tested by @dwhinham.  |
-| Roland        | [UM-1EX]        | ✔     | ❓        | 1 in, 1 out; male DIN plugs. Tested by @Higgy69.                                               |
-| Roland        | [UM-ONE mk2]    | ✔     | ✔        | 1 in, 1 out; male DIN plugs. Tested by @nswaldman.                                             |
-| Yamaha        | [UX16]          | ❓     | ❌        | Discontinued. Not class compliant. Tested by @jake_worrell.                                    |
+| Manufacturer  | Device          | Send* | Receive† | Comments                                                                                                                                                      |
+|---------------|-----------------|:-----:|:--------:|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| iConnectivity | [mio]           |   ❓   |    ✔     | 1 in, 1 out; male DIN plugs. May need [power-up delay](#power-up-delay). Tested by @sdstrowes.                                                                |
+| M-Audio       | [MIDISport 1x1] |   ✔   |    ✔     | 1 in, 1 out; female DIN sockets. Tested by @nswaldman.                                                                                                        |
+| M-Audio       | [Uno]           |   ✔   |   ✔/❌    | 1 in, 1 out; male DIN plugs. May need [power-up delay](#power-up-delay). Some revisions may be unreliable for use as receiver on the Pi. Tested by @dwhinham. |
+| Roland        | [UM-1EX]        |   ✔   |    ❓     | 1 in, 1 out; male DIN plugs. Tested by @Higgy69.                                                                                                              |
+| Roland        | [UM-ONE mk2]    |   ✔   |    ✔     | 1 in, 1 out; male DIN plugs. Tested by @nswaldman.                                                                                                            |
+| Yamaha        | [UX16]          |   ❓   |    ❌     | Discontinued. Not class compliant. Tested by @jake_worrell.                                                                                                   |
 
 ### Notes
 - __*__ The **Send** column indicates that the device has been tested for **sending** data to mt32-pi (i.e. the **USB connection is made with a PC** or other device).
