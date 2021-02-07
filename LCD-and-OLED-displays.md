@@ -41,11 +41,13 @@ These displays are very convenient as they only need 4 wires to connect to the P
 
 As with all I²C devices, you must know the LCD's I²C address in order for it to work. You should be able to find its address on the datasheet, or the "backpack" may have jumpers to configure the address. In case of doubt, you can connect the display and use Linux to discover your display using the [same procedure described in the DAC section](#-finding-the-i2c-address-of-your-DAC).
 
+<br clear="right"/>
+
 ### SSD1306 I²C driver (`ssd1306_i2c`)
 
 [<img width="280rem" align="right" src="images/ssd1306_128x32.jpg">](images/ssd1306_128x32.jpg)
 
-The SSD1306 controller is found in mini 128x32 and 128x64 OLED displays, which are well-known for their use in FlashFloppy/Gotek devices. They can be found for very little money on eBay and AliExpress.
+The SSD1306 controller is found in mini 0.91"/0.96" 128x32 and 128x64 OLED displays, which are well-known for their use in FlashFloppy/Gotek devices. They can be found for very little money on eBay and AliExpress.
 
 Currently, only 128x32 and 128x64 variants are supported. These displays can be inverted using the `rotation` configuration file option. These displays usually have an I²C address of `0x3c`.
 
@@ -53,21 +55,35 @@ Some displays can be used with both I²C and SPI interfaces and may need to be r
 
 This driver should also work with SSD1309 displays such as the [Diymore 2.42" OLED][2.42" OLED], but the display may need some small modifications to ensure it is in I²C mode, that the address is correct, and to deal with any reset signals.
 
+<br clear="right"/>
+
+### SH1106 I²C driver (`sh1106_i2c`)
+
+[<img width="280rem" align="right" src="images/sh1106_128x64.jpg">](images/sh1106_128x64.jpg)
+
+This controller is very similar to the SSD1306 and is found in the larger 1.3" modules, except the framebuffer is 132 pixels wide instead of 128, and can only be addressed one page at a time, so the update routines are slightly different. Despite the larger framebuffer, most modules still only have a physical pixel width of 128.
+
+Again, these devices usually have an I²C address of `0x3c`.
+
+<br clear="right"/>
+
 ## Compatibility
 
 The following displays and configurations have been confirmed as working by our testers. Please note the necessary configuration file options.
 
-| Manufacturer   | Device          | Config file options                                                        | Comments                                                                                                                                                                 |
-|----------------|-----------------|----------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| BuyDisplay.com | [2002-1 Series] | `type = hd44780_i2c`, `width = 20`, `height = 2`, `i2c_lcd_address = 27`   | Very bright and inexpensive 20x2 LCD. Tested by @dwhinham.                                                                                                               |
-| Diymore        | [2.42" OLED]    | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c` | Large 128x64 OLED. Requires modifications: R4 removed, R3 shorted, R5 shorted, DC tied to GND, RES tied to GND via a 10K pull-down resistor [[1]]. Tested by @flynnsbit. |
-| Generic        | [128x32 OLED]   | `type = ssd1306_i2c`, `width = 128`, `height = 32`, `i2c_lcd_address = 3c` | Extremely cheap yet nice and bright mini OLED. Widely available on AliExpress and eBay. Tested by @dwhinham.                                                             |
-| Generic        | [128x64 OLED]   | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c` | Similar to the 32 pixel high OLED, just with more rows. Tested by @dwhinham.                                                                                             |
-| Raystar        | [REC002004B]    | `type = hd44780_4bit`, `width = 20`, `height = 4`                          | High-contrast 20x4 OLED display. Tested by @dwhinham.                                                                                                                    |
+| Manufacturer   | Device              | Config file options                                                        | Comments                                                                                                                                                                 |
+|----------------|---------------------|----------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BuyDisplay.com | [2002-1 Series]     | `type = hd44780_i2c`, `width = 20`, `height = 2`, `i2c_lcd_address = 27`   | Very bright and inexpensive 20x2 LCD. Tested by @dwhinham.                                                                                                               |
+| Diymore        | [1.3" OLED]         | `type = sh1106_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c`  | Small 128x64 OLED. Widely available on AliExpress and eBay. Tested by @dwhinham.                                                                                         |
+| Diymore        | [2.42" OLED]        | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c` | Large 128x64 OLED. Requires modifications: R4 removed, R3 shorted, R5 shorted, DC tied to GND, RES tied to GND via a 10K pull-down resistor [[1]]. Tested by @flynnsbit. |
+| Generic        | [0.91" 128x32 OLED] | `type = ssd1306_i2c`, `width = 128`, `height = 32`, `i2c_lcd_address = 3c` | Extremely cheap yet nice and bright mini OLED. Widely available on AliExpress and eBay. Tested by @dwhinham.                                                             |
+| Generic        | [0.96" 128x64 OLED] | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c` | Similar to the 32 pixel high OLED, just with more rows. Tested by @dwhinham.                                                                                             |
+| Raystar        | [REC002004B]        | `type = hd44780_4bit`, `width = 20`, `height = 4`                          | High-contrast 20x4 OLED display. Tested by @dwhinham.                                                                                                                    |
 
 [1]: https://forum.arduino.cc/index.php?topic=442255.30
-[128x32 OLED]: https://www.aliexpress.com/item/32661842518.html
-[128x64 OLED]: https://www.aliexpress.com/item/32233334632.html
+[0.91" 128x32 OLED]: https://www.aliexpress.com/item/32661842518.html
+[0.96" 128x64 OLED]: https://www.aliexpress.com/item/32233334632.html
+[1.3" OLED]: https://www.diymore.cc/products/diymore-1-3-inch-oled-lcd-display-module-4pin-iic-i2c-interface-ssh1106-128-64-128-64-for-arduino-raspberry-pi-3-3v-5v
 [2.42" OLED]: https://www.diymore.cc/products/2-42-inch-12864-oled-display-module-iic-i2c-spi-serial-for-arduino-c51-stm32-green-white-blue-yellow
 [2002-1 Series]: https://www.buydisplay.com/character-lcd-display-module/20x2-character
 [I²C backpack]: https://www.adafruit.com/product/292
