@@ -124,9 +124,9 @@ avoid_warnings=2
 
 > ⚠ **Note**: This is not recommended; a better solution would be to find a stronger PSU that doesn't suffer as much voltage drop under load, and/or a less resistive cable between the user port and the Raspberry Pi. Please ensure your Raspberry Pi's CPU is heatsinked, as it's not known if this option disables thermal throttling!
 
-Alternatively, you can cut the +5V connection between MiSTer and Raspberry Pi, and use a dedicated power supply for the Raspberry Pi.
+Alternatively, you can cut the +5V connection between MiSTer and Raspberry Pi, and use a dedicated power supply for the Raspberry Pi. If you use the MiSTer HAT, simply turn off the switch to achieve this.
 
-> ⚠ **Note**: When powering the Raspberry Pi separately, turn **off** the switch on the MiSTer HAT. Otherwise, the Raspberry Pi's PSU will begin powering the MiSTer, resulting in further loss of power to the Raspberry Pi.
+> ⚠ **Note**: Make sure you turn off the switch when powering the Raspberry Pi externally. Otherwise, the Pi's PSU will begin powering the MiSTer, resulting in further loss of power to the Pi.
 
 ## Pinout
 
