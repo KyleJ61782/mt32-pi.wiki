@@ -126,6 +126,8 @@ avoid_warnings=2
 
 Alternatively, you can cut the +5V connection between MiSTer and Raspberry Pi, and use a dedicated power supply for the Raspberry Pi.
 
+> ⚠ **Note**: When powering the Raspberry Pi separately, turn **off** the switch on the MiSTer HAT. Otherwise, the Raspberry Pi's PSU will begin powering the MiSTer, resulting in further loss of power to the Raspberry Pi.
+
 ## Pinout
 
 Use this pinout if you'd like to build your own custom MiSTer interface.
