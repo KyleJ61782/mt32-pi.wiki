@@ -7,3 +7,7 @@ You can build a simple circuit based on an opto-isolator, a diode, and a few res
 
 ## Breadboard example
 ![](images/gpio_midi_bb.svg)
+
+***
+
+Alternative version based on 6N138 chip (see first picture with schematic): [http://sandsoftwaresound.net/5-pin-midi-interface-arduino/](http://sandsoftwaresound.net/5-pin-midi-interface-arduino/)
