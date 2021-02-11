@@ -54,6 +54,7 @@ The following USB cables have been tested by users of the MiSTer HAT PCB.
 | [Innov8 blue A-A]                                     |  50cm  |    ✔     | Tested by @dwhinham.                                                                              |
 | [Innov8 white A-A]                                    |  30cm  |    ✔     | Tested by @dwhinham.                                                                              |
 | [TUPower TP-U3-K55]                                   |  50cm  |    ❌     | Sold by Amazon DE. I²C corruption/OLED screen black. Power & I²S ok. Tested by @bzeiss.           |
+| [Tomost Short USB 3.0 A-A]                            |  20cm  |    ✔     | Sold by Amazon UK. Tested by @allyourbasekris and @zoopster.                                      |
 | [USB 3.0 extension] with [AFUNTA A-A USB 3.0 adaptor] |  15cm  |    ✔     | Tested by @anakin.                                                                                |
 | [Ugreen 10369]                                        |  50cm  |    ❌     | Sold on Amazon US as "1.5ft". I²C corruption. Tested by @dwhinham.                                |
 | [Ugreen 80789]                                        |  50cm  |    ❌     | I²C corruption. Tested by @anakin.                                                                |
@@ -180,6 +181,7 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 [Innov8 black right-angle A-A]: https://www.ebay.co.uk/itm/USB-3-0-Type-A-90-Right-Angle-Male-to-Right-Angle-Male-Data-Cable-Connector/232760169263
 [Innov8 blue A-A]: https://www.ebay.co.uk/itm/0-5m-USB-3-0-A-type-Male-to-Male-M-M-Extension-Cable-For-Hard-Disk-Radiator/233805560223
 [Innov8 white A-A]: https://www.ebay.co.uk/itm/0-3m-White-USB-3-0-Type-A-Male-to-Male-Cable-Connector-for-Radiator-Car-Speaker/233757709167
+[Tomost Short USB 3.0 A-A]: https://www.amazon.co.uk/gp/product/B07SMW2766
 [TUPower TP-U3-K55]: https://www.amazon.de/gp/product/B07TMK4RBJ/
 [Ugreen 10369]: https://www.amazon.co.uk/UGREEN-10369-Data-Transfer-SuperSpeed-etc-Gold-plated/dp/B00P0E3954
 [Ugreen 80789]: https://www.amazon.de/dp/B089FBV4DQ
