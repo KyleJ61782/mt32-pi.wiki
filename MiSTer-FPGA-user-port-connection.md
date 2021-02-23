@@ -30,7 +30,7 @@ An official MiSTer-endorsed HAT PCB design for the Raspberry Pi is available for
 
 If you have the means to assemble your own, you can find the PCB designs and further information over at the [MiSTer hardware repository](https://github.com/MiSTer-devel/Hardware_MiSTer/tree/master/Addons/MT32PiHat).
 
-> ⚠ **Note**: A MiSTer I/O board verion 5.6 or later is required to use the HAT. It may be possible to use earlier versions with minor modifications.
+> ⚠ **Note**: A MiSTer I/O board is required to use the HAT, ideally version 5.6 or later. If you have a version 5.5 I/O board, it may be necessary to carry out minor modifications if you experience problems. Compare the schematics for [I/O board 5.5] and [I/O board 5.6], paying close attention to the six 10K pull-up resistors R39 to R44 that were added in version 5.6, and try adding them to your 5.5 board if you have have issues related to sound or the mt32-pi menu not appearing in the OSD.
 
 <br clear="right"/>
 
@@ -49,10 +49,11 @@ The following USB cables have been tested by users of the MiSTer HAT PCB.
 | [ADT-LINK USB 3.0 flat cable]                         | 5-20cm |    ❌     | I²C corruption. 5cm, 10cm, 15cm, and 20cm all fail. Tested by @anakin.                            |
 | [AFUNTA A-A USB 3.0 adaptor]                          |  N/A   |    ✔     | Sold by Amazon in several countries. Note: tested with adapter only, no cable! Tested by @bzeiss. |
 | [Good Connections black A-A]                          |  50cm  |    ❌     | I²C corruption. Tested by @bzeiss.                                                                |
-| [InLine USB 3.0 cable, A-A (35203)]                   |  30cm  |    ✔     | Tested by @bzeiss.                                                                                |
+| [InLine USB 3.0 A-A (35203)]                          |  30cm  |    ✔     | Tested by @bzeiss.                                                                                |
 | [Innov8 black right-angle A-A]                        |  15cm  |    ✔     | Tested by @dwhinham.                                                                              |
 | [Innov8 blue A-A]                                     |  50cm  |    ✔     | Tested by @dwhinham.                                                                              |
 | [Innov8 white A-A]                                    |  30cm  |    ✔     | Tested by @dwhinham.                                                                              |
+| [MyCableMart USB 3.2 A-A]                             |  15cm  |    ✔     | Tested by @hernan43.                                                                              |
 | [TUPower TP-U3-K55]                                   |  50cm  |    ❌     | Sold by Amazon DE. I²C corruption/OLED screen black. Power & I²S ok. Tested by @bzeiss.           |
 | [Tomost Short USB 3.0 A-A]                            |  20cm  |    ✔     | Sold by Amazon UK. Tested by @allyourbasekris and @zoopster.                                      |
 | [USB 3.0 extension] with [AFUNTA A-A USB 3.0 adaptor] |  15cm  |    ✔     | Tested by @anakin.                                                                                |
@@ -115,7 +116,11 @@ When changing these options, remember to save your configuration to ensure they 
 
 It is possible that some voltage drop may occur if the Raspberry Pi is being powered by the MiSTer, which could cause mt32-pi to display `Low voltage! Chk PSU` on the LCD. Although it's not ideal, in practice there shouldn't be any issues so long as the voltage reaching the Pi isn't too far below +4.8V.
 
-This message is triggered by the Raspberry Pi's GPU-based firmware, which will also throttle the CPU when it notices a low voltage condition. This will cause the audio to stutter. This mechanism exists to prevent data loss when using the Raspberry Pi as a computer, but for mt32-pi we should be able to safely disable it.
+In most cases, this is **completely normal** and you just need to disable the warnings as explained below. You should **not** need to replace your power supply with a stronger one unless the Pi or MiSTer is rebooting spontaneously or crashing.
+
+The voltage drop is believed to be caused by a current protection circuit within the DE-10 Nano and so it is **unavoidable** when powering the Pi using the MiSTer, even with a strong 4A 5V power supply. For example, the popular [Mean Well GST25B05-P1J] is more than capable of delivering enough current for both MiSTer and Pi, and will measure +5V across the DC barrel connector with everything powered. However, by the time power makes its way through the DE-10 Nano, I/O board and USB cable, there's just enough voltage drop to exceed the Pi's detection threshold.
+
+The "low voltage" message is triggered by the Raspberry Pi's GPU-based firmware, which will also throttle the CPU when it notices a low voltage condition. This will cause the audio to stutter. This mechanism exists to prevent data loss when using the Raspberry Pi as a computer, but for mt32-pi we should be able to safely disable it.
 
 To do this, edit your `config.txt` and add the following line above the `[pi3]` section. This disables the warnings and the throttling:
 
@@ -123,7 +128,7 @@ To do this, edit your `config.txt` and add the following line above the `[pi3]` 
 avoid_warnings=2
 ```
 
-> ⚠ **Note**: This is not recommended; a better solution would be to find a stronger PSU that doesn't suffer as much voltage drop under load, and/or a less resistive cable between the user port and the Raspberry Pi. Please ensure your Raspberry Pi's CPU is heatsinked, as it's not known if this option disables thermal throttling!
+> ⚠ **Note**: Please ensure your Raspberry Pi's CPU is heatsinked, as it's not known if this option disables thermal throttling!
 
 Alternatively, you can cut the +5V connection between MiSTer and Raspberry Pi, and use a dedicated power supply for the Raspberry Pi. If you use the MiSTer HAT, simply turn off the switch to achieve this.
 
@@ -170,17 +175,21 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 [AO486]: https://github.com/MiSTer-devel/ao486_MiSTer
 [Atari ST]: https://github.com/MiSTer-devel/AtariST_MiSTer
 [DE-10 Nano User Manual]: https://software.intel.com/content/www/us/en/develop/articles/de10-nano-development-board-user-manual.html
+[I/O board 5.5]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_5.5.pdf
+[I/O board 5.6]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_5.6.pdf
 [Issue #59]: https://github.com/dwhinham/mt32-pi/issues/59
+[Mean Well GST25B05-P1J]: https://www.meanwell-web.com/en-gb/ac-dc-industrial-desktop-adaptor-output-5vdc-at-4a-gst25b05--p1j
 [MiSTer]: https://misterfpga.org/
 
 [ADT-LINK USB 3.0 flat cable]: https://www.aliexpress.com/item/4000300793063.html
 [AFUNTA A-A USB 3.0 adaptor]: https://www.amazon.com/AFUNTA-Adapters-Micro-B-Extension-Connector/dp/B073PWP5FW
 [deleyCON black/blue A-A]: https://www.amazon.de/dp/B00WHZ6VEU
 [Good Connections black A-A]: https://www.amazon.de/gp/product/B007GLGLQ8
-[InLine USB 3.0 cable, A-A (35203)]: https://www.ebay.de/itm/0-3m-USB-3-0-Daten-Kabel-kurz-A-Stecker-auf-A-Stecker-Superspeed-5-Gb-s-schwarz/292685703862
+[InLine USB 3.0 A-A (35203)]: https://www.ebay.de/itm/0-3m-USB-3-0-Daten-Kabel-kurz-A-Stecker-auf-A-Stecker-Superspeed-5-Gb-s-schwarz/292685703862
 [Innov8 black right-angle A-A]: https://www.ebay.co.uk/itm/USB-3-0-Type-A-90-Right-Angle-Male-to-Right-Angle-Male-Data-Cable-Connector/232760169263
 [Innov8 blue A-A]: https://www.ebay.co.uk/itm/0-5m-USB-3-0-A-type-Male-to-Male-M-M-Extension-Cable-For-Hard-Disk-Radiator/233805560223
 [Innov8 white A-A]: https://www.ebay.co.uk/itm/0-3m-White-USB-3-0-Type-A-Male-to-Male-Cable-Connector-for-Radiator-Car-Speaker/233757709167
+[MyCableMart USB 3.2 A-A]: https://www.mycablemart.com/store/cart.php?m=product_detail&p=7270
 [Tomost Short USB 3.0 A-A]: https://www.amazon.co.uk/gp/product/B07SMW2766
 [TUPower TP-U3-K55]: https://www.amazon.de/gp/product/B07TMK4RBJ/
 [Ugreen 10369]: https://www.amazon.co.uk/UGREEN-10369-Data-Transfer-SuperSpeed-etc-Gold-plated/dp/B00P0E3954
