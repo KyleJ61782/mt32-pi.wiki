@@ -18,7 +18,8 @@ Sadly, there are also many schematics that suggest connecting them to the Raspbe
 - Some schematics suggest running them from 3.3V, which *may* work, and would avoid the need for level shifting, but is technically out-of-spec and not allowed by the datasheet of the 6N138.
 - The 6N138 has a slow switch-off time, which means it requires an extra pull-down resistor to ensure reliable data transmission.
 
-The H11L1 is a superior component for this application as it can be be powered from a 3.3V power source and does not require the pull-down resistor, hence why we recommend using it instead.
+The H11L1 is a superior component for this application as it can be be powered from a 3.3V power source and does not require the pull-down resistor, hence why we recommend using it instead [[3]].
 
 [1]: https://sandsoftwaresound.net/5-pin-midi-interface-arduino
 [2]: https://electronics.stackexchange.com/a/165267
+[3]: https://old.reddit.com/r/AskElectronics/comments/9ommpm/choosing_the_right_optocoupler_for_use_with_midi/
