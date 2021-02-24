@@ -37,7 +37,7 @@
 
 - 👍 Faster CPU; could use higher sample rates and/or lower chunksize (for even lower latency). Higher samplerates are not usable by MiSTer users, however.
 - 👍 You could increase the note/voice polyphony (more notes/voices at once) in FluidSynth if you want to go over the default, though it won't really be noticeable for any gaming-related uses as the default polyphony of 128 voices is already superior to just about any 90s hardware MIDI sound module.
-- 👍 More RAM, could load bigger SoundFonts, but again even the Pi 3A+ with 512MB can load the excessively large 300MB+ SoundFonts, and larger doesn't necessarily mean better. Some of the largest SoundFonts are just huge sample packs compiled together with poor overall balance for General MIDI use.
+- 👍 More RAM, could load bigger SoundFonts, but again even the Pi 3 A+ with 512MB can load the excessively large 300MB+ SoundFonts, and larger doesn't necessarily mean better. Some of the largest SoundFonts are just huge sample packs compiled together with poor overall balance for General MIDI use.
 - 👎 Slower startup time because the Pi 4's bootloader has to do more complex initialization at startup [[4]].
 - 👎 Uses more energy/runs hotter.
 - 👎 More expensive.
