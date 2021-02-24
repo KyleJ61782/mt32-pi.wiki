@@ -56,7 +56,7 @@
 | Raspberry Pi Compute Module 1          |     ❌      | Too slow, and only single-core (mt32-pi requires multi-core).                                                                                |
 | Raspberry Pi Compute Module 3, 3+      |     ❓      | Should be working, but untested. Hardware wanted.                                                                                            |
 | Raspberry Pi Compute Module 4          |     ❓      | Should be working, but untested. Hardware wanted.                                                                                            |
-| Raspberry Pi Pico                      |     ❌      | This is a microcontroller; it's has nowhere near the CPU or RAM required for this project.                                                   |
+| Raspberry Pi Pico                      |     ❌      | This is a microcontroller; it has nowhere near the CPU or RAM required for this project.                                                     |
 | Raspberry Pi Zero, Zero W              |     ❌      | Too slow, and only single-core (mt32-pi requires multi-core).                                                                                |
 
 ## Common problems and solutions
