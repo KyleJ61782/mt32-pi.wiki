@@ -73,7 +73,7 @@
 
 **A:** Your cable is probably too long and the I²C and/or I²S signals are being degraded. Please try a short cable as explained [[in this section of the MiSTer wiki page|MiSTer FPGA user port connection#-important-cabling-considerations]].
 
-Another possibility is that your I/O board has some pins missing or there are solder bridges/shorts.[I/O board 6.1] Check that all of the P7 header's pins are present and that there is good continuity between them and the USB 3.0 port (refer to the [I/O board schematic]). Also check for bridges/shorts on resistor networks RN12, RN13, RN14, and RN15.
+Another possibility is that your I/O board has some pins missing or there are solder bridges/shorts. Check that all of the P7 header's pins are present and that there is good continuity between them and the USB 3.0 port (refer to the [I/O board schematic]). Also check for bridges/shorts on resistor networks RN12, RN13, RN14, and RN15.
 
 ## Miscellaneous questions
 
