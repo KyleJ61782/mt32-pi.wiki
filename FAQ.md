@@ -8,7 +8,7 @@
 * [Common problems and solutions](#common-problems-and-solutions)
     * [<strong>Q:</strong> I'm trying to play sounds on mt32-pi in MT-32 mode using my MIDI keyboard controller but I'm not hearing anything - what's wrong?](#q-im-trying-to-play-sounds-on-mt32-pi-in-mt-32-mode-using-my-midi-keyboard-controller-but-im-not-hearing-anything---whats-wrong)
     * [<strong>Q:</strong> I'm getting sound distortion and/or the power LED on my Raspberry Pi is blinking - why?](#q-im-getting-sound-distortion-andor-the-power-led-on-my-raspberry-pi-is-blinking---why)
-    * [<strong>Q:</strong> I'm using a MiSTer interface PCB with a USB A-A cable and the OLED display is scrambled/the OSD controls don't work/audio is distorted - what's wrong?](#q-im-using-a-mister-interface-pcb-with-a-usb-a-a-cable-and-the-oled-display-is-scrambledthe-osd-controls-dont-workaudio-is-distorted---whats-wrong)
+    * [<strong>Q:</strong> I'm using a MiSTer interface PCB with a USB A-A cable and the OLED display is scrambled/the OSD controls don't work/audio is distorted or missing - what's wrong?](#q-im-using-a-mister-interface-pcb-with-a-usb-a-a-cable-and-the-oled-display-is-scrambledthe-osd-controls-dont-workaudio-is-distorted-or-missing---whats-wrong)
 * [Miscellaneous questions](#miscellaneous-questions)
     * [<strong>Q:</strong> What is that cool black case I keep seeing people using with the Raspberry Pi 3 A+?](#q-what-is-that-cool-black-case-i-keep-seeing-people-using-with-the-raspberry-pi-3-a)
     * [<strong>Q:</strong> Why don't I see any video output on my HDMI-connected monitor or television? Has the Pi has failed to boot?](#q-why-dont-i-see-any-video-output-on-my-hdmi-connected-monitor-or-television-has-the-pi-has-failed-to-boot)
@@ -69,9 +69,11 @@
 
 **A:** It's possible that the Pi is not receiving enough power. When an undervoltage situation is detected, the Pi's firmware can throttle the CPU, causing sound distortion (buffer underruns). Try swapping the USB cable being used to power the Pi, or try another power supply. Check the [Raspberry Pi power supply page] for recommended power supply specifications.
 
-#### **Q:** I'm using a MiSTer interface PCB with a USB A-A cable and the OLED display is scrambled/the OSD controls don't work/audio is distorted - what's wrong?
+#### **Q:** I'm using a MiSTer interface PCB with a USB A-A cable and the OLED display is scrambled/the OSD controls don't work/audio is distorted or missing - what's wrong?
 
 **A:** Your cable is probably too long and the I²C and/or I²S signals are being degraded. Please try a short cable as explained [[in this section of the MiSTer wiki page|MiSTer FPGA user port connection#-important-cabling-considerations]].
+
+Another possibility is that your I/O board has some pins missing or there are solder bridges/shorts.[I/O board 6.1] Check that all of the P7 header's pins are present and that there is good continuity between them and the USB 3.0 port (refer to the [I/O board schematic]). Also check for bridges/shorts on resistor networks RN12, RN13, RN14, and RN15.
 
 ## Miscellaneous questions
 
@@ -95,5 +97,6 @@
 [2]: https://www.amazon.com/Geekworm-Raspberry-Aluminum-Ultra-Thin-Heatsink/dp/B08BFB8QS6
 [3]: https://www.aliexpress.com/item/32997619687.html
 [4]: https://github.com/raspberrypi/firmware/issues/1375
+[I/O board schematic]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_6.1.pdf
 [Issue 11]: https://github.com/dwhinham/mt32-pi/issues/11
 [Raspberry Pi power supply page]: https://www.raspberrypi.org/documentation/hardware/raspberrypi/power/README.md
