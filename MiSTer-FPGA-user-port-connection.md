@@ -32,7 +32,7 @@ If you have the means to assemble your own, you can find the PCB designs and fur
 
 > ⚠ **Note**: A MiSTer I/O board is required to use the HAT, ideally version 5.6 or later. If you have a version 5.5 I/O board, it may be necessary to carry out minor modifications if you experience problems. Compare the schematics for [I/O board 5.5] and [I/O board 5.6], paying close attention to the six 10K pull-up resistors R39 to R44 that were added in version 5.6, and try adding them to your 5.5 board if you have have issues related to sound or the mt32-pi menu not appearing in the OSD.
 
-> ⚠ **Note**: Some I/O boards (especially those purchased from AliExpress or eBay) have been found to have issues with their user ports due to poor soldering (e.g. bridges/shorts) or missing pins [[1]], [[2]]. If you have problems such as missing audio or OSD controls not working, check that all of the signals on the P7 header have continuity to the USB 3.0 port.
+> ⚠ **Note**: Some I/O boards (especially those purchased from AliExpress or eBay) have been found to have issues with their user ports due to poor soldering (e.g. bridges/shorts) or missing pins [[1]], [[2]]. If you have problems such as missing audio or OSD controls not working, check that all of the P7 header's pins are present and that there is good continuity between them and the USB 3.0 port (refer to the [I/O board schematic][I/O board 6.1]). Also check for bridges/shorts on resistor networks RN12, RN13, RN14, and RN15.
 
 <br clear="right"/>
 
@@ -181,6 +181,7 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 [DE-10 Nano User Manual]: https://software.intel.com/content/www/us/en/develop/articles/de10-nano-development-board-user-manual.html
 [I/O board 5.5]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_5.5.pdf
 [I/O board 5.6]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_5.6.pdf
+[I/O board 6.1]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_6.1.pdf
 [Issue #59]: https://github.com/dwhinham/mt32-pi/issues/59
 [Mean Well GST25B05-P1J]: https://www.meanwell-web.com/en-gb/ac-dc-industrial-desktop-adaptor-output-5vdc-at-4a-gst25b05--p1j
 [MiSTer]: https://misterfpga.org/
