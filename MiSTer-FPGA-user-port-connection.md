@@ -32,6 +32,8 @@ If you have the means to assemble your own, you can find the PCB designs and fur
 
 > ⚠ **Note**: A MiSTer I/O board is required to use the HAT, ideally version 5.6 or later. If you have a version 5.5 I/O board, it may be necessary to carry out minor modifications if you experience problems. Compare the schematics for [I/O board 5.5] and [I/O board 5.6], paying close attention to the six 10K pull-up resistors R39 to R44 that were added in version 5.6, and try adding them to your 5.5 board if you have have issues related to sound or the mt32-pi menu not appearing in the OSD.
 
+> ⚠ **Note**: Some I/O boards (especially those purchased from AliExpress or eBay) have been found to have issues with their user ports due to poor soldering (e.g. bridges/shorts) or missing pins [[1]], [[2]]. If you have problems such as missing audio or OSD controls not working, check that all of the signals on the P7 header have continuity to the USB 3.0 port.
+
 <br clear="right"/>
 
 ## ⚠ IMPORTANT: Cabling considerations
@@ -171,6 +173,8 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 [White]: https://via.placeholder.com/64x16/ffffff/000000?text=+
 [Yellow]: https://via.placeholder.com/24x16/ffff00/000000?text=+
 
+[1]: https://github.com/dwhinham/mt32-pi/discussions/75
+[2]: https://github.com/dwhinham/mt32-pi/discussions/98
 [Amiga]: https://github.com/MiSTer-devel/Minimig-AGA_MiSTer
 [AO486]: https://github.com/MiSTer-devel/ao486_MiSTer
 [Atari ST]: https://github.com/MiSTer-devel/AtariST_MiSTer
