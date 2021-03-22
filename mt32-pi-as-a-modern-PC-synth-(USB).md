@@ -38,9 +38,9 @@ There are two parts to the software side on Windows :
 
 ## Configuration - mt32-pi
 
-Unfortunately, Hairless on Windows [cannot currently talk at the standard midi baud rate](https://github.com/projectgus/hairless-midiserial/pull/31) of 31250bps, so you will need to set your mt32-pi to one of the more standard baud rates (I recommend 38400 as it's pretty close and some midi devices actually supported this over serial connection).
+Unfortunately, Hairless on Windows [cannot currently talk at the standard midi baud rate](https://github.com/projectgus/hairless-midiserial/pull/31) of 31250bps, so you will need to set your mt32-pi to one of the more standard baud rates (The Pi is good up to 4000000bps, so you can select the highest in the list of bauds in Hairless, usually 256000. You could also use 38400 as it's pretty close to 31250 and some midi devices actually supported this over serial connection.  You don't want to go lower than 38400 as anything that's slower is slower than the midi standard).
 
-To do this, edit your `mt32-pi.cfg` file and set the line `gpio_baud_rate = 38400` under the [midi] section. 
+To do this, edit your `mt32-pi.cfg` file and set the line `gpio_baud_rate = 256000` under the [midi] section. 
 
 ___Note:___ This breaks MIDI DIN output, it's either one or the other.
 
