@@ -51,6 +51,8 @@ The SSD1306 controller is found in mini 0.91"/0.96" 128x32 and 128x64 OLED displ
 
 Currently, only 128x32 and 128x64 variants are supported. These displays can be inverted using the `rotation` configuration file option. These displays usually have an I²C address of `0x3c`.
 
+Note: there have been reports of 0.9" OLED screens that have a silkscreen showing `IIC `(sic)` ADRESS SELECT 0x78 [   ] 0x7a` turns out that this is in LSB not MSB so the actual adresses on these boards are `0x3c` and `0x3d`.
+
 Some displays can be used with both I²C and SPI interfaces and may need to be reconfigured by setting some resistors on the back of the assembly. mt32-pi currently only supports I²C displays, so read your display's documentation to learn how to put it into I²C mode.
 
 This driver should also work with SSD1309 displays such as the [Diymore 2.42" OLED][2.42" OLED], but the display may need some small modifications to ensure it is in I²C mode, that the address is correct, and to deal with any reset signals.
