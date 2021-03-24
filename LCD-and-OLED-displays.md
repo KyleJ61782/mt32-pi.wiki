@@ -51,8 +51,6 @@ The SSD1306 controller is found in mini 0.91"/0.96" 128x32 and 128x64 OLED displ
 
 Currently, only 128x32 and 128x64 variants are supported. These displays can be inverted using the `rotation` configuration file option. These displays usually have an I²C address of `0x3c`.
 
-Note: there have been reports of 0.9" OLED screens that have a silkscreen showing `IIC `(sic)` ADRESS SELECT 0x78 [   ] 0x7a` turns out that this is in LSB not MSB so the actual adresses on these boards are `0x3c` and `0x3d`.
-
 Some displays can be used with both I²C and SPI interfaces and may need to be reconfigured by setting some resistors on the back of the assembly. mt32-pi currently only supports I²C displays, so read your display's documentation to learn how to put it into I²C mode.
 
 This driver should also work with SSD1309 displays such as the [Diymore 2.42" OLED][2.42" OLED], but the display may need some small modifications to ensure it is in I²C mode, that the address is correct, and to deal with any reset signals.
@@ -69,6 +67,16 @@ Again, these devices usually have an I²C address of `0x3c`.
 
 <br clear="right"/>
 
+## A note on "8-bit" I²C addresses
+
+The valid 7-bit address range for an I²C device is from `0x08` to `0x77` inclusive [[2]]. Some OLED screens may be marked with a silkscreen or have documentation showing I²C addresses outside of this range, e.g `0x78` or `0x7a`.
+
+This is simply because the manufacturer has (mistakenly) included the read/write bit in the least-significant position, which is not really part of the address. If the address given by the manufacturer falls outside of the `0x08` to `0x77` range, then the correct address for use in the configuration file can be found by shifting this address one bit to the right (e.g. in a programmer's calculator).
+
+To use our examples above:
+- `(0x78 >> 1) == 0x3c`
+- `(0x7a >> 1) == 0x3d`
+
 ## Compatibility
 
 The following displays and configurations have been confirmed as working by our testers. Please note the necessary configuration file options.
@@ -83,6 +91,7 @@ The following displays and configurations have been confirmed as working by our 
 | Raystar        | [REC002004B]        | `type = hd44780_4bit`, `width = 20`, `height = 4`                          | High-contrast 20x4 OLED display. Tested by @dwhinham.                                                                                                                    |
 
 [1]: https://forum.arduino.cc/index.php?topic=442255.30
+[2]: https://www.totalphase.com/support/articles/200349176-7-bit-8-bit-and-10-bit-I2C-Slave-Addressing
 [0.91" 128x32 OLED]: https://www.aliexpress.com/item/32661842518.html
 [0.96" 128x64 OLED]: https://www.aliexpress.com/item/32233334632.html
 [1.3" OLED]: https://www.diymore.cc/products/diymore-1-3-inch-oled-lcd-display-module-4pin-iic-i2c-interface-ssh1106-128-64-128-64-for-arduino-raspberry-pi-3-3v-5v
