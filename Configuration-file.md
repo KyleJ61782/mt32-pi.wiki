@@ -5,15 +5,15 @@ mt32-pi tries to read a configuration file from the root of the SD card named `m
 ## Default configuration
 
 ```ini
-#          __ ________  ________                  .__
-#   ______/  |\_____  \ \_____  \          ______ |__|
-#  /     \   __\_(__  <  /  ____/   ______ \____ \|  |
-# |  Y Y  \  | /       \/       \  /_____/ |  |_> >  |
-# |__|_|  /__|/______  /\_______ \         |   __/|__|
-#       \/           \/         \/         |__|
-#
+#                                  ________    _______                      __
+#                         __      /_____   `. /____   `.                   /__`
+#     ____   ____     __/  /____  _______)  / ______)  / ____  ______      __
+#   /   __ v  __  `./__   _____//_____    < /   _____. /____//   ___  `. /  /
+#  /  /  /  /  /  /   /  /____  _______)  //  /______       /  /____/  //  .__
+# /__/  /__/  /__/    \______//_________. /_________/      /   ______.  \____/
+# /////////////////////////////////////////////////////// /  / //// /// // /
+#                                                         ```
 # mt32-pi.cfg: mt32-pi configuration file.
-
 # Default options are marked with an asterisk (*).
 
 # -----------------------------------------------------------------------------
@@ -23,7 +23,7 @@ mt32-pi tries to read a configuration file from the root of the SD card named `m
 
 # Set the default synthesizer to be made active on startup.
 #
-# If the default synthesizer is unavilable (e.g. missing ROMs or SoundFonts),
+# If the default synthesizer is unavailable (e.g. missing ROMs or SoundFonts),
 # the first working synth is made active.
 #
 # Values: mt32*, soundfont
@@ -31,6 +31,13 @@ mt32-pi tries to read a configuration file from the root of the SD card named `m
 # mt32:      Use mt32emu (Munt) for Roland MT-32 emulation
 # soundfont: Use FluidSynth for SoundFont synthesis
 default_synth = mt32
+
+# Enable or disable support for USB devices.
+#
+# Disable this to speed up boot time if you are not using any USB devices.
+#
+# Values: on*, off
+usb = on
 
 # Set the I2C baud rate/clock speed for all peripherals (Hz).
 #
@@ -45,7 +52,7 @@ default_synth = mt32
 # Values: 100000-1000000 (400000*)
 i2c_baud_rate = 400000
 
-# Set the timout for power saving mode (seconds).
+# Set the timeout for power saving mode (seconds).
 #
 # After the specified number of seconds of silence, the CPU clock speed will be
 # reduced, the audio device will be stopped, and and the LCD's backlight will
@@ -62,14 +69,6 @@ power_save_timeout = 300
 # MIDI options
 # -----------------------------------------------------------------------------
 [midi]
-
-# Enable or disable searching for a USB MIDI interface on startup.
-#
-# Disable this to speed up boot time if you are using GPIO for MIDI.
-# If no USB MIDI devices are detected, GPIO will be used as a fallback.
-#
-# Values: on*, off
-usb = on
 
 # Set the baud rate used for GPIO MIDI.
 #
@@ -185,10 +184,32 @@ encoder_type = full
 # Values: on, off*
 mister = off
 
+# Set the timeout for switching SoundFonts (seconds).
+#
+# When switching SoundFonts using the physical button, there is a short delay
+# before loading begins. This option allows you to set the number of seconds to
+# wait before loading.
+#
+# Values: 0-3600 (3*)
+switch_timeout = 3
+
 # -----------------------------------------------------------------------------
 # MT-32 emulator options
 # -----------------------------------------------------------------------------
 [mt32emu]
+
+# Set gain factor applied to synthesizer output channels.
+#
+# This is independent of the master volume that can be set via MIDI SysEx or
+# the volume knob.
+#
+# Values: 0.0-256.0 (1.0*)
+gain = 1.0
+
+# Set gain factor applied to reverb wet output channels.
+#
+# Values: 0.0-infinity (1.0*)
+reverb_gain = 1.0
 
 # Select quality level for the resampler.
 #
@@ -249,7 +270,7 @@ soundfont = 0
 # The value should be a decimal value between 0.0 and 10.0. Values outside this
 # range will be clamped.
 #
-# Values: 0.0-10.0 (0.2)
+# Values: 0.0-10.0 (0.2*)
 gain = 0.2
 
 # Set the maximum number of voices that can be played simultaneously.
