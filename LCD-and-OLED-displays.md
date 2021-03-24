@@ -71,7 +71,7 @@ Again, these devices usually have an I²C address of `0x3c`.
 
 The valid 7-bit address range for an I²C device is from `0x08` to `0x77` inclusive [[2]]. Some OLED screens may be marked with a silkscreen or have documentation showing I²C addresses outside of this range, e.g `0x78` or `0x7a`.
 
-This is simply because the manufacturer has (mistakenly) added the read/write bit to the end of the 7-bit address in the least-significant position, making it 8 bits. This bit is not really part of the address. If the address given by the manufacturer falls outside of the `0x08` to `0x77` range, then the correct address for use in the configuration file can be found by shifting this address one bit to the right (e.g. in a programmer's calculator).
+This is simply because the manufacturer has (mistakenly) added the read/write bit to the end of the 7-bit address in the least-significant position, making it 8 bits. This bit is not really part of the address. If the address given by the manufacturer falls outside of the `0x08` to `0x77` range, then the correct address for use in the configuration file can be found by shifting this value one bit to the right (e.g. in a programmer's calculator).
 
 To use our examples above:
 - `(0x78 >> 1) == 0x3c`
