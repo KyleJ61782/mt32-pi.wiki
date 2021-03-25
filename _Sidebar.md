@@ -5,9 +5,8 @@
 ### [[🎹 MIDI connectivity|MIDI connectivity]]
 - [[USB MIDI interfaces]]
 - [[GPIO MIDI interface]]
-- [[MIDI via RS 232 serial (COM) port]]
+- [[MIDI via RS 232 or USB to serial]]
 - [[MiSTer FPGA user port connection]]
-- [[mt32-pi as a modern PC synth (USB)]]
 
 ### [[🔊 I²S DACs|I²S DACs]]
 - [[GY-PCM5102 DAC module]]
