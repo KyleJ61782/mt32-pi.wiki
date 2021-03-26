@@ -62,6 +62,7 @@ The following USB cables have been tested by users of the MiSTer HAT PCB.
 | [Ugreen 10369]                                        |  50cm  |    ❌     | Sold on Amazon US as "1.5ft". I²C corruption. Tested by @dwhinham.                                |
 | [Ugreen 80789]                                        |  50cm  |    ❌     | I²C corruption. Tested by @anakin.                                                                |
 | [deleyCON black/blue A-A]                             |  50cm  |    ❌     | I²C corruption. Tested by @anakin.                                                                |
+| [CY](https://www.aliexpress.com/item/32888943640.html)|  20cm  |    ✔     | Tested by @darkymtp.                                                                |
 
 ## Setup
 
