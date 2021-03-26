@@ -43,4 +43,6 @@
 </a>
 <br>
 <a href="https://www.amazon.co.uk/hz/wishlist/ls/3A9VGWD2V8PIE">Amazon wishlist</a>
+<br>
+<a href="https://ko-fi.com/s/6b20b38a66">Buy mt32-pi stickers</a>
 </p>
