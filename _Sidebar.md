@@ -2,6 +2,8 @@
 
 ### [[📝 Configuration file|Configuration file]]
 
+### [[💾 SD card preparation|SD card preparation]]
+
 ### [[🎹 MIDI connectivity|MIDI connectivity]]
 - [[USB MIDI interfaces]]
 - [[GPIO MIDI interface]]
