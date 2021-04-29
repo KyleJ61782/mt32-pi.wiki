@@ -22,7 +22,7 @@ A nice overview of the Sound Canvas can be found at [ctrl.alt.rees' website](htt
 
 There are some SoundFonts that attempt to recreate the sound of the Sound Canvas with varying levels of accuracy/quality:
 
-- [SC-55 by EmperorGrieferus](https://archive.org/details/SC55EmperorGrieferus)
+- [SC-55 by EmperorGrieferus](https://www.youtube.com/watch?v=_J8-CgvC-As)
 - [SC-55 by Patch93](https://musical-artifacts.com/artifacts/1228)
 - ["Default Windows MIDI SoundFont"](https://musical-artifacts.com/artifacts/713) - Sound Canvas sounds converted from the Microsoft/Roland synthesizer included with Windows.
 
