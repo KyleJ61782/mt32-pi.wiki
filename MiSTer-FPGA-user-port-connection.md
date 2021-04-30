@@ -56,19 +56,21 @@ The following USB cables have been tested by users of the MiSTer HAT PCB.
 |-------------------------------------------------------|:------:|:--------:|---------------------------------------------------------------------------------------------------|
 | [ADT-LINK USB 3.0 flat cable]                         | 5-20cm |    ❌     | I²C corruption. 5cm, 10cm, 15cm, and 20cm all fail. Tested by @anakin.                            |
 | [AFUNTA A-A USB 3.0 adaptor]                          |  N/A   |    ✔     | Sold by Amazon in several countries. Note: tested with adapter only, no cable! Tested by @bzeiss. |
+| [CY black right-angle A-A]                            |  20cm  |    ✔     | Tested by @darkymtp.                                                                              |
+| [deleyCON black/blue A-A]                             |  50cm  |    ❌     | I²C corruption. Tested by @anakin.                                                                |
 | [Good Connections black A-A]                          |  50cm  |    ❌     | I²C corruption. Tested by @bzeiss.                                                                |
 | [InLine USB 3.0 A-A (35203)]                          |  30cm  |    ✔     | Tested by @bzeiss.                                                                                |
 | [Innov8 black right-angle A-A]                        |  15cm  |    ✔     | Tested by @dwhinham.                                                                              |
 | [Innov8 blue A-A]                                     |  50cm  |    ✔     | Tested by @dwhinham.                                                                              |
 | [Innov8 white A-A]                                    |  30cm  |    ✔     | Tested by @dwhinham.                                                                              |
 | [MyCableMart USB 3.2 A-A]                             |  15cm  |    ✔     | Tested by @hernan43.                                                                              |
-| [TUPower TP-U3-K55]                                   |  50cm  |    ❌     | Sold by Amazon DE. I²C corruption/OLED screen black. Power & I²S ok. Tested by @bzeiss.           |
 | [Tomost Short USB 3.0 A-A]                            |  20cm  |    ✔     | Sold by Amazon UK. Tested by @allyourbasekris and @zoopster.                                      |
-| [USB 3.0 extension] with [AFUNTA A-A USB 3.0 adaptor] |  15cm  |    ✔     | Tested by @anakin.                                                                                |
+| [TUPower TP-U3-K55]                                   |  50cm  |    ❌     | Sold by Amazon DE. I²C corruption/OLED screen black. Power & I²S ok. Tested by @bzeiss.           |
 | [Ugreen 10369]                                        |  50cm  |    ❌     | Sold on Amazon US as "1.5ft". I²C corruption. Tested by @dwhinham.                                |
 | [Ugreen 80789]                                        |  50cm  |    ❌     | I²C corruption. Tested by @anakin.                                                                |
-| [deleyCON black/blue A-A]                             |  50cm  |    ❌     | I²C corruption. Tested by @anakin.                                                                |
-| [CY](https://www.aliexpress.com/item/32888943640.html)|  20cm  |    ✔     | Tested by @darkymtp.                                                                |
+| [USB 3.0 extension] with [AFUNTA A-A USB 3.0 adaptor] |  15cm  |    ✔     | Tested by @anakin.                                                                                |
+| [www.cable.cc black right-angle USB 3.0 A-A]          |  15cm  |    ✔     | Tested by @danbee.                                                                                |
+| [zdyCGTime black USB 3.0 A-A]                         |  30cm  |    ✔     | Sold on Amazon US. Tested by @birdybro.                                                           |
 
 ## Setup
 
@@ -199,6 +201,7 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 
 [ADT-LINK USB 3.0 flat cable]: https://www.aliexpress.com/item/4000300793063.html
 [AFUNTA A-A USB 3.0 adaptor]: https://www.amazon.com/AFUNTA-Adapters-Micro-B-Extension-Connector/dp/B073PWP5FW
+[CY black right-angle A-A]: https://www.aliexpress.com/item/32888943640.html
 [deleyCON black/blue A-A]: https://www.amazon.de/dp/B00WHZ6VEU
 [Good Connections black A-A]: https://www.amazon.de/gp/product/B007GLGLQ8
 [InLine USB 3.0 A-A (35203)]: https://www.ebay.de/itm/0-3m-USB-3-0-Daten-Kabel-kurz-A-Stecker-auf-A-Stecker-Superspeed-5-Gb-s-schwarz/292685703862
@@ -211,3 +214,5 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 [Ugreen 10369]: https://www.amazon.co.uk/UGREEN-10369-Data-Transfer-SuperSpeed-etc-Gold-plated/dp/B00P0E3954
 [Ugreen 80789]: https://www.amazon.de/dp/B089FBV4DQ
 [USB 3.0 extension]: https://www.amazon.com/Seadream-SuperSpeed-Female-Extension-2Pack/dp/B06VWQVHZC
+[www.cable.cc black right-angle USB 3.0 A-A]: https://www.cablecc.com/usb-30-typea-90-degree-right-angled-to-right-angled-data-cable-for-hard-disk-computer-p-4205.html
+[zdyCGTime black USB 3.0 A-A]: https://www.amazon.com/gp/product/B07SR4GQLL/
