@@ -26,7 +26,13 @@ The user port connection offers the following benefits:
 
 [<img width="280rem" align="right" src="images/mt32pi_mister.jpg">](images/mt32pi_mister.jpg)
 
-An official MiSTer-endorsed HAT PCB design for the Raspberry Pi is available for a plug and play solution. You should soon be able to purchase one from your favorite MiSTer supplier.
+An official MiSTer-endorsed HAT PCB design for the Raspberry Pi is available for a plug and play solution. You can purchase one from the following MiSTer hardware suppliers:
+
+- 🇦🇺 [CAMinventions]
+- 🇺🇸 [LegacyPixels]
+- 🇬🇧 [MiSTerFPGA.co.uk]
+
+> ⚠ **Note**: The author of this project has **no affiliation** with any of the above suppliers. Requests for support pertaining to the hardware should be made with your supplier and not here.
 
 If you have the means to assemble your own, you can find the PCB designs and further information over at the [MiSTer hardware repository](https://github.com/MiSTer-devel/Hardware_MiSTer/tree/master/Addons/MT32PiHat).
 
@@ -173,6 +179,10 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 [Red]: https://via.placeholder.com/64x16/ff0000/000000?text=+
 [White]: https://via.placeholder.com/64x16/ffffff/000000?text=+
 [Yellow]: https://via.placeholder.com/24x16/ffff00/000000?text=+
+
+[CAMinventions]: https://caminventions.com/product/pre-order-mt32-misterfpga-rasppi-interface/
+[LegacyPixels]: https://www.legacypixels.com/mister/
+[MiSTerFPGA.co.uk]: https://misterfpga.co.uk/product/mister-fpga-mt32-pi-hat-v2-1/
 
 [1]: https://github.com/dwhinham/mt32-pi/discussions/75
 [2]: https://github.com/dwhinham/mt32-pi/discussions/98
