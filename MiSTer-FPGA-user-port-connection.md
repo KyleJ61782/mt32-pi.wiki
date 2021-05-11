@@ -77,7 +77,7 @@ The following USB cables have been tested by users of the MiSTer HAT PCB.
 
 Follow the [quick-start guide in the main README](https://github.com/dwhinham/mt32-pi#-quick-start-guide), but ignore the last two steps regarding MIDI and audio connections.
 
-You must ensure the following options in your `mt32-pi.cfg` are set to make the MiSTer user port interface fully functional. The rest of the settings are assumed to be set to the defaults.
+You must then edit the `mt32-pi.cfg` file to make the MiSTer user port interface fully functional. The settings shown below will work for the MiSTer mt32-pi HAT:
 
 ```ini
 [audio]
@@ -97,6 +97,16 @@ type = ssd1306_i2c
 # You can use either 32 or 64 pixel height
 height = 64
 ```
+
+Here are some tips to successfully edit your configuration:
+ 
+- Use a text editor such as [Visual Studio Code] or [Notepad++] to edit `mt32-pi.cfg`; they provide color highlighting features to make it easier to read and edit.
+- The file is grouped into sections. Section names are written inside square brackets, e.g. settings related to audio will appear under the `[audio]` section.
+- Comment lines start with a `#`. These lines do not perform any configuration; they simply provide explanation.
+- Each setting is represented by a line in the format `setting_name = value`.
+- Below is a list of settings you need to change from the defaults.
+- For each setting given below, use your text editor to search for the name (e.g. `output_device`) and change its value to match the value given below (e.g. `i2s`).
+- All other settings in the configuration file can be left at their defaults.
 
 ## Usage
 
@@ -199,6 +209,8 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 [Issue #59]: https://github.com/dwhinham/mt32-pi/issues/59
 [Mean Well GST25B05-P1J]: https://www.meanwell-web.com/en-gb/ac-dc-industrial-desktop-adaptor-output-5vdc-at-4a-gst25b05--p1j
 [MiSTer]: https://misterfpga.org/
+[Notepad++]: https://notepad-plus-plus.org/
+[Visual Studio Code]: https://code.visualstudio.com/
 
 [ADT-LINK USB 3.0 flat cable]: https://www.aliexpress.com/item/4000300793063.html
 [AFUNTA A-A USB 3.0 adaptor]: https://www.amazon.com/AFUNTA-Adapters-Micro-B-Extension-Connector/dp/B073PWP5FW
