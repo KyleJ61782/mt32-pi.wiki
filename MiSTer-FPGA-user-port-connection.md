@@ -58,7 +58,7 @@ The following USB cables have been tested by users of the MiSTer HAT PCB.
 | [AFUNTA A-A USB 3.0 adaptor]                          |  N/A   |    ✔     | Sold by Amazon in several countries. Note: tested with adapter only, no cable! Tested by @bzeiss. |
 | [CY black right-angle A-A]                            |  20cm  |    ✔     | Tested by @darkymtp.                                                                              |
 | [deleyCON black/blue A-A]                             |  50cm  |    ❌     | I²C corruption. Tested by @anakin.                                                                |
-| [DTECH 0.25m USB 3.0 black A-A]                       |  25cm  |    ✔     | Sold by Amazon in at least Australia and US. Tested by @wizdude and @Dinertio.                    |
+| [DTECH 0.25m USB 3.0 black A-A]                       |  25cm  |    ✔     | Sold by Amazon in at least Australia and US. Tested by @wizdude and @Dinerto.                     |
 | [Good Connections black A-A]                          |  50cm  |    ❌     | I²C corruption. Tested by @bzeiss.                                                                |
 | [InLine USB 3.0 A-A (35203)]                          |  30cm  |    ✔     | Tested by @bzeiss.                                                                                |
 | [Innov8 black right-angle A-A]                        |  15cm  |    ✔     | Tested by @dwhinham.                                                                              |
