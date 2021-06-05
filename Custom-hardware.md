@@ -34,7 +34,16 @@ The [Pisound] by Blokas is a commercial Raspberry Pi sound card with DAC, ADC (r
 
 <br clear="right"/>
 
+### Minisynth 32
+
+[<img width="180rem" align="right" src="https://raw.githubusercontent.com/grantek/minisynth32/main/images/ms32.jpg">][Minisynth 32]
+
+The [Minisynth 32] is a complete standalone MIDI synth unit consisting of a 3D-printable shell at 50% scale of the outer dimensions of the MT-32, and mostly-through-hole PCBs inspired by [clumsyMIDI] for the rear and front panels.
+
+<br clear="right"/>
+
 [clumsyMIDI]: https://github.com/gmcn42/clumsyMIDI
 [mt32-pi-midi-hat]: https://github.com/chris-jh/mt32-pi-midi-hat
 [PI-MIDI]: https://www.arananet.net/pedidos/product/pi-midi-a-baremetal-mt32-emulator-using-raspberry-pi3
 [Pisound]: https://blokas.io/pisound/
+[Minisynth 32]: https://github.com/grantek/minisynth32
