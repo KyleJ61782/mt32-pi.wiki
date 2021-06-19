@@ -19,7 +19,7 @@ If there is one existing partition on the SD card and you just want to reformat 
 
 ### When there are multiple partitions or the state of the card is unknown
 
-If your card has previously been used for a Linux installation it may have multiple partitions on it. To erase the card completely and reformat it with s single large FAT32 partition:
+If your card has previously been used for a Linux installation it may have multiple partitions on it. To erase the card completely and reformat it with a single large FAT32 partition:
 
 1. Launch an elevated Command Prompt (Start --> type "Command" --> right-click and select "Run as Administrator").
 2. Type `diskpart` and press Enter, followed by `list disk` and Enter again.
