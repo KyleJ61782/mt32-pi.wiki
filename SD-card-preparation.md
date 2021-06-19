@@ -32,7 +32,7 @@ If your card has previously been used for a Linux installation it may have multi
 8. Launch [guiformat].
 9. Select the SD card's partition, accept the default allocation size and leave "Quick Format" checked - there's no need to do a full format.
 10. Click Start, and wait for your SD card to be formatted.
-11. You can now proceed with the rest of the [quick-start guide in the main README](https://github.com/dwhinham/mt32-pi#-quick-start-guide).
+11. You can now proceed with the rest of the [quick-start guide](https://github.com/dwhinham/mt32-pi#-quick-start-guide) in the main README.
 
 [guiformat]: http://ridgecrop.co.uk/index.htm?guiformat.htm
-[Quick-start guide ]: https://github.com/dwhinham/mt32-pi#-quick-start-guide
+[Quick-start guide]: https://github.com/dwhinham/mt32-pi#-quick-start-guide
