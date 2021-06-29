@@ -2,7 +2,7 @@ For the Raspberry Pi to be able to receive MIDI data, it needs a MIDI interface.
 
 Here are some typical connection examples:
 
-``` 
+```
 [ Pi ] --> [ USB/GPIO MIDI ] <===> [ USB MIDI ] <-- [ Modern PC ]
 [ Pi ] --> [ USB/GPIO MIDI ] <===> [ Gameport MIDI cable ] <-- [ Vintage PC ]
 [ Pi ] --> [ USB/GPIO MIDI ] <===> [ Atari ST or other machine with built-in MIDI ]
