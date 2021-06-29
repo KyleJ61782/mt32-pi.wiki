@@ -1,10 +1,12 @@
 You can send MIDI data to mt32-pi using a serial port directly using suitable cabling and software such as [Hairless MIDI] on a modern computer, or [SoftMPU] on a vintage computer.
 
-mt32-pi supports a wide range of baud rates, which can be configured with the `gpio_baud_rate` option in the configuration file. This means you use serial ports that cannot operate at the standard MIDI baud rate of 31250.
+mt32-pi supports a wide range of baud rates on the GPIO UART, which can be configured with the `gpio_baud_rate` option in the configuration file. This means you use serial ports that cannot operate at the standard MIDI baud rate of 31250.
+
+USB to serial converters can be used either on the PC side or the Raspberry Pi side, or both, depending on what you want to achieve.
 
 ### Modern computers
 
-For modern computers, you can use a USB-to-serial converter to directly connect mt32-pi to the machine without the need for a [[USB MIDI interface|USB MIDI interfaces]], which can be more cost-effective than purchasing a USB MIDI interface for the PC and a GPIO MIDI interface for the Raspberry Pi. You can then use mt32-pi for:
+For modern computers, you can use a USB to serial converter to directly connect mt32-pi to the machine without the need for a [[USB MIDI interface|USB MIDI interfaces]], which can be more cost-effective than purchasing a USB MIDI interface for the PC and a GPIO MIDI interface for the Raspberry Pi. You can then use mt32-pi for:
 
 - Playing games using [DOSBox] with MIDI support.
 - Playing MIDI files, e.g. ripped from games or original compositions.
@@ -22,7 +24,29 @@ The catch is that the receiving equipment must be able to handle PC baud rates. 
 
 The method of connection varies depending on what kind of host computer you are using. Here are some examples of how you can create a serial port connection.
 
-### "Real" RS-232 ports (vintage computers)
+### "Real" RS-232 port (vintage computer) to Raspberry Pi USB
+
+[<img width="280rem" align="right" src="images/icusb232ftn.jpg">](images/icusb232ftn.jpg)
+
+As of version 0.10.0, you can use USB to serial converters on the Raspberry Pi (i.e. the USB connection is made with the Raspberry Pi and the serial port connection is made with a vintage computer). This allows you to conveniently connect mt32-pi directly to a vintage computer with a single cable.
+
+Only the following chipsets are supported:
+
+- CDC class devices
+- CH341
+- CP2102
+- FT231x
+- PL2303
+
+The RS-232 end of your cable should be **female** and wired for **null-modem connections** (i.e. RX/TX crossed) to connect directly to your PC. If the gender is incorrect or the cable is wired for a straight connection instead of null-modem, you may need to use a null-modem cable and/or a gender changer between the PC and the USB to serial cable to route the signals correctly.
+
+One good example is the StarTech.com ICUSB232FTN, which has a female RS-232 connector and is wired for null-modem. Hence, it can be connected directly between the PC's serial port and one of the Raspberry Pi's USB ports.
+
+mt32-pi will automatically detect and use your USB to serial converter if one is connected and it has a supported chipset.
+
+> ⚠️ **Note:** The `usb_serial_baud_rate` configuration file option is used to control the baud rate of USB to serial converters. Valid baud rates may vary for different chipsets.
+
+### "Real" RS-232 port (vintage computer) to Raspberry Pi GPIO
 
 [<img width="280rem" align="right" src="images/max3232_module.jpg">](images/max3232_module.jpg)
 
@@ -43,7 +67,7 @@ Connect the module as follows:
 
 You can now connect the module to the host computer's serial port. It may be convenient to use a serial port extension cable, or maybe even a null modem cable between the PC and the module, but you will need to ensure that the cable connector genders are correct and that the RXD/TXD signals are going to the right pins.
 
-### USB to serial converters (modern computers)
+### USB to serial converter (modern computer) to Raspberry Pi GPIO
 
 USB to serial converters are inexpensive (e.g. some varieties can be found for less than $1-2 on AliExpress!) and many varieties are available. You may even have one handy if you have worked on any Arduino/microcontroller projects before. They are often based around chipsets such as the FT232RL from FTDI, or CP2102 from Silicon Labs.
 
@@ -78,14 +102,27 @@ One of its features is to allow MIDI output via the serial port instead of the g
 
 To use the serial port feature of SoftMPU with mt32-pi:
 
-1. Set the `gpio_baud_rate` option in the mt32-pi configuration file to **38400**.
+1. Set the `gpio_baud_rate` option (or `usb_serial_baud_rate` if using a USB to serial converter on the Pi side) in the mt32-pi configuration file to **38400**.
 2. Make a connection between the host computer and the Raspberry Pi as described above and power on the Raspberry Pi.
 3. Install SoftMPU onto the MS-DOS machine and start it with `SOFTMPU.EXE /MPU:330 /OUTPUT:COM1`.
-   * If your machine has multiple COM ports, you may need to change the output switch to `COM2` or another value.
+   * If your machine has multiple COM ports, you may need to change the `/OUTPUT` switch to `COM2` or another value.
 4. Start your game. You should see the status LED on the Raspberry Pi blinking to indicate MIDI reception, and hear MIDI being played from mt32-pi.
 5. If it doesn't work, try swapping the RXD/TXD connections between the module and the Pi - some modules may be wired differently.
 
-### Windows: serial port MIDI with Hairless MIDI/loopMIDI
+### Windows 95/98/Me/2000/XP: serial port MIDI with the Roland Serial MIDI driver
+
+A special driver from Roland can be used to make a serial port appear as a MIDI device at the operating system level, which is more convenient than using something like Hairless MIDI to bridge the serial port to a virtual MIDI device.
+
+Two versions are available:
+
+- [Roland Serial MIDI Driver for Windows 95/98/Me]
+- [Roland Serial MIDI Driver for Windows 2000/XP]
+
+A control panel is provided with the driver to select which COM port to use - make sure you pick the correct port.
+
+Once installed, set the `gpio_baud_rate` option (or `usb_serial_baud_rate` if using a USB to serial converter on the Pi side) in the mt32-pi configuration file to **38400** and make a connection between the host computer and the Raspberry Pi using one of the methods above.
+
+### Windows XP and later: serial port MIDI with Hairless MIDI/loopMIDI
 
 There are two pieces of software required to use your serial port as a MIDI device:
 
@@ -98,7 +135,7 @@ To use them to connect mt32-pi to a modern computer via a USB to serial converte
 2. Launch Hairless MIDI, open File -> Preferences and make a note of the baud rate.
    * The default of 115200 is fine, or you can increase it to reduce latency if your serial device supports it.
    * Baud rates below 31250 should not be used as they are slower than the MIDI standard baud rate.
-3. Set the `gpio_baud_rate` option in the mt32-pi configuration file to match the baud rate in the previous step, and start mt32-pi.
+3. Set the `gpio_baud_rate` option (or `usb_serial_baud_rate` if using a USB to serial converter on the Pi side) in the mt32-pi configuration file to match the baud rate in the previous step, and start mt32-pi.
 4. Click OK to return to the main window.
 5. From the "Serial port" dropdown on the left-hand-side, choose your USB to serial device.
 6. From the "MIDI In" dropdown on the right-hand-side, choose the virtual MIDI device you created earlier in loopMIDI.
@@ -121,3 +158,5 @@ To use [DOSBox] under Windows with the setup described above, you can carry out 
 [loopMIDI]: https://www.tobias-erichsen.de/software/loopmidi.html
 [MidiPlay]: https://chrishills.org.uk/ChrisHills/midiplay/
 [SoftMPU]: http://bjt42.github.io/softmpu/
+[Roland Serial MIDI Driver for Windows 95/98/Me]: https://static.roland.com/support_archive/en/SC-8820_1812542_readme_en.html
+[Roland Serial MIDI Driver for Windows 2000/XP]: https://static.roland.com/support_archive/en/SC-8820_1812543_readme_en.html
