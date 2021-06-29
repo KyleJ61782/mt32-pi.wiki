@@ -26,6 +26,7 @@
 
 ### [[🎺 SoundFont synthesis|SoundFont synthesis]]
 - [[Recommended SoundFonts]]
+- [[Effects profiles]]
 
 ### 💬 [[Custom SysEx messages|Custom System Exclusive messages]]
 - [[System Exclusive utilities]]
