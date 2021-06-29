@@ -47,18 +47,18 @@
 
 **A:** The following table is a summary of supported Pi models. Models marked with a ❓ should work in theory, but the author lacks the hardware and cannot test or document them.
 
-| Model                                  | Supported? | Notes                                                                                                                                        |
-|----------------------------------------|:----------:|----------------------------------------------------------------------------------------------------------------------------------------------|
-| Raspberry Pi 1 Model A, B, A+, B+      |     ❌      | Too slow, and only single-core (mt32-pi requires multi-core).                                                                                |
-| Raspberry Pi 2 Model B                 |     ❓      | Should run, although it's mostly untested and undocumented. [You can help][Issue 11]. Expect problems without an overclock. Hardware wanted. |
-| Raspberry Pi 3 Model A+, B, B+         |     ✔      | Fully supported.                                                                                                                             |
-| Raspberry Pi 4 Model B (all RAM sizes) |     ✔      | Fully supported.                                                                                                                             |
-| Raspberry Pi 400                       |     ❓      | Should be working, but untested. Hardware wanted.                                                                                            |
-| Raspberry Pi Compute Module 1          |     ❌      | Too slow, and only single-core (mt32-pi requires multi-core).                                                                                |
-| Raspberry Pi Compute Module 3, 3+      |     ❓      | Should be working, but untested. Hardware wanted.                                                                                            |
-| Raspberry Pi Compute Module 4          |     ❓      | Should be working, but untested. Hardware wanted.                                                                                            |
-| Raspberry Pi Pico                      |     ❌      | This is a microcontroller; it has nowhere near the CPU performance or RAM capacity required for this project.                                |
-| Raspberry Pi Zero, Zero W              |     ❌      | Too slow, and only single-core (mt32-pi requires multi-core).                                                                                |
+| Model                             | Supported? | Notes                                                                                                                                  |
+|-----------------------------------|:----------:|----------------------------------------------------------------------------------------------------------------------------------------|
+| Raspberry Pi 1 Model A, B, A+, B+ |     ❌      | Too slow, and only single-core (mt32-pi requires multi-core).                                                                          |
+| Raspberry Pi 2 Model B            |     ❓      | Runs, although it's mostly untested and undocumented. [You can help][Issue 11]. Expect problems without an overclock. Hardware wanted. |
+| Raspberry Pi 3 Model A+, B, B+    |     ✔      | Fully supported.                                                                                                                       |
+| Raspberry Pi 4 Model B            |     ✔      | Fully supported.                                                                                                                       |
+| Raspberry Pi 400                  |     ❓      | Should be working, but untested. Hardware wanted.                                                                                      |
+| Raspberry Pi Compute Module 1     |     ❌      | Too slow, and only single-core (mt32-pi requires multi-core).                                                                          |
+| Raspberry Pi Compute Module 3, 3+ |     ❓      | Should be working, but untested. Hardware wanted.                                                                                      |
+| Raspberry Pi Compute Module 4     |     ✔      | The "lite" version with no on-board eMMC is fully supported.                                                                           |
+| Raspberry Pi Pico                 |     ❌      | This is a microcontroller; it has nowhere near the CPU performance or RAM capacity required for this project.                          |
+| Raspberry Pi Zero, Zero W         |     ❌      | Too slow, and only single-core (mt32-pi requires multi-core).                                                                          |
 
 ## Common problems and solutions
 
