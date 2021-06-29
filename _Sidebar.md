@@ -8,12 +8,15 @@
 - [[USB MIDI interfaces]]
 - [[GPIO MIDI interface]]
 - [[MIDI via RS 232 or USB to serial]]
+- [[MIDI via the network]]
 - [[MiSTer FPGA user port connection]]
 
 ### [[🔊 I²S DACs|I²S DACs]]
 - [[GY-PCM5102 DAC module]]
 
 ### [[📺 LCD and OLED displays|LCD and OLED displays]]
+
+### [[🖧 Networking|Networking]]
 
 ### [[🔩 Custom hardware|Custom hardware]]
 - [[Control surface]]
