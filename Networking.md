@@ -10,7 +10,7 @@ The networking capabilities of the Raspberry Pi varies by model. The following t
 |-----------------------------------|:--------------------------------:|:---------------------------------:|
 | Raspberry Pi 2 Model B            |                ✔                 |                 ❌                 |
 | Raspberry Pi 3 Model A+           |                ❌                 |                 ✔                 |
-| Raspberry Pi 3 Model B            |                ✔                 |                 ❌                 |
+| Raspberry Pi 3 Model B            |                ✔                 |                 ✔                 |
 | Raspberry Pi 3 Model B+           |                ✔                 |                 ✔                 |
 | Raspberry Pi 4 Model B            |                ✔                 |                 ✔                 |
 | Raspberry Pi Compute Module 3, 3+ |                ❌                 |                 ❌                 |
