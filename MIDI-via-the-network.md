@@ -7,7 +7,7 @@ macOS users can use this feature without any additional software, as RTP-MIDI is
 
 - Only MIDI reception is supported, not transmission.
 - mDNS/"Bonjour" for zero-configuration is not implemented, so mt32-pi will not be auto-discovered by your RTP-MIDI host software. You must add mt32-pi as a peer manually.
-- Session creation is not implemented; mt32-pi can only be used as a participant in an existing session (you must create a session on a PC).
+- Session initiation is not implemented; mt32-pi can only be invited to be a participant in an existing session (you must create a session on a PC or other device that supports it, and invite mt32-pi to the session).
 - mt32-pi can only participate in one RTP-MIDI session at a time.
 - Journalling is not implemented, so it is not possible to recover from packet loss. A reliable network connection is required. If your network suffers from frequent packet loss/disconnections, this feature is probably not going to work well for you.
 
