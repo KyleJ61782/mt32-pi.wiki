@@ -58,6 +58,7 @@ The following USB cables have been tested by users of the MiSTer HAT PCB.
 | [AFUNTA A-A USB 3.0 adaptor]                          |  N/A   |    ✔     | Sold by Amazon in several countries. Note: tested with adapter only, no cable! Tested by @bzeiss. |
 | [CY black right-angle A-A]                            |  20cm  |    ✔     | Tested by @darkymtp.                                                                              |
 | [deleyCON black/blue A-A]                             |  50cm  |    ❌     | I²C corruption. Tested by @anakin.                                                                |
+| [Delock 65341]/[Delock 65342] right-angle adaptors    |  N/A   |    ❌     | Pi does not boot, no OLED, no communication with MiSTer. Tested by @ottj.                         |
 | [DTECH 0.25m USB 3.0 black A-A]                       |  25cm  |    ✔     | Sold by Amazon in at least Australia and US. Tested by @wizdude and @Dinierto.                    |
 | [Good Connections black A-A]                          |  50cm  |    ❌     | I²C corruption. Tested by @bzeiss.                                                                |
 | [InLine USB 3.0 A-A (35203)]                          |  30cm  |    ✔     | Tested by @bzeiss.                                                                                |
@@ -216,6 +217,8 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 [AFUNTA A-A USB 3.0 adaptor]: https://www.amazon.com/AFUNTA-Adapters-Micro-B-Extension-Connector/dp/B073PWP5FW
 [CY black right-angle A-A]: https://www.aliexpress.com/item/32888943640.html
 [deleyCON black/blue A-A]: https://www.amazon.de/dp/B00WHZ6VEU
+[Delock 65341]: https://www.delock.de/produkte/G_65341/merkmale.html?setLanguage=en
+[Delock 65342]: https://www.delock.de/produkte/G_65342/merkmale.html?setLanguage=en
 [DTECH 0.25m USB 3.0 black A-A]: https://www.amazon.com/dp/B082XVW2DJ
 [Good Connections black A-A]: https://www.amazon.de/gp/product/B007GLGLQ8
 [InLine USB 3.0 A-A (35203)]: https://www.ebay.de/itm/0-3m-USB-3-0-Daten-Kabel-kurz-A-Stecker-auf-A-Stecker-Superspeed-5-Gb-s-schwarz/292685703862
