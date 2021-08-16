@@ -2,6 +2,8 @@ The community has been designing some excellent custom hardware for use with mt3
 
 > ⚠️ **Note:** If you are designing custom hardware for mt32-pi, and want to add features that are not documented here, open an issue so we can work together on supporting it.
 
+## Open source/DIY
+
 ### clumsyMIDI
 
 [<img width="180rem" align="right" src="https://raw.githubusercontent.com/gmcn42/clumsyMIDI/main/pictures/IMGP8907-1.jpg">][clumsyMIDI]
@@ -26,11 +28,21 @@ The [mt32-pi-midi-hat] is a free and open source PCB by @chris-jh aimed at DIYer
 
 <br clear="right"/>
 
+## Commercial
+
+### MP32L
+
+[<img width="180rem" align="right" src="images/mp32l.jpg">][MP32L]
+
+The [MP32L] from [Serdaco] is a device which provides an OLED display, MIDI input, four control buttons, and a DAC with stereo 3.5mm audio output. It is available a HAT PCB only (either preassembled or for DIY soldering) or optionally as a full kit complete with Raspberry Pi and custom 3D printed case.
+
+<br clear="right"/>
+
 ### PI-MIDI
 
-[<img width="180rem" align="right" src="https://www.arananet.net/pedidos/wp-content/uploads/2020/08/3.jpg">][PI-MIDI]
+[<img width="180rem" align="right" src="images/pimidi_13.png">][PI-MIDI]
 
-The [PI-MIDI] by @arananet is a pre-assembled device which provides an OLED display, MIDI input, and a DAC with stereo RCA outputs for a complete plug 'n' play experience. The newest versions also feature a useful input jack with volume control for mixing-in stereo audio from a host computer.
+The [PI-MIDI] by [Arananet] is a pre-assembled device which provides an OLED display, MIDI input, and a DAC with stereo RCA outputs. The newest versions also feature a useful input jack with volume control for mixing-in stereo audio from a host computer, control buttons, rotary encoder, and a port for using the [[MiSTer FPGA user port connection]].
 
 <br clear="right"/>
 
@@ -54,12 +66,14 @@ Follow the [VOGONS thread][WP32 McCake] for further information.
 
 <br clear="right"/>
 
+[Arananet]: https://www.arananet.net/
 [CHiLL III]: https://www.serdashop.com/CHiLL3
 [clumsyMIDI]: https://github.com/gmcn42/clumsyMIDI
 [Creative Wave Blaster]: https://en.wikipedia.org/wiki/Creative_Wave_Blaster
 [Minisynth 32]: https://github.com/grantek/minisynth32
+[MP32L]: https://www.serdashop.com/MP32L
 [mt32-pi-midi-hat]: https://github.com/chris-jh/mt32-pi-midi-hat
-[PI-MIDI]: https://www.arananet.net/pedidos/product/pi-midi-a-baremetal-mt32-emulator-using-raspberry-pi3
+[PI-MIDI]: https://www.arananet.net/pedidos/product/pi-midi-1-3-a-baremetal-mt32-emulator-using-raspberry-pi-preorder
 [Pisound]: https://blokas.io/pisound/
 [Serdaco]: https://www.serdashop.com/
 [WP32 McCake]: https://www.vogons.org/viewtopic.php?f=62&t=77676
