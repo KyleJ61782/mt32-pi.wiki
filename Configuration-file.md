@@ -21,11 +21,12 @@ mt32-pi tries to read a configuration file from the root of the SD card named `m
 # -----------------------------------------------------------------------------
 [system]
 
-# Enable or disable verbose startup output.
+# Enable or disable verbose startup and error output.
 #
-# When enabled, outputs more information to the LCD when starting up.
-# This may hide the boot logo on smaller graphical displays; has no effect on
-# character displays.
+# When enabled, outputs more information to the LCD when starting up, and when
+# MIDI/UART errors are detected.
+#
+# This also may hide the boot logo on smaller graphical displays.
 #
 # Values: on, off*
 verbose = off
@@ -272,6 +273,19 @@ midi_channels = standard
 #
 # Values: old*, new, cm32l
 rom_set = old
+
+# Set whether the stereo channels should be swapped or not.
+#
+# The MT-32 interprets values for MIDI CC#10 (panpot) differently to later
+# synthesizers, which means that 0 = right and 127 = left; the opposite of what
+# is stated in the most recent versions of the MIDI specification.
+#
+# Enable this option to swap the channels and make MT-32 mode's panning
+# behavior match the behavior of SoundFont mode. Note that this can also be
+# switched at runtime with a custom SysEx command.
+#
+# Values: on, off*
+reversed_stereo = off
 
 # -----------------------------------------------------------------------------
 # SoundFont synthesizer options
