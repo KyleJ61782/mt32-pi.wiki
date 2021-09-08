@@ -8,9 +8,12 @@ If you're shopping for a USB MIDI interface, the following devices have been con
 
 | Manufacturer  | Device          | Send* | Receive† | Comments                                                                                                                                                                                                                                             |
 |---------------|-----------------|:-----:|:--------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| AZSMZ         | [USB MIDI Converter]   |   ❓   |   ✔/❌    | 1 in, 1 out; female DIN sockets. Received notes and passed to pi but sounded incorrect. I assume it was missing SysEx. Tested by @cturczynskyj.                                                                                            |
 | iConnectivity | [mio]           |   ❓   |    ✔     | 1 in, 1 out; male DIN plugs. May need [power-up delay](#power-up-delay). Tested by @sdstrowes.                                                                                                                                                       |
 | M-Audio       | [MIDISport 1x1] |   ✔   |    ✔     | 1 in, 1 out; female DIN sockets. Tested by @nswaldman.                                                                                                                                                                                               |
 | M-Audio       | [Uno]           |   ✔   |   ✔/❌    | 1 in, 1 out; male DIN plugs. May need [power-up delay](#power-up-delay). Some serial number ranges may be [defective and subject to a product recall][Uno recall], others may simply be incompatible for receiving with the Pi. Tested by @dwhinham. |
+| Midiman       | MIDISport 1x1          |   ❓   |    ❌    | 1 in, 1 out; female DIN sockets. This is an older MIDISport with Midiman labeling. Would not respond to any MIDI input. No lights turned on either. Adding [power-up delay] had no effect. Testing in Raspbian I had to apt install midisport-firmware to get it to work. Tested by @cturczynskyj. |
+| Miditech      | [MIDIFace II THRU 1x1] |   ❓   |    ✔     | 1 in, 1 out, 1 thru; female DIN sockets. Tested by @cturczynskyj.                                                                                                                                                                             |
 | Roland        | [UM-1EX]        |   ✔   |    ❓     | 1 in, 1 out; male DIN plugs. Tested by @Higgy69.                                                                                                                                                                                                     |
 | Roland        | [UM-ONE mk2]    |   ✔   |    ✔     | 1 in, 1 out; male DIN plugs. Tested by @nswaldman.                                                                                                                                                                                                   |
 | Yamaha        | [UX16]          |   ❓   |    ❌     | Discontinued. Not class compliant. Tested by @jake_worrell.                                                                                                                                                                                          |
@@ -57,6 +60,8 @@ Otherwise, consider purchasing a MIDI interface from a trusted manufacturer.
 [3]: http://www.fm-alive.com/Pages/DXMidi.aspx
 [4]: https://github.com/torvalds/linux/blob/bbf5c979011a099af5dc76498918ed7df445635b/sound/usb/midi.c#L1394-L1406
 [5]: https://lists.debian.org/debian-kernel/2011/05/msg00119.html
+[USB MIDI Converter]: https://www.tindie.com/products/cxandy/azsmz-opto-isolated-usb-midi-converter/
+[MIDIFace II THRU 1x1]: https://miditech.de/en/portfolio/midiface-ii-thru-1x1/
 [MIDISport 1x1]: https://m-audio.com/products/view/midisport-1x1
 [mio]: https://www.iconnectivity.com/products/midi/mio
 [UM-1EX]: https://www.roland.com/global/products/um-1ex/
