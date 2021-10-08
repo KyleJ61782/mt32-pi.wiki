@@ -16,7 +16,7 @@ The community has been designing some excellent custom hardware for use with mt3
 
 [<img width="180rem" align="right" src="https://raw.githubusercontent.com/grantek/minisynth32/main/images/ms32.jpg">][Minisynth 32]
 
-The [Minisynth 32] is a complete standalone MIDI synth unit consisting of a 3D-printable shell at 50% scale of the outer dimensions of the MT-32, and mostly-through-hole PCBs inspired by [clumsyMIDI] for the rear and front panels.
+The [Minisynth 32] is a complete standalone MIDI synth unit consisting of a 3D-printable shell at 50% scale of the outer dimensions of the MT-32, and completely-through-hole PCBs inspired by [clumsyMIDI] for the rear and front panels. Input is via a MIDI DIN jack or optional USB MIDI controller board.
 
 <br clear="right"/>
 
