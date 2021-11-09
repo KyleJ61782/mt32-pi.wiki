@@ -59,6 +59,7 @@
 | Raspberry Pi Compute Module 4     |     ✔      | The "lite" version with no on-board eMMC is fully supported.                                                                           |
 | Raspberry Pi Pico                 |     ❌      | This is a microcontroller; it has nowhere near the CPU performance or RAM capacity required for this project.                          |
 | Raspberry Pi Zero, Zero W         |     ❌      | Too slow, and only single-core (mt32-pi requires multi-core).                                                                          |
+| Raspberry Pi Zero 2 W             |     ⚠      | Runs, but Wi-Fi is not working yet; expect problems without an overclock. Work in progress to fully support it.                        |
 
 ## Common problems and solutions
 
