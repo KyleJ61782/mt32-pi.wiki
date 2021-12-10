@@ -17,6 +17,7 @@
 ### [[📺 LCD and OLED displays|LCD and OLED displays]]
 
 ### [[🖧 Networking|Networking]]
+- [[Embedded FTP server]]
 
 ### [[🔩 Custom hardware|Custom hardware]]
 - [[Control surface]]

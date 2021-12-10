@@ -1,6 +1,4 @@
-As of version 0.10.0, mt32-pi can be connected to your network via Ethernet or Wi-Fi to receive [[MIDI via the network]].
-
-Future versions of mt32-pi may provide additional networking features such as FTP for file transfer and auto-updating.
+mt32-pi can be connected to your network via Ethernet or Wi-Fi to receive [[MIDI via the network]], or access files remotely via the [[embedded FTP server]].
 
 ## Networking options by Raspberry Pi model
 
@@ -8,6 +6,7 @@ The networking capabilities of the Raspberry Pi varies by model. The following t
 
 | Model                             |             Ethernet             |               Wi-Fi               |
 |-----------------------------------|:--------------------------------:|:---------------------------------:|
+| Raspberry Pi Zero 2 W             |                ❌                 |                 ✔                 |
 | Raspberry Pi 2 Model B            |                ✔                 |                 ❌                 |
 | Raspberry Pi 3 Model A+           |                ❌                 |                 ✔                 |
 | Raspberry Pi 3 Model B            |                ✔                 |                 ✔                 |
