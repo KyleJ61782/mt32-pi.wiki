@@ -326,15 +326,15 @@ gain = 0.2
 # value to prevent audio buffer underruns (distortion) when playing music
 # featuring lots of notes being played at once.
 #
-# On the other hand, Raspberry Pi 4 users may want to try raising this value as
-# it has a more powerful CPU.
+# On the other hand, you may want to try raising this value if your Pi is
+# being run overclocked or has a more powerful CPU (e.g. Pi 4/CM4).
 #
 # N.B. larger file size of the SoundFont does not imply higher CPU usage.
 # SoundFonts that use more real-time effects (modulators) are more likely to
 # require a reduction in polyphony.
 #
-# Values: 1-65535 (256*)
-polyphony = 256
+# Values: 1-65535 (200*)
+polyphony = 200
 
 # The following settings set the default parameters for FluidSynth's reverb and
 # chorus effects.
@@ -482,4 +482,22 @@ hostname = mt32-pi
 #
 # Values: on*, off
 rtp_midi = on
+
+# Enable or disable the embedded FTP server.
+#
+# This FTP server is a very basic implementation which DOES NOT feature any kind
+# of transport layer security/encryption. Therefore, you should NOT enable this
+# feature on a public network or expose the Raspberry Pi to the Internet.
+#
+# The FTP server should be considered a convenience feature only, for performing
+# updates and configuration changes without having to replace the SD card.
+#
+# Values: on, off*
+ftp = off
+
+# Set the FTP server username and password.
+#
+# Values: any ASCII string (*mt32-pi)
+ftp_username = mt32-pi
+ftp_password = mt32-pi
 ```
