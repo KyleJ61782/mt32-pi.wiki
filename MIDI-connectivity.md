@@ -11,6 +11,7 @@ Here are some typical connection examples:
 
 Depending on what kind of hardware you want  to use with mt32-pi, you may also want to consider other supported alternatives:
 
+- [[Custom hardware]]
 - [[MIDI via RS 232 or USB to serial]]
 - [[MIDI via the network]]
 - [[MiSTer FPGA user port connection]]
