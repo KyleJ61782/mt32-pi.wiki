@@ -4,6 +4,8 @@
 
 ### [[💾 SD card preparation|SD card preparation]]
 
+### [[🔧 Updating mt32-pi|Updating mt32-pi]]
+
 ### [[🎹 MIDI connectivity|MIDI connectivity]]
 - [[USB MIDI interfaces]]
 - [[GPIO MIDI interface]]
