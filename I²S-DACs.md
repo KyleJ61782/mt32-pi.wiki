@@ -31,9 +31,10 @@ The following models of DAC have been confirmed as working by our testers. Pleas
 | Generic      | [[GY-PCM5102\|GY PCM5102 DAC module]] | PCM5102A | None required                                          | Stereo 3.5mm output. Found very cheaply on AliExpress and other sites. Tested by @dwhinham.                            |
 | Generic      | [Pi-Fi DAC+ v2.0]                     | PCM5122  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4d`       | Stereo RCA and 3.5mm output. Tested by @rc55.                                                                          |
 | gmcn42       | [clumsyMIDI]                          | PCM5102A | None required                                          | Stereo 3.5mm output. Custom free/open source design by @gmcn42 also with GPIO MIDI in and out/thru. Tested by @gmcn42. |
+| HiFiBerry      | [DAC+ ADC](https://www.hifiberry.com/shop/boards/hifiberry-dac-adc/)                     | PCM5122  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4d`       | Stereo RCA output. Tested by @kgorphanides.    
 | innomaker    | [HiFi DAC HAT]                        | PCM5122  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4d`, `sample_rate=44100`       | Stereo RCA and 3.5mm output. **Not compatible with `hd44780_4bit` displays.** Tested by @calvinmorrow and @alexras.                                                                  |
 | IQaudIO      | [Pi-DAC Pro]                          | PCM5242  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4c`       | Stereo RCA and 3.5mm output. Tested by @dwhinham.                                                                      |
-| HiFiBerry      | [DAC+ ADC](https://www.hifiberry.com/shop/boards/hifiberry-dac-adc/)                     | PCM5122  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4d`       | Stereo RCA output. Tested by @kgorphanides.    
+
 
 ## Finding the I²C address of your DAC
 
