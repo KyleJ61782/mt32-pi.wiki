@@ -33,6 +33,7 @@ The following models of DAC have been confirmed as working by our testers. Pleas
 | gmcn42       | [clumsyMIDI]                          | PCM5102A | None required                                          | Stereo 3.5mm output. Custom free/open source design by @gmcn42 also with GPIO MIDI in and out/thru. Tested by @gmcn42. |
 | innomaker    | [HiFi DAC HAT]                        | PCM5122  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4d`, `sample_rate=44100`       | Stereo RCA and 3.5mm output. **Not compatible with `hd44780_4bit` displays.** Tested by @calvinmorrow and @alexras.                                                                  |
 | IQaudIO      | [Pi-DAC Pro]                          | PCM5242  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4c`       | Stereo RCA and 3.5mm output. Tested by @dwhinham.                                                                      |
+| HiFiBerry      | [ DAC+ ADC]                     | PCM5122  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4d`       | Stereo RCA output. Tested by @kgorphanides.    
 
 ## Finding the I²C address of your DAC
 
