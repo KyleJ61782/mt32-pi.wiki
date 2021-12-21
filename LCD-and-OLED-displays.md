@@ -35,9 +35,13 @@ You will also need to connect a power source and ground to your display. Consult
 
 [<img width="280rem" align="right" src="images/hd44780_20x2.jpg">](images/hd44780_20x2.jpg)
 
-This driver is functionally equivalent to the 4-bit driver, but instead of using GPIOs to drive the LCD's data signals directly, the Pi communicates with the display via an I²C-connected I/O expander. Some vendors refer to these as an "[I²C backpack]".
+This driver is functionally equivalent to the 4-bit driver, but instead of using GPIOs to drive the LCD's data signals directly, the Pi communicates with the display via an I²C-connected I/O expander based on the PCF8574. Some vendors refer to these as an "I²C backpack".
 
 These displays are very convenient as they only need 4 wires to connect to the Pi. Your display will connect to the Pi's `SDA` and `SCL` lines (pins 3 and 5 respectively), as well as power and ground. As always, **check your display's datasheet** for power requirements.
+
+You can find [adaptor boards][I²C adaptors] (sometimes known as "backpacks") as well as pre-assembled [I²C displays] very cheaply on AliExpress - just ensure they have the correct chipset.
+
+> ⚠️ **Note:** Only displays using the PCF8574 I²C expander are supported. Other chipsets (e.g. the MCP23017 used in the Adafruit I²C "backpack") are not supported.
 
 As with all I²C devices, you must know the LCD's I²C address in order for it to work. You should be able to find its address on the datasheet, or the "backpack" may have jumpers to configure the address. In case of doubt, you can connect the display and use Linux to discover your display using the [same procedure described in the DAC section](#-finding-the-i2c-address-of-your-DAC).
 
@@ -97,6 +101,7 @@ The following displays and configurations have been confirmed as working by our 
 [1.3" OLED]: https://www.diymore.cc/products/diymore-1-3-inch-oled-lcd-display-module-4pin-iic-i2c-interface-ssh1106-128-64-128-64-for-arduino-raspberry-pi-3-3v-5v
 [2.42" OLED]: https://www.diymore.cc/products/2-42-inch-12864-oled-display-module-iic-i2c-spi-serial-for-arduino-c51-stm32-green-white-blue-yellow
 [2002-1 Series]: https://www.buydisplay.com/character-lcd-display-module/20x2-character
-[I²C backpack]: https://www.adafruit.com/product/292
+[I²C displays]: https://www.aliexpress.com/wholesale?&SearchText=i2c+hd44780
+[I²C adaptors]: https://www.aliexpress.com/wholesale?SearchText=PCF8574+i2c+adapter
 [REC002004B]: https://www.raystar-optronics.com/oled-character-display-module/REC002004B.html
 [2]: https://twitter.com/callanbrown/status/1374011010860916741
