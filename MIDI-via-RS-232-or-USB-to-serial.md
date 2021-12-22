@@ -109,6 +109,16 @@ To use the serial port feature of SoftMPU with mt32-pi:
 4. Start your game. You should see the status LED on the Raspberry Pi blinking to indicate MIDI reception, and hear MIDI being played from mt32-pi.
 5. If it doesn't work, try swapping the RXD/TXD connections between the module and the Pi - some modules may be wired differently.
 
+### MS-DOS: serial port MIDI with game patches
+
+Some games (both real mode and protected mode) have unofficial patches available so that MIDI data is redirected to the serial port.
+You can find some of these patches spread throughout the following forum threads:
+
+- https://www.vogons.org/viewtopic.php?f=62&t=81178
+- https://www.vcfed.org/forum/forum/genres/tandy-radio-shack/71478-a-trick-up-its-sleeve-midi-with-the-tandy-pssj
+
+Once installed, set the `gpio_baud_rate` option (or `usb_serial_baud_rate` if using a USB to serial converter on the Pi side) in the mt32-pi configuration file to **38400** and make a connection between the host computer and the Raspberry Pi using one of the methods above.
+
 ### Windows 95/98/Me/2000/XP: serial port MIDI with the Roland Serial MIDI driver
 
 A special driver from Roland can be used to make a serial port appear as a MIDI device at the operating system level, which is more convenient than using something like Hairless MIDI to bridge the serial port to a virtual MIDI device.
