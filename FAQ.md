@@ -30,14 +30,14 @@
 
 #### **Q:** Which Raspberry Pi models are recommended for mt32-pi?
 
-**A:** We recommend the Pi 3 A+ or 3 B+. They start more quickly than the Pi 4, they're cheaper, and have more than enough performance for the task. The 3 A+ and 3 B+ both have exactly the same CPU performance, but the 3 A+ is much smaller as it only has a single USB port, no Ethernet, and 512MB RAM (vs. 1GB). The 3 A+ is a nice compact size and an inexpensive, yet attractive [aluminium case](#q-what-is-that-cool-black-case-i-keep-seeing-people-using-with-the-raspberry-pi-3-a) is available for it that also acts as a heatsink.
+**A:** We recommend the Pi 3 A+, 3 B+ or Pi Zero 2 W. They start more quickly than the Pi 4, they're cheaper, and have more than enough performance for the task. The 3 A+ and 3 B+ both have exactly the same CPU performance, but the 3 A+ is much smaller as it only has a single USB port, no Ethernet, and 512MB RAM (vs. 1GB). The 3 A+ is a nice compact size and an inexpensive, yet attractive [aluminium case](#q-what-is-that-cool-black-case-i-keep-seeing-people-using-with-the-raspberry-pi-3-a) is available for it that also acts as a heatsink.
 
 #### **Q:** I'm not convinced by the Pi 3 and I really want to use the latest model - what are the pros and cons of using a Pi 4?
 
 **A:** Here are the benefits and drawbacks of using a Raspberry Pi 4 compared to a Raspberry Pi 3:
 
 - 👍 Faster CPU; could use higher sample rates and/or lower chunksize (for even lower latency). Higher samplerates are not usable by MiSTer users, however.
-- 👍 You could increase the note/voice polyphony (more notes/voices at once) in FluidSynth if you want to go over the default, though it won't really be noticeable for any gaming-related uses as the default polyphony of 128 voices is already superior to just about any 90s hardware MIDI sound module.
+- 👍 You could increase the note/voice polyphony (more notes/voices at once) in FluidSynth if you want to go over the default, though it won't really be noticeable for any gaming-related uses as the default polyphony of 200 voices is already superior to just about any 90s hardware MIDI sound module.
 - 👍 More RAM, could load bigger SoundFonts, but again even the Pi 3 A+ with 512MB can load the excessively large 300MB+ SoundFonts, and larger doesn't necessarily mean better. Some of the largest SoundFonts are just huge sample packs compiled together with poor overall balance for General MIDI use.
 - 👎 Slower startup time because the Pi 4's bootloader has to do more complex initialization at startup [[4]].
 - 👎 Uses more energy/runs hotter.
