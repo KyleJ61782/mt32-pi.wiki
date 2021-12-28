@@ -10,7 +10,7 @@ Because mt32-pi is a baremetal implementation and not a generic Linux environmen
 - The server listens on port 21.
 - Active and passive modes are both supported.
 - You can access the SD card and/or a connected USB mass storage device.
-- Storing/retrieving files, renaming, deleting, and directory creation/deletion is supported.
+- Storing/retrieving/deleting files, and directory creation/deletion is supported.
 - Various clients have been tested: Directory Opus, FileZilla, lftp, ncftp, Windows Explorer, WinSCP.
 - FTPS (FTP-SSL) is not supported.
 - Only a single login account is supported, and no permissions are implemented (it can read/write everywhere on the filesystem).
