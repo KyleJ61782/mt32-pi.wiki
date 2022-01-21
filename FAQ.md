@@ -53,7 +53,7 @@
 | Raspberry Pi 2 Model B            |     ❓      | Runs, although it's mostly untested and undocumented. [You can help][Issue 11]. Expect problems without an overclock. Hardware wanted. |
 | Raspberry Pi 3 Model A+, B, B+    |     ✔      | Fully supported.                                                                                                                       |
 | Raspberry Pi 4 Model B            |     ✔      | Fully supported.                                                                                                                       |
-| Raspberry Pi 400                  |     ❓      | Should be working, but untested. Hardware wanted.                                                                                      |
+| Raspberry Pi 400                  |     ✔      | Fully supported.                                                                                                                       |
 | Raspberry Pi Compute Module 1     |     ❌      | Too slow, and only single-core (mt32-pi requires multi-core).                                                                          |
 | Raspberry Pi Compute Module 3, 3+ |     ❓      | Should be working, but untested. Hardware wanted.                                                                                      |
 | Raspberry Pi Compute Module 4     |     ✔      | The "lite" version with no on-board eMMC is fully supported.                                                                           |
