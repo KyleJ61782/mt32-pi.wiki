@@ -47,7 +47,7 @@ The default value of `full` assumes that one detent ("click") performs a full cy
 - If four clicks are needed for a single movement, try `encoder_type = quarter`.
 - If two clicks are needed for a single movement, try `encoder_type = half`.
 
-A typical rotary encoder will have the following pinout:
+A typical rotary encoder will have the following pinout. Note that this diagram is for a **bare rotary encoder**, and **not** a "breakout board" or "module".
 
 <p align="center">
 	<a href="images/encoder_pinout.svg"><img width="50%" src="images/encoder_pinout.svg"></a>
@@ -55,3 +55,13 @@ A typical rotary encoder will have the following pinout:
 
 - If your encoder looks different, consult its datasheet.
 - If clockwise/counter-clockwise actions are reversed, swap the `CLK` and `DAT` pins.
+
+### KY-040 or similar modules
+
+There are various "breakout boards" or "modules" available such as the KY-040 and its clones. These modules often have a "+" pin to enable their own pull-up resistors.
+
+If you must use such a module, **DO NOT** connect the "+" pin to +5V on the Raspberry Pi, otherwise you could cause permanent damage to the Pi's GPIOs, which are not 5V tolerant.
+
+Instead, leave it disconnected - mt32-pi enables the Raspberry Pi's own internal pull-up resistors on the encoder pins. If the encoder does not work with "+" disconnected, connect it to 3.3V.
+
+In general, we do not recommend these modules. The encoders themselves tend to be fairly poor quality.
