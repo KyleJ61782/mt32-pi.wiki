@@ -62,6 +62,6 @@ There are various "breakout boards" or "modules" available such as the KY-040 an
 
 If you must use such a module, **DO NOT** connect the "+" pin to +5V on the Raspberry Pi, otherwise you could cause permanent damage to the Pi's GPIOs, which are not 5V tolerant.
 
-Instead, leave it disconnected - mt32-pi enables the Raspberry Pi's own internal pull-up resistors on the encoder pins. If the encoder does not work with "+" disconnected, connect it to 3.3V.
+Instead, connect it to 3.3V. Alternatively, remove the pullup resistors from the board and leave "+" disconnected - mt32-pi enables the Raspberry Pi's own internal pull-up resistors on the encoder pins, so external pullup resistors should not be necessary.
 
 In general, we do not recommend these modules. The encoders themselves tend to be fairly poor quality.
