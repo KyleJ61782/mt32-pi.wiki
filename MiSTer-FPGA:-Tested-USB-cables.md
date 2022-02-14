@@ -23,7 +23,7 @@ This page aims to list USB cables which have been tested by users of the MiSTer 
 | [Innov8 black right-angle A-A]                        |  15cm  |    ✔     | Tested by @dwhinham.                                                                              |
 | [Innov8 blue A-A]                                     |  50cm  |    ✔     | Tested by @dwhinham.                                                                              |
 | [Innov8 white A-A]                                    |  30cm  |    ✔     | Tested by @dwhinham.                                                                              |
-| [Monoprice 15ft Extension Cable]                      |  15ft  |    ❌     | Long active extension cable. I²C corruption. Tested by netbeui.                            |
+| [Monoprice 15ft Extension Cable]                      |  15ft  |    ❌     | Long active extension cable. I²C corruption. Tested by @sbugliarisi.                            |
 | [MyCableMart USB 3.2 A-A]                             |  15cm  |    ✔     | Tested by @hernan43.                                                                              |
 | [Tomost Short USB 3.0 A-A]                            |  20cm  |    ✔     | Sold by Amazon UK. Tested by @allyourbasekris and @zoopster.                                      |
 | [TUPower TP-U3-K55]                                   |  50cm  |    ❌     | Sold by Amazon DE. I²C corruption/OLED screen black. Power & I²S ok. Tested by @bzeiss.           |
