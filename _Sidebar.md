@@ -11,7 +11,6 @@
 - [[GPIO MIDI interface]]
 - [[MIDI via RS 232 or USB to serial]]
 - [[MIDI via the network]]
-- [[MiSTer FPGA user port connection]]
 
 ### [[🔊 I²S DACs|I²S DACs]]
 - [[GY-PCM5102 DAC module]]
@@ -23,6 +22,11 @@
 
 ### [[🔩 Custom hardware|Custom hardware]]
 - [[Control surface]]
+
+### [[🕹️ MiSTer FPGA|MiSTer FPGA]]
+- [[Setup and usage|MiSTer FPGA: Setup and usage]]
+- [[Tested USB cables|MiSTer FPGA: Tested USB cables]]
+- [[Interface pinout|MiSTer FPGA: Interface pinout]]
 
 ### [[🎶 MT-32 synthesis|MT-32 synthesis]]
 - [[MIDI channel assignment]]
