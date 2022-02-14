@@ -40,6 +40,8 @@ If you have the means to assemble your own, you can find the PCB designs and fur
 
 ## ⚠ IMPORTANT: Badly-manufactured I/O boards
 
+[<img width="280rem" align="right" src="images/mister_io_missing_pins.png">](images/mister_io_missing_pins.png)
+
 Some MiSTer I/O boards (especially those purchased from sellers on AliExpress or eBay) have been found to have issues with their user ports due to poor soldering (e.g. bridges/shorts) or missing pins [[1], [2]].
 
 If you have problems such as missing audio or OSD controls not working, check that all of the P7 header's pins are present and that there is good continuity between them and the USB 3.0 port (refer to the [I/O board schematic][I/O board 6.1]).
