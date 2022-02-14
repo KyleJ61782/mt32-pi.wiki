@@ -38,6 +38,8 @@
 ### 💬 [[Custom SysEx messages|Custom System Exclusive messages]]
 - [[System Exclusive utilities]]
 
+### [[🎬 Showcase|Showcase]]
+
 ### ❓ Help
 - [[FAQ]]
 - [[Troubleshooting]]
