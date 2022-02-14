@@ -13,6 +13,7 @@
 * [Miscellaneous questions](#miscellaneous-questions)
     * [<strong>Q:</strong> What is that cool black case I keep seeing people using with the Raspberry Pi 3 A+?](#q-what-is-that-cool-black-case-i-keep-seeing-people-using-with-the-raspberry-pi-3-a)
     * [<strong>Q:</strong> Why don't I see any video output on my HDMI-connected monitor or television? Has the Pi has failed to boot?](#q-why-dont-i-see-any-video-output-on-my-hdmi-connected-monitor-or-television-has-the-pi-has-failed-to-boot)
+    * [<strong>Q:</strong> What is the correct way to refer to the project?](#q-what-is-the-correct-way-to-refer-to-the-project)
     * [<strong>Q:</strong> What does the Japanese writing say in the logo?](#q-what-does-the-japanese-writing-say-in-the-logo)
     * [<strong>Q:</strong> What happened to the old mt32-pi project that was based on a minimal Linux distro built with Buildroot?](#q-what-happened-to-the-old-mt32-pi-project-that-was-based-on-a-minimal-linux-distro-built-with-buildroot)
 
@@ -40,8 +41,8 @@
 - 👍 You could increase the note/voice polyphony (more notes/voices at once) in FluidSynth if you want to go over the default, though it won't really be noticeable for any gaming-related uses as the default polyphony of 200 voices is already superior to just about any 90s hardware MIDI sound module.
 - 👍 More RAM, could load bigger SoundFonts, but again even the Pi 3 A+ with 512MB can load the excessively large 300MB+ SoundFonts, and larger doesn't necessarily mean better. Some of the largest SoundFonts are just huge sample packs compiled together with poor overall balance for General MIDI use.
 - 👎 Slower startup time because the Pi 4's bootloader has to do more complex initialization at startup [[4]].
-- 👎 Uses more energy/runs hotter.
 - 👎 More expensive.
+- 👎 Not available in small form factors.
 
 #### **Q:** Which models of Raspberry Pi are supported and if not, why not?
 
@@ -85,11 +86,15 @@ Another possibility is that your I/O board has some pins missing or there are so
 
 #### **Q:** What is that cool black case I keep seeing people using with the Raspberry Pi 3 A+?
 
-**A:** That's the Geekworm or Ugeek aluminium case. It is sold under both names, but the cases themselves are identical. It is very good quality, includes standoffs and rubber feet, and also acts as a heatsink for the Pi's CPU. It can usually be found on AliExpress and Amazon [[1]] [[2]] [[3]].
+**A:** That's the Geekworm or Ugeek aluminium case. It is sold under both names, but the cases themselves are identical. It is very good quality, includes standoffs and rubber feet, and also acts as a heatsink for the Pi's CPU. It can usually be found on AliExpress and Amazon [[1], [[2], [3]].
 
 #### **Q:** Why don't I see any video output on my HDMI-connected monitor or television? Has the Pi has failed to boot?
 
 **A:** This is completely normal - mt32-pi is designed to run headless and therefore there is no video output. For troubleshooting purposes, it's possible to compile mt32-pi with HDMI debug logs enabled, but these builds will hang on a Raspberry Pi 4 if **no** HDMI display is attached due to a quirk of the Pi 4 and Circle. Hence, for regular use, video output is disabled.
+
+#### **Q:** What is the correct way to refer to the project?
+
+**A:** The project's name is **mt32-pi**. That is, all in lower-case, with a single hyphen before "pi". "MT32π", "MT32-pi", "MT32PI", "MT-32-pi", "mt-32-pi", "mt32pi", etc. are all incorrect. Yes, we know *very well* that the original hardware by Roland was named and hyphenated as the "MT-32", but that is irrelevant. Naming projects is hard, and no-one was able to come up with a better one ([issue 4]), so mt32-pi it is!
 
 #### **Q:** What does the Japanese writing say in the logo?
 
@@ -104,5 +109,6 @@ Another possibility is that your I/O board has some pins missing or there are so
 [3]: https://www.aliexpress.com/item/32997619687.html
 [4]: https://github.com/raspberrypi/firmware/issues/1375
 [I/O board schematic]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_6.1.pdf
+[Issue 4]: https://github.com/dwhinham/mt32-pi/issues/4
 [Issue 11]: https://github.com/dwhinham/mt32-pi/issues/11
 [Raspberry Pi power supply page]: https://www.raspberrypi.org/documentation/hardware/raspberrypi/power/README.md
