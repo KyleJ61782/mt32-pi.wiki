@@ -74,7 +74,7 @@
 
 #### **Q:** I'm using a MiSTer interface PCB with a USB A-A cable and the OLED display is scrambled/the OSD controls don't work/audio is distorted or missing - what's wrong?
 
-**A:** Your cable is probably too long and the I²C and/or I²S signals are being degraded. Please try a short cable as explained [[in this section of the MiSTer wiki page|MiSTer FPGA user port connection#-important-cabling-considerations]].
+**A:** Your cable is probably too long and the I²C and/or I²S signals are being degraded. Please try a short cable as explained [[on this wiki page|MiSTer FPGA: Tested USB cables]].
 
 Another possibility is that your I/O board has some pins missing or there are solder bridges/shorts. Check that all of the P7 header's pins are present and that there is good continuity between them and the USB 3.0 port (refer to the [I/O board schematic]). Also check for bridges/shorts on resistor networks RN12, RN13, RN14, and RN15.
 
@@ -86,7 +86,7 @@ Another possibility is that your I/O board has some pins missing or there are so
 
 #### **Q:** What is that cool black case I keep seeing people using with the Raspberry Pi 3 A+?
 
-**A:** That's the Geekworm or Ugeek aluminium case. It is sold under both names, but the cases themselves are identical. It is very good quality, includes standoffs and rubber feet, and also acts as a heatsink for the Pi's CPU. It can usually be found on AliExpress and Amazon [[1], [[2], [3]].
+**A:** That's the Geekworm or Ugeek aluminium case. It is sold under both names, but the cases themselves are identical. It is very good quality, includes standoffs and rubber feet, and also acts as a heatsink for the Pi's CPU. It can usually be found on AliExpress and Amazon [[1], [2], [3]].
 
 #### **Q:** Why don't I see any video output on my HDMI-connected monitor or television? Has the Pi has failed to boot?
 
