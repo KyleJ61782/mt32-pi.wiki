@@ -19,6 +19,7 @@ This page aims to list USB cables which have been tested by users of the MiSTer 
 | [Delock 65341]/[Delock 65342] right-angle adaptors    |  N/A   |    ❌     | I²C corruption/OLED screen black when used to extend a cable. Tested by @ottj.                    |
 | [DTECH 0.25m USB 3.0 black A-A]                       |  25cm  |    ✔     | Sold by Amazon in at least Australia and US. Tested by @wizdude and @Dinierto.                    |
 | [Good Connections black A-A]                          |  50cm  |    ❌     | I²C corruption. Tested by @bzeiss.                                                                |
+| [iCAN USB 3.0 to USB-A 3.0 Cable]                     |  1.5ft |    ✔     | Tested by @sbugliarisi.                                                                |
 | [InLine USB 3.0 A-A (35203)]                          |  30cm  |    ✔     | Tested by @bzeiss.                                                                                |
 | [Innov8 black right-angle A-A]                        |  15cm  |    ✔     | Tested by @dwhinham.                                                                              |
 | [Innov8 blue A-A]                                     |  50cm  |    ✔     | Tested by @dwhinham.                                                                              |
@@ -43,6 +44,7 @@ This page aims to list USB cables which have been tested by users of the MiSTer 
 [Delock 65342]: https://www.delock.de/produkte/G_65342/merkmale.html?setLanguage=en
 [DTECH 0.25m USB 3.0 black A-A]: https://www.amazon.com/dp/B082XVW2DJ
 [Good Connections black A-A]: https://www.amazon.de/gp/product/B007GLGLQ8
+[iCAN USB 3.0 to USB-A 3.0 Cable]: https://www.canadacomputers.com/product_info.php?cPath=5_3520_3533_3537&item_id=121740
 [InLine USB 3.0 A-A (35203)]: https://www.ebay.de/itm/0-3m-USB-3-0-Daten-Kabel-kurz-A-Stecker-auf-A-Stecker-Superspeed-5-Gb-s-schwarz/292685703862
 [Innov8 black right-angle A-A]: https://www.ebay.co.uk/itm/USB-3-0-Type-A-90-Right-Angle-Male-to-Right-Angle-Male-Data-Cable-Connector/232760169263
 [Innov8 blue A-A]: https://www.ebay.co.uk/itm/0-5m-USB-3-0-A-type-Male-to-Male-M-M-Extension-Cable-For-Hard-Disk-Radiator/233805560223
