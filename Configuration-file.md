@@ -8,9 +8,6 @@ Here are some tips to successfully edit your configuration:
 - The file is grouped into sections. Section names are written inside square brackets, e.g. settings related to audio will appear under the `[audio]` section.
 - Comment lines start with a `#`. These lines do not perform any configuration; they simply provide explanation.
 - Each setting is represented by a line in the format `setting_name = value`.
-- Below is a list of settings you need to change from the defaults.
-- For each setting given below, use your text editor to search for the name (e.g. `output_device`) and change its value to match the value given below (e.g. `i2s`).
-- All other settings in the configuration file can be left at their defaults.
 
 ## Default configuration
 
