@@ -13,6 +13,7 @@
 - [[MIDI via the network]]
 
 ### [[🔊 I²S DACs|I²S DACs]]
+- [[CJMCU-5102 DAC module]]
 - [[GY-PCM5102 DAC module]]
 
 ### [[📺 LCD and OLED displays|LCD and OLED displays]]
