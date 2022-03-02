@@ -6,6 +6,10 @@ If you've created something and would like it featured here, please feel free to
 
 - The MagPi - Issue 114: [Build your own MIDI synthesizer (pp. 54-57)](https://magpi.raspberrypi.com/issues/114)
 
+## News sites
+
+- Tom's Hardware: [Roland MT-32 Reborn With Raspberry Pi](https://www.tomshardware.com/uk/news/raspberry-pi-mt32-pi-midi-synth)
+
 ## Blog posts
 
 - James Mackenzie: [Get the Best MS-DOS Audio With mt32-pi](https://www.jamesfmackenzie.com/2021/05/03/get-the-best-msdos-ms-dos-audio-with-mt32-pi/)
