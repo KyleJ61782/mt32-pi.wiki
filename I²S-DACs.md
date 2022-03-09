@@ -35,7 +35,7 @@ The following models of DAC have been confirmed as working by our testers. Pleas
 | IQaudIO      | [Pi-DAC Pro]                          | PCM5242  | `i2c_dac_init = pcm51xx`, `i2c_dac_address = 4c`       | Stereo RCA and 3.5mm output. Tested by @dwhinham.                                                                      |
 
 
-## Finding the I²C address of your DAC
+## Finding the I²C address of advanced/software-controlled DACs
 
 Some (usually more expensive) DACs are wired to the I²C bus for features like software volume control and may require initialization before they will produce any sound.
 
