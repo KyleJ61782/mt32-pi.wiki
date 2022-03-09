@@ -38,6 +38,10 @@ The following models of DAC have been confirmed as working by our testers. Pleas
 
 ## Finding the I²C address of your DAC
 
+Some (usually more expensive) DACs are wired to the I²C bus for features like software volume control and may require initialization before they will produce any sound.
+
+> ⚠️ **Note:** If your DAC is not wired to the I²C bus (pins 3 and 5 of the Raspberry Pi), this section is not applicable, and I²C-related settings will have no effect whatsoever on your DAC.
+
 The `i2c_dac_address` configuration file option determines what address on the I²C bus that mt32-pi will send initialization commands to, if `i2c_dac_init` is not set to `none`.
 
 If your DAC does not appear in the compatibility table above, you can help by carrying out the following:
