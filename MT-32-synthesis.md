@@ -33,8 +33,11 @@ The following tables lists all compatible ROM files:
 | MT-32 v1.07     | Old             | `b083518fffb7f66b03c23b7eb4f868e62dc5a987` |
 | MT-32 BlueRidge | Old             | `7b8c2a5ddb42fd0732e2f22b3340dcf5360edf92` |
 | MT-32 v2.04     | New             | `2c16432b6c73dd2a3947cba950a0f4c19d6180eb` |
+| MT-32 v2.06     | New             | `2869cf4c235d671668cfcb62415e2ce8323ad4ed` |
+| MT-32 v2.07     | New             | `47b52adefedaec475c925e54340e37673c11707c` |
 | CM-32L v1.00    | CM-32L          | `73683d585cd6948cc19547942ca0e14a0319456d` |
 | CM-32L v1.02    | CM-32L          | `a439fbb390da38cada95a7cbb1d6ca199cd66ef8` |
+| CM-32LN v1.00   | CM-32L          | `dc1c5b1b90a4646d00f7daf3679733c7badc7077` |
 
 ### PCM ROMs
 
