@@ -22,6 +22,11 @@ If you've created something and would like it featured here, please feel free to
 
 - VOGONS: [Show us your custom Physical mt32-pi Builds](https://www.vogons.org/viewtopic.php?t=80237)
 
+## Podcasts
+
+- MiSTer Discord Stage Event: [May 14, 2021 (Artemio, Flynnsbit, and d0pefish)](https://open.spotify.com/episode/1Mgb3jVKjywCFnC82348Pi)
+- The Retro Hour: [Episode 317 - The Making of Tex Murphy with Aaron Conners](https://theretrohour.com/tex-murphy-history-aaron-conners-ep317/)
+
 ## YouTube videos
 
 <!-- [<img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/maxresdefault.jpg" alt="IMAGE ALT TEXT" width="290px"/>](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE "Video Title") -->
@@ -34,3 +39,4 @@ If you've created something and would like it featured here, please feel free to
 [<img src="http://img.youtube.com/vi/vnVbw3OV3N4/maxresdefault.jpg" alt="PI-MIDI Review – Supercharge your mt32-pi" width="290px"/>](http://www.youtube.com/watch?v=vnVbw3OV3N4 "PI-MIDI Review – Supercharge your mt32-pi")
 [<img src="http://img.youtube.com/vi/sKsX6lpjKWg/maxresdefault.jpg" alt="The sound of pure nostalgia! My love affair with the Roland MT-32! But is it justified?" width="290px"/>](http://www.youtube.com/watch?v=sKsX6lpjKWg "The sound of pure nostalgia! My love affair with the Roland MT-32! But is it justified?")
 [<img src="http://img.youtube.com/vi/KA8iP4fqDo8/maxresdefault.jpg" alt="MiSTer MT-32 Pi MIDI Build and Tutorial - MIDI on MiSTer FPGA - Sharp X68000 and AO486" width="290px"/>](http://www.youtube.com/watch?v=KA8iP4fqDo8 "MiSTer MT-32 Pi MIDI Build and Tutorial - MIDI on MiSTer FPGA - Sharp X68000 and AO486")
+[<img src="http://img.youtube.com/vi/-iOWCe131QE/maxresdefault.jpg" alt="Review of the WP32 McCake. MT32 and General MIDI synthesizer." width="290px"/>](http://www.youtube.com/watch?v=-iOWCe131QE "Review of the WP32 McCake. MT32 and General MIDI synthesizer.")
