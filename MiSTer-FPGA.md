@@ -69,7 +69,6 @@ Head over to the [[setup and usage page|MiSTer FPGA: Setup and usage]] to learn 
 [Amiga]: https://github.com/MiSTer-devel/Minimig-AGA_MiSTer
 [AO486]: https://github.com/MiSTer-devel/ao486_MiSTer
 [Atari ST]: https://github.com/MiSTer-devel/AtariST_MiSTer
-[DE-10 Nano User Manual]: https://software.intel.com/content/www/us/en/develop/articles/de10-nano-development-board-user-manual.html
 [I/O board 5.5]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_5.5.pdf
 [I/O board 5.6]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_5.6.pdf
 [I/O board 6.1]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_6.1.pdf
