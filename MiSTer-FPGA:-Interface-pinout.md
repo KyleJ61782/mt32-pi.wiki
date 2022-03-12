@@ -32,3 +32,5 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 [Red]: https://via.placeholder.com/64x16/ff0000/000000?text=+
 [White]: https://via.placeholder.com/64x16/ffffff/000000?text=+
 [Yellow]: https://via.placeholder.com/24x16/ffff00/000000?text=+
+
+[DE-10 Nano User Manual]: https://software.intel.com/content/www/us/en/develop/articles/de10-nano-development-board-user-manual.html
