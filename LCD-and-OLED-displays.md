@@ -92,12 +92,14 @@ The following displays and configurations have been confirmed as working by our 
 | Diymore        | [2.42" OLED]        | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c` | Large 128x64 OLED. Requires modifications: R4 removed, R3 shorted, R5 shorted, DC tied to GND, RES tied to VCC via a 10K pull-up resistor and to GND through a 1uF cap [[1]]. Tested by @flynnsbit and @callanbrown [[2]]. |
 | Generic        | [0.91" 128x32 OLED] | `type = ssd1306_i2c`, `width = 128`, `height = 32`, `i2c_lcd_address = 3c` | Extremely cheap yet nice and bright mini OLED. Widely available on AliExpress and eBay. Tested by @dwhinham.                                                             |
 | Generic        | [0.96" 128x64 OLED] | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c` | Similar to the 32 pixel high OLED, just with more rows. Tested by @dwhinham.                                                                                             |
-| Raystar        | [REC002004B]        | `type = hd44780_4bit`, `width = 20`, `height = 4`                          | High-contrast 20x4 OLED display. Tested by @dwhinham.                                                                                                                    |
+| Generic        | [0.96" 128x64 OLED (SSD1312)] | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c`, `mirror = mirrored` | Similar to the 0.96" display above, except with a low vertical profile. Requires "mirrored" option to be set. Tested by @nikitalita. |
+| Raystar        | [REC002004B]        | `type = hd44780_4bit`, `width = 20`, `height = 4`                          | High-contrast 20x4 OLED display. Tested by @dwhinham.                                                                                                                    
 
 [1]: https://forum.arduino.cc/index.php?topic=442255.30
 [2]: https://www.totalphase.com/support/articles/200349176-7-bit-8-bit-and-10-bit-I2C-Slave-Addressing
 [0.91" 128x32 OLED]: https://www.aliexpress.com/item/32661842518.html
 [0.96" 128x64 OLED]: https://www.aliexpress.com/item/32233334632.html
+[0.96" 128x64 OLED (SSD1312)]: https://www.aliexpress.com/item/1005003749452625.html
 [1.3" OLED]: https://www.diymore.cc/products/diymore-1-3-inch-oled-lcd-display-module-4pin-iic-i2c-interface-ssh1106-128-64-128-64-for-arduino-raspberry-pi-3-3v-5v
 [2.42" OLED]: https://www.diymore.cc/products/2-42-inch-12864-oled-display-module-iic-i2c-spi-serial-for-arduino-c51-stm32-green-white-blue-yellow
 [2002-1 Series]: https://www.buydisplay.com/character-lcd-display-module/20x2-character
