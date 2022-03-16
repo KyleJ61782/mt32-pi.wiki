@@ -318,17 +318,6 @@ reversed_stereo = off
 # Values: 0-255 (0*)
 soundfont = 0
 
-# Set the master volume gain.
-#
-# The default is a low value to avoid clipping when many notes are playing at
-# once.
-#
-# The value should be a decimal value between 0.0 and 10.0. Values outside this
-# range will be clamped.
-#
-# Values: 0.0-10.0 (0.2*)
-gain = 0.2
-
 # Set the maximum number of voices that can be played simultaneously.
 #
 # Depending on the complexity of your SoundFont, you may need to reduce this
@@ -345,8 +334,8 @@ gain = 0.2
 # Values: 1-65535 (200*)
 polyphony = 200
 
-# The following settings set the default parameters for FluidSynth's reverb and
-# chorus effects.
+# The following settings set the default parameters for FluidSynth's master
+# volume gain, reverb and chorus effects.
 #
 # Each setting can be overridden on a per-SoundFont basis by adding extra
 # sections, e.g. [fluidsynth.soundfont.x], where x is the zero-based index of
@@ -354,6 +343,8 @@ polyphony = 200
 #
 # Full descriptions and valid value ranges for each setting can be found in the
 # FluidSynth documentation: https://www.fluidsynth.org/api/fluidsettings.xml
+gain = 0.2
+
 reverb = on
 reverb_damping = 0.0
 reverb_level = 0.9
@@ -372,6 +363,8 @@ chorus_speed = 0.3
 [fluidsynth.soundfont.0]
 
 # The following settings are recommended for GeneralUser GS by its author.
+gain = 0.2
+
 reverb = on
 reverb_damping = 0.19
 reverb_level = 0.5
@@ -442,6 +435,17 @@ i2c_lcd_address = 3c
 # inverted: The display output is upside down
 rotation = normal
 
+# Mirror the display output horizontally (graphical LCDs only).
+#
+# Some graphical displays display columns right-to-left rather than left-to-
+# right. Use this option if you need to mirror the display horizontally.
+#
+# Values: normal*, mirrored
+#
+# normal:   No mirroring
+# mirrored: The display output is mirrored horizontally
+mirror = normal
+
 # -----------------------------------------------------------------------------
 # Network options
 # -----------------------------------------------------------------------------
@@ -481,7 +485,7 @@ dns_server = 192.168.1.1
 # Set the network hostname.
 #
 # Values: a valid hostname using ASCII letters 'a' to 'z', digits 0-9, and
-#         hyphens (*mt32-pi)
+#         hyphens (mt32-pi*)
 hostname = mt32-pi
 
 # Enable or disable the RTP-MIDI/AppleMIDI server.
@@ -506,7 +510,7 @@ ftp = off
 
 # Set the FTP server username and password.
 #
-# Values: any ASCII string (*mt32-pi)
+# Values: any ASCII string (mt32-pi*)
 ftp_username = mt32-pi
 ftp_password = mt32-pi
 ```
