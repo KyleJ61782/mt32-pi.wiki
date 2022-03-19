@@ -5,7 +5,7 @@ Feel free to edit this page to help other users find good SoundFonts!
 ## High-quality SoundFonts
 
 These SoundFonts don't necessarily try to mimic any particular synthesizer, but instead provide a high-quality General MIDI compatible bank with their own unique style.
-
+- [8mbgm_enhanced18.sf2] (https://archive.org/download/soundfonts_201910/8mbgm_enhanced18.sf2) - more info and recommend games [here] (http://holbred.descentforum.net/8mbgm_enhanced-eng.txt) 
 - [32MbGMStereo by NTONYX](http://ntonyx.com/sf_f.htm)
 - [Arachno SoundFont by Arachnosoft](http://www.arachnosoft.com/main/soundfont.php)
 - [Chorium by openwrld](https://www.pistonsoft.com/soundfonts.html)
