@@ -19,6 +19,8 @@
 ### [[📺 LCD and OLED displays|LCD and OLED displays]]
 
 ### [[🖧 Networking|Networking]]
+- [[RTP-MIDI (AppleMIDI)|Networking: RTP-MIDI (AppleMIDI)]]
+- [[UDP MIDI|Networking: UDP MIDI]]
 - [[Embedded FTP server]]
 
 ### [[🔩 Custom hardware|Custom hardware]]
