@@ -12,6 +12,8 @@ Some [scripts] are available that assist with installing and updating mt32-pi, w
 
 You'll need to enable [[networking]] support as the script relies on the [[embedded FTP server]].
 
+You also need to be running mt332-pi v0.11.0 or above, as this was the first version to feature the FTP server upon which the updater script relies.
+
 Visit the [scripts] directory to learn more.
 
 <br clear="right"/>
