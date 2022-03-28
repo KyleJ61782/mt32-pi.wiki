@@ -6,6 +6,8 @@ Many cores are available, and some are able to use external MIDI hardware, such 
 
 Whilst MiSTer does allow you to run Munt and FluidSynth on its built-in Hard Processor System (HPS), there are severe limitations. See the [[FAQ]] for more information on why you might consider using mt32-pi with your MiSTer.
 
+Take a look at the [MiSTer] documentation to learn more about the project.
+
 ## User port connection
 
 For convenience, mt32-pi and the MiSTer project have collaborated to develop a solution to directly connect the Raspberry Pi to the MiSTer, without the need for separate power, audio, or MIDI cabling.
@@ -72,5 +74,5 @@ Head over to the [[setup and usage page|MiSTer FPGA: Setup and usage]] to learn 
 [I/O board 5.5]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_5.5.pdf
 [I/O board 5.6]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_5.6.pdf
 [I/O board 6.1]: https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_6.1.pdf
-[MiSTer]: https://misterfpga.org/
+[MiSTer]: https://mister-devel.github.io/MkDocs_MiSTer/
 [X68000]: https://github.com/MiSTer-devel/X68000_MiSTer
