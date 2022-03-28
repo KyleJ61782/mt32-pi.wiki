@@ -1,4 +1,6 @@
-Follow the [quick-start guide in the main README](https://github.com/dwhinham/mt32-pi#-quick-start-guide), but ignore the last two steps regarding MIDI and audio connections.
+The quickest way to get up and running with MiSTer FPGA is to use the new interactive [mt32-pi installer script](https://github.com/dwhinham/mt32-pi/tree/master/scripts).
+
+Otherwise, for a manual installation, follow the [quick-start guide in the main README](https://github.com/dwhinham/mt32-pi#-quick-start-guide), but ignore the last two steps regarding MIDI and audio connections.
 
 You must then edit the `mt32-pi.cfg` file to make the MiSTer user port interface fully functional. The settings shown below will work for the MiSTer mt32-pi HAT:
 
