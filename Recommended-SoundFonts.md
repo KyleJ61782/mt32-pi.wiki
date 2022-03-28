@@ -2,14 +2,17 @@ On this page you can find a collection of SoundFonts recommended for use with mt
 
 Feel free to edit this page to help other users find good SoundFonts!
 
+> ⚠️ **Note:** It may not be possible to load large SoundFonts if your Raspberry Pi model does not have enough RAM. Some memory is also reserved for the system to function. The largest SoundFonts (e.g. in excess of 1GB) will require a Raspberry Pi 4 with 2GB of RAM or above.
+
 ## High-quality SoundFonts
 
 These SoundFonts don't necessarily try to mimic any particular synthesizer, but instead provide a high-quality General MIDI compatible bank with their own unique style.
-- [8mbgm_enhanced18.sf2](https://archive.org/download/soundfonts_201910/8mbgm_enhanced18.sf2) - more info and recommend games [here](http://holbred.descentforum.net/8mbgm_enhanced-eng.txt) 
+
+- [8mbgm_enhanced18.sf2](https://archive.org/download/soundfonts_201910/8mbgm_enhanced18.sf2) - more info and recommended games [here](http://holbred.descentforum.net/8mbgm_enhanced-eng.txt).
 - [32MbGMStereo by NTONYX](http://ntonyx.com/sf_f.htm)
 - [Arachno SoundFont by Arachnosoft](http://www.arachnosoft.com/main/soundfont.php)
 - [Chorium by openwrld](https://www.pistonsoft.com/soundfonts.html)
-- [Crisis General MIDI by Christophe Maricourt](https://archive.org/details/crisis-general-midi-3.01) (mirror; [original site here](http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php))
+- [Crisis General MIDI by Christophe Maricourt](http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php)
 - [GeneralUser GS by S. Christian Collins](http://schristiancollins.com/generaluser.php) - included with mt32-pi.
 - [SGM by Shan](https://archive.org/details/SGM-V2.01)
 - [Timbres of Heaven by Don Allen](http://midkar.com/soundfonts)
@@ -21,7 +24,6 @@ The [SC-55](https://en.wikipedia.org/wiki/Roland_SC-55) was the first in the Sou
 A nice overview of the Sound Canvas can be found at [ctrl.alt.rees' website](https://ctrl-alt-rees.com/2020-01-22-all-about-the-roland-sound-canvas-sc88-sc55.html).
 
 There are some SoundFonts that attempt to recreate the sound of the Sound Canvas with varying levels of accuracy/quality:
-
 
 - [SC-55 by trevor0402](https://github.com/trevor0402/SC55Soundfont/releases) - (using the SC55 to Soundfont Converter Written by Kitrinx and NewRisingSun)
 - [SC-55 by EmperorGrieferus](https://www.youtube.com/watch?v=_J8-CgvC-As)
