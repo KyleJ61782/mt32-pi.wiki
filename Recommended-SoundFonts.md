@@ -9,7 +9,7 @@ These SoundFonts don't necessarily try to mimic any particular synthesizer, but 
 - [32MbGMStereo by NTONYX](http://ntonyx.com/sf_f.htm)
 - [Arachno SoundFont by Arachnosoft](http://www.arachnosoft.com/main/soundfont.php)
 - [Chorium by openwrld](https://www.pistonsoft.com/soundfonts.html)
-- [Crisis General MIDI by Christophe Maricourt](https://www.polyphone-soundfonts.com/documents/27-instrument-sets/259-crisis-general-midi-v3-01) (mirror; [original site here](http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php))
+- [Crisis General MIDI by Christophe Maricourt](https://archive.org/details/crisis-general-midi-3.01) (mirror; [original site here](http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php))
 - [GeneralUser GS by S. Christian Collins](http://schristiancollins.com/generaluser.php) - included with mt32-pi.
 - [SGM by Shan](https://archive.org/details/SGM-V2.01)
 - [Timbres of Heaven by Don Allen](http://midkar.com/soundfonts)
