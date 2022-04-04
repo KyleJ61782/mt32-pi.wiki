@@ -33,8 +33,9 @@ An official MiSTer-endorsed HAT PCB design for the Raspberry Pi is available for
 - 🇦🇺 [CAMinventions]
 - 🇺🇸 [LegacyPixels]
 - 🇬🇧 [MiSTerFPGA.co.uk]
+- 🇵🇹 [Ultimate MiSTer]
 
-> ⚠ **Note**: The author of this project has **no affiliation** with any of the above suppliers. Requests for support pertaining to the hardware should be made with your supplier and not here.
+> ⚠ **Note**: Requests for support pertaining to the hardware should be made with your supplier and not here.
 
 If you have the means to assemble your own, you can find the PCB designs and further information over at the [MiSTer hardware repository](https://github.com/MiSTer-devel/Hardware_MiSTer/tree/master/Addons/MT32PiHat).
 
@@ -65,6 +66,7 @@ Head over to the [[setup and usage page|MiSTer FPGA: Setup and usage]] to learn 
 [CAMinventions]: https://caminventions.com/product/pre-order-mt32-misterfpga-rasppi-interface/
 [LegacyPixels]: https://www.legacypixels.com/mister/
 [MiSTerFPGA.co.uk]: https://misterfpga.co.uk/product/mister-fpga-mt32-pi-hat-v2-1/
+[Ultimate MiSTer]: https://ultimatemister.com/product/mt32-pi-lite-for-mister/
 
 [1]: https://github.com/dwhinham/mt32-pi/discussions/75
 [2]: https://github.com/dwhinham/mt32-pi/discussions/98
