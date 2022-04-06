@@ -61,7 +61,7 @@ The voltage drop is believed to be caused by a current protection circuit within
 
 The "low voltage" message is triggered by the Raspberry Pi's GPU-based firmware, which will also throttle the CPU when it notices a low voltage condition. This will cause the audio to stutter. This mechanism exists to prevent data loss when using the Raspberry Pi as a computer, but for mt32-pi we should be able to safely disable it.
 
-To do this, edit your `config.txt` and add the following line above the `[pi3]` section. This disables the warnings and the throttling:
+To do this, edit your `config.txt` and uncomment the following line (remove the `#`). This disables the warnings and the throttling:
 
 ```ini
 avoid_warnings=2
