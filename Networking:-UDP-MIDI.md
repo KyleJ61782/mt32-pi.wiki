@@ -52,25 +52,30 @@ The following Python 3 script creates a virtual MIDI port on the system, and for
 ```python
 #!/usr/bin/env python3
 
-import rtmidi
-import socket
-import time
+from signal import SIGINT, signal
+from socket import AF_INET, SOCK_DGRAM, socket
+from threading import Event
 
-UDP_HOST="mt32-pi"
-UDP_PORT=1999
-MIDI_PORT_NAME="mt32-pi UDP socket"
+from rtmidi import MidiIn
 
-midiin = rtmidi.MidiIn()
+UDP_HOST = "mt32-pi"
+UDP_PORT = 1999
+MIDI_PORT_NAME = "mt32-pi UDP socket"
+
+midiin = MidiIn()
 midiin.open_virtual_port(MIDI_PORT_NAME)
-sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+sock = socket(AF_INET, SOCK_DGRAM)
 
-print(f"Listening for MIDI on port \"{MIDI_PORT_NAME}\" and sending to {UDP_HOST}:{UDP_PORT} (Ctrl-C to exit)...")
+signal(SIGINT, lambda *_: exit(1))
+
+print(
+    f"Listening for MIDI on port '{MIDI_PORT_NAME}' and sending to"
+    f" {UDP_HOST}:{UDP_PORT} (Ctrl-C to exit)..."
+)
 
 with midiin:
-	midiin.set_callback(lambda message, _: sock.sendto(bytes(message[0]), (UDP_HOST, UDP_PORT)))
-
-	while True:
-		time.sleep(1)
+    midiin.set_callback(lambda msg, _: sock.sendto(bytes(msg[0]), (UDP_HOST, UDP_PORT)))
+    Event().wait()
 ```
 
 [MiSTer MidiLink]: https://github.com/bbond007/MiSTer_MidiLink
