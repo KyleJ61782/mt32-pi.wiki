@@ -4,6 +4,14 @@ The community has been designing some excellent custom hardware for use with mt3
 
 ## Open source/DIY
 
+### BulkyMIDI-32
+
+[<img width="180rem" align="right" src="https://github.com/tebl/BulkyMIDI-32/raw/main/gallery/preview.jpg">][BulkyMIDI-32]
+
+[BulkyMIDI-32] is a free and open source set of PCB, starting out as a reworking of [clumsyMIDI] in order to resemble a standalone audio device. The boards were designed to be easy to assemble, using only through-hole components and do not require a 3d-printer. An optional expansion-module adds a passive audio mixer, RS232 level and baud rate translation as well adding extra OUT and THRU ports.
+
+<br clear="right"/>
+
 ### clumsyMIDI
 
 [<img width="180rem" align="right" src="https://raw.githubusercontent.com/gmcn42/clumsyMIDI/main/pictures/IMGP8907-1.jpg">][clumsyMIDI]
@@ -67,6 +75,7 @@ Follow the [VOGONS thread][WP32 McCake] for further information.
 <br clear="right"/>
 
 [Arananet]: https://www.arananet.net/
+[BulkyMIDI-32]: https://github.com/tebl/BulkyMIDI-32
 [CHiLL III]: https://www.serdashop.com/CHiLL3
 [clumsyMIDI]: https://github.com/gmcn42/clumsyMIDI
 [Creative Wave Blaster]: https://en.wikipedia.org/wiki/Creative_Wave_Blaster
