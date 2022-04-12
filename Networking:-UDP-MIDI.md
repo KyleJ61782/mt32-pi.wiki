@@ -64,6 +64,7 @@ MIDI_PORT_NAME = "mt32-pi UDP socket"
 
 midiin = MidiIn()
 midiin.open_virtual_port(MIDI_PORT_NAME)
+midiin.ignore_types(False, False, False)
 sock = socket(AF_INET, SOCK_DGRAM)
 
 signal(SIGINT, lambda *_: exit(1))
