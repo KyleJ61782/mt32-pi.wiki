@@ -62,10 +62,9 @@ UDP_HOST = "mt32-pi"
 UDP_PORT = 1999
 MIDI_PORT_NAME = "mt32-pi UDP socket"
 
+sock = socket(AF_INET, SOCK_DGRAM)
 midiin = MidiIn()
 midiin.open_virtual_port(MIDI_PORT_NAME)
-midiin.ignore_types(False, False, False)
-sock = socket(AF_INET, SOCK_DGRAM)
 
 signal(SIGINT, lambda *_: exit(1))
 
@@ -74,9 +73,9 @@ print(
     f" {UDP_HOST}:{UDP_PORT} (Ctrl-C to exit)..."
 )
 
-with midiin:
-    midiin.set_callback(lambda msg, _: sock.sendto(bytes(msg[0]), (UDP_HOST, UDP_PORT)))
-    Event().wait()
+midiin.ignore_types(False, False, False)
+midiin.set_callback(lambda msg, _: sock.sendto(bytes(msg[0]), (UDP_HOST, UDP_PORT)))
+Event().wait()
 ```
 
 [MiSTer MidiLink]: https://github.com/bbond007/MiSTer_MidiLink
