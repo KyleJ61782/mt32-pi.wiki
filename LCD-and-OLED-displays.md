@@ -72,8 +72,8 @@ Again, these devices usually have an I²C address of `0x3c`.
 Getting the Waveshare 1.3inch OLED hat to work
 First you need to move the 5 resistors (DIN, CLK, DC, CS, BS1). In addition you need to tie the reset pin to high (VCC). In order to get the buttons work, unfortunately you cannot simply remap them in software and get them work, rather you have to cut the traces and rewire them other compatible pins. This is due to the fact that the existing pins used on the hat for buttons are used for i2s communication between the mt32-pi and the MiSter. Here is a picture of a modified hat to get it work.
 
-
-
+![Waveshare 1.3 OLED Hat on the MT32-Pi Lite](https://github.com/ahmadexp/mt32-pi/blob/master/images/wavesahre_hat_mt32-pi_lite.png)
+![Waveshare 1.3 OLED Hat Mods to Support i2c and MT32-Pi](https://github.com/ahmadexp/mt32-pi/blob/master/images/waveshare_hat_i2c_config.png)
 
 <br clear="right"/>
 
