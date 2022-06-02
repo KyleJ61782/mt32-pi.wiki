@@ -69,14 +69,6 @@ This controller is very similar to the SSD1306 and is found in the larger 1.3" m
 
 Again, these devices usually have an I²C address of `0x3c`.
 
-Getting the Waveshare 1.3inch OLED hat to work
-First you need to move the 5 resistors (DIN, CLK, DC, CS, BS1). In addition you need to tie the reset pin to high (VCC). In order to get the buttons work, unfortunately you cannot simply remap them in software and get them work, rather you have to cut the traces and rewire them other compatible pins. This is due to the fact that the existing pins used on the hat for buttons are used for i2s communication between the mt32-pi and the MiSter. Here is a picture of a modified hat to get it work.
-
-![Waveshare 1.3 OLED Hat on the MT32-Pi Lite](https://github.com/ahmadexp/mt32-pi/blob/master/images/wavesahre_hat_mt32-pi_lite.png)
-![Waveshare 1.3 OLED Hat Mods to Support i2c and MT32-Pi](https://github.com/ahmadexp/mt32-pi/blob/master/images/waveshare_hat_i2c_config.png)
-
-<br clear="right"/>
-
 ## A note on "8-bit" I²C addresses
 
 The valid 7-bit address range for an I²C device is from `0x08` to `0x77` inclusive [[2]]. Some OLED screens may be marked with a silkscreen or have documentation showing I²C addresses outside of this range, e.g `0x78` or `0x7a`.
@@ -86,6 +78,17 @@ This is simply because the manufacturer has (mistakenly) added the read/write bi
 To use our examples above:
 - `(0x78 >> 1) == 0x3c`
 - `(0x7a >> 1) == 0x3d`
+
+### Getting the Waveshare 1.3inch OLED hat to work
+
+These hats offer a nice control surface and display that is sized to a Pi Zero, but these require modification to work on MT32-pi.
+
+First, you need to move the 5 resistors (DIN, CLK, DC, CS, BS1). In addition, you need to tie the reset pin to high (VCC). In order to get the buttons work, unfortunately you cannot simply remap them in software and get them work, rather you have to cut the traces and rewire them other compatible pins. This is due to the fact that the existing pins used on the hat for buttons are used for i2s communication between the mt32-pi and the MiSter. Here is a picture of a modified hat to get it work.
+
+![Waveshare 1.3 OLED Hat on the MT32-Pi Lite](https://github.com/ahmadexp/mt32-pi/blob/master/images/wavesahre_hat_mt32-pi_lite.png)
+![Waveshare 1.3 OLED Hat Mods to Support i2c and MT32-Pi](https://github.com/ahmadexp/mt32-pi/blob/master/images/waveshare_hat_i2c_config.png)
+
+<br clear="right"/>
 
 ## Compatibility
 
