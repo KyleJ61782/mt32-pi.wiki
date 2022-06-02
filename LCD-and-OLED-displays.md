@@ -69,6 +69,12 @@ This controller is very similar to the SSD1306 and is found in the larger 1.3" m
 
 Again, these devices usually have an I²C address of `0x3c`.
 
+Getting the Waveshare 1.3inch OLED hat to work
+First you need to move the 5 resistors (DIN, CLK, DC, CS, BS1). In addition you need to tie the reset pin to high (VCC). In order to get the buttons work, unfortunately you cannot simply remap them in software and get them work, rather you have to cut the traces and rewire them other compatible pins. This is due to the fact that the existing pins used on the hat for buttons are used for i2s communication between the mt32-pi and the MiSter. Here is a picture of a modified hat to get it work.
+
+
+
+
 <br clear="right"/>
 
 ## A note on "8-bit" I²C addresses
