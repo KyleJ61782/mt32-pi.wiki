@@ -88,6 +88,15 @@ First, you need to move the 5 resistors (DIN, CLK, DC, CS, BS1). In addition, yo
 ![Waveshare 1.3 OLED Hat on the MT32-Pi Lite](https://github.com/ahmadexp/mt32-pi/blob/master/images/wavesahre_hat_mt32-pi_lite.png)
 ![Waveshare 1.3 OLED Hat Mods to Support i2c and MT32-Pi](https://github.com/ahmadexp/mt32-pi/blob/master/images/waveshare_hat_i2c_config.png)
 
+### Getting the Waveshare 2.23 inch OLED hat to work
+This hat offer a large 128x32 OLED display that is sized to a Pi Zero. You need to modify the resistors on the back to make work with i2c as it is shown.
+
+![Waveshare 2.23 OLED Hat modified to I2C](https://github.com/ahmadexp/mt32-pi/blob/master/images/waveshare_hat_2.23OLED_changes.png)
+
+Subsequently you need make some changes to the driver (which I already applied them as a git pull) and make sure you choose the 132x32 resolution in the config file. Here is the display working on the MT32-Pi Lite.
+
+![Waveshare 2.23 OLED Hat working on the MT32-Pi Lite](https://github.com/ahmadexp/mt32-pi/blob/master/images/waveshare_hat_2.23OLED_shot.png)
+
 <br clear="right"/>
 
 ## Compatibility
