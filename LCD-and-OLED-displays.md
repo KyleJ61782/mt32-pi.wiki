@@ -111,7 +111,9 @@ The following displays and configurations have been confirmed as working by our 
 | Generic        | [0.91" 128x32 OLED] | `type = ssd1306_i2c`, `width = 128`, `height = 32`, `i2c_lcd_address = 3c` | Extremely cheap yet nice and bright mini OLED. Widely available on AliExpress and eBay. Tested by @dwhinham.                                                             |
 | Generic        | [0.96" 128x64 OLED] | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c` | Similar to the 32 pixel high OLED, just with more rows. Tested by @dwhinham.                                                                                             |
 | Generic        | [0.96" 128x64 OLED (SSD1312)] | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c`, `mirror = mirrored` | Similar to the 0.96" display above, except with a low vertical profile. Requires "mirrored" option to be set. Tested by @nikitalita. |
-| Raystar        | [REC002004B]        | `type = hd44780_4bit`, `width = 20`, `height = 4`                          | High-contrast 20x4 OLED display. Tested by @dwhinham.                                                                                                                    
+| Raystar        | [REC002004B]        | `type = hd44780_4bit`, `width = 20`, `height = 4`                          | High-contrast 20x4 OLED display. Tested by @dwhinham.    
+| Waveshare        | [1.3" OLED Hat]        | `type = sh1106_i2c`, `width = 128`, `height = 64` , `i2c_lcd_address = 3c`, `mirror = mirrored`                          | Requires changes to the resistor to enable I2C as well as tying RST to VCC. To enable the buttons, traces should be cut and replaced. The placement of the original buttons conflicts with the i2s pins for the Audio  . Tested by @ahmadexp.       
+| Waveshare        | [2.23" OLED Hat]        | `type = ssd1306_i2c`, `width = 132`, `height = 32` , `i2c_lcd_address = 3c`, `mirror = mirrored`                          | Requires changes to the resistor to enable I2C. Latest kernel should be used in order to have the SSD1305 compatibility. Tested by @ahmadexp.                                                                                                            
 
 [1]: https://forum.arduino.cc/index.php?topic=442255.30
 [2]: https://www.totalphase.com/support/articles/200349176-7-bit-8-bit-and-10-bit-I2C-Slave-Addressing
@@ -123,5 +125,7 @@ The following displays and configurations have been confirmed as working by our 
 [2002-1 Series]: https://www.buydisplay.com/character-lcd-display-module/20x2-character
 [I²C displays]: https://www.aliexpress.com/wholesale?&SearchText=i2c+hd44780
 [I²C adaptors]: https://www.aliexpress.com/wholesale?SearchText=PCF8574+i2c+adapter
+[1.3" OLED Hat]: https://www.waveshare.com/wiki/1.3inch_OLED_HAT
+[2.23" OLED Hat]: https://www.waveshare.com/wiki/2.23inch_OLED_HAT
 [REC002004B]: https://www.raystar-optronics.com/oled-character-display-module/REC002004B.html
 [2]: https://twitter.com/callanbrown/status/1374011010860916741
