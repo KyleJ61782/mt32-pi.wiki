@@ -81,9 +81,9 @@ To use our examples above:
 
 ### Getting the Waveshare 1.3inch OLED hat to work
 
-These hats offer a nice control surface and display that is sized to a Pi Zero, but these require modification to work on MT32-pi.
+These hats offer a nice control interface and display that is sized to a Pi Zero. Unfortunately, they require some hardware modification to work on the MT32-pi lite.
 
-First, you need to move the 5 resistors (DIN, CLK, DC, CS, BS1). In addition, you need to tie the reset pin to high (VCC). In order to get the buttons work, unfortunately you cannot simply remap them in software and get them work, rather you have to cut the traces and rewire them other compatible pins. This is due to the fact that the existing pins used on the hat for buttons are used for i2s communication between the mt32-pi and the MiSter. Here is a picture of a modified hat to get it work.
+First, you need to move the 5 resistors to the i2c state as it is shown in the table printed on the back of the HAT (DIN, CLK, DC, CS and BS1 resistors need to be repositions). In addition, you need to tie the reset pin to high (VCC) which was the reason for why the display was not working on the I2C mode. Also, adding a pair of 4.7k pull up resistors will assure the functionality of the display flawlessly. Now, in order to get the buttons work, you cannot simply remap them in software and get them work, rather you have to cut the traces and rewire them other compatible pins. This is due to the fact that the existing pins used on the hat for buttons are used for I2S communication between the mt32-pi and the MiSTer. Here is a picture of a modified hat to get it work.
 
 ![Waveshare 1.3 OLED Hat on the MT32-Pi Lite](https://github.com/ahmadexp/mt32-pi/blob/master/images/wavesahre_hat_mt32-pi_lite.png)
 ![Waveshare 1.3 OLED Hat Mods to Support i2c and MT32-Pi](https://github.com/ahmadexp/mt32-pi/blob/master/images/waveshare_hat_i2c_config.png)
