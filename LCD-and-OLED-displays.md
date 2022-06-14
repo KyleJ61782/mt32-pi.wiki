@@ -85,17 +85,18 @@ These hats offer a nice control interface and display that is sized to a Pi Zero
 
 First, you need to move the 5 resistors to the i2c state as it is shown in the table printed on the back of the HAT (DIN, CLK, DC, CS and BS1 resistors need to be repositions). In addition, you need to tie the reset pin to high (VCC) which was the reason for why the display was not working on the I2C mode. Also, adding a pair of 4.7k pull up resistors will assure the functionality of the display flawlessly. Now, in order to get the buttons work, you cannot simply remap them in software and get them work, rather you have to cut the traces and rewire them other compatible pins. This is due to the fact that the existing pins used on the hat for buttons are used for I2S communication between the mt32-pi and the MiSTer. Here is a picture of a modified hat to get it work.
 
-![Waveshare 1.3 OLED Hat on the MT32-Pi Lite](https://github.com/ahmadexp/mt32-pi/blob/master/images/wavesahre_hat_mt32-pi_lite.png)
-![Waveshare 1.3 OLED Hat Mods to Support i2c and MT32-Pi](https://github.com/ahmadexp/mt32-pi/blob/master/images/waveshare_hat_i2c_config.png)
+![Waveshare 1.3 OLED Hat on the MT32-Pi Lite](https://user-images.githubusercontent.com/69168929/173514494-91f1642f-3b95-45cd-9f63-c713718e19b0.png)
+
+![Waveshare 1.3 OLED Hat Mods to Support i2c and MT32-Pi](https://user-images.githubusercontent.com/69168929/173514324-9b6370c9-c59d-4b2e-b881-173e609d3f17.png)
 
 ### Getting the Waveshare 2.23 inch OLED hat to work
 This hat offer a large 128x32 OLED display that is sized to a Pi Zero. You need to modify the resistors on the back to make work with i2c as it is shown.
 
-![Waveshare 2.23 OLED Hat modified to I2C](https://github.com/ahmadexp/mt32-pi/blob/master/images/waveshare_hat_2.23OLED_changes.png)
+![image](https://user-images.githubusercontent.com/69168929/173514833-f5a9453a-6b0b-44fa-a96e-5ebaccf8b13d.png)
 
 Subsequently you need make some changes to the driver (which I already applied them as a git pull) and make sure you choose the 132x32 resolution in the config file. Here is the display working on the MT32-Pi Lite.
 
-![Waveshare 2.23 OLED Hat working on the MT32-Pi Lite](https://github.com/ahmadexp/mt32-pi/blob/master/images/waveshare_hat_2.23OLED_shot.png)
+![image](https://user-images.githubusercontent.com/69168929/173514913-15e938be-2040-4d90-89ce-f57360a9d57b.png)
 
 <br clear="right"/>
 
@@ -112,8 +113,8 @@ The following displays and configurations have been confirmed as working by our 
 | Generic        | [0.96" 128x64 OLED] | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c` | Similar to the 32 pixel high OLED, just with more rows. Tested by @dwhinham.                                                                                             |
 | Generic        | [0.96" 128x64 OLED (SSD1312)] | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c`, `mirror = mirrored` | Similar to the 0.96" display above, except with a low vertical profile. Requires "mirrored" option to be set. Tested by @nikitalita. |
 | Raystar        | [REC002004B]        | `type = hd44780_4bit`, `width = 20`, `height = 4`                          | High-contrast 20x4 OLED display. Tested by @dwhinham.    
-| Waveshare        | [1.3" OLED Hat]        | `type = sh1106_i2c`, `width = 128`, `height = 64` , `i2c_lcd_address = 3c`, `mirror = mirrored`                          | Requires changes to the resistor to enable I2C as well as tying RST to VCC. To enable the buttons, traces should be cut and replaced. The placement of the original buttons conflicts with the i2s pins for the Audio  . Tested by @ahmadexp.       
-| Waveshare        | [2.23" OLED Hat]        | `type = ssd1306_i2c`, `width = 132`, `height = 32` , `i2c_lcd_address = 3c`, `mirror = mirrored`                          | Requires changes to the resistor to enable I2C. Latest kernel should be used in order to have the SSD1305 compatibility. Tested by @ahmadexp.                                                                                                            
+| Waveshare        | [1.3" OLED Hat]        | `type = sh1106_i2c`, `width = 128`, `height = 64` , `i2c_lcd_address = 3c`                                 | Requires changes to the resistor to enable I2C as well as tying RST to VCC. To enable the buttons, traces should be cut and replaced. The placement of the original buttons conflicts with the i2s pins for the Audio  . Tested by @ahmadexp.       
+| Waveshare        | [2.23" OLED Hat]        | `type = ssd1306_i2c`, `width = 132`, `height = 32` , `i2c_lcd_address = 3c`                               | Requires changes to the resistor to enable I2C. Latest kernel should be used in order to have the SSD1305 compatibility. Tested by @ahmadexp.                                                                                                            
 
 [1]: https://forum.arduino.cc/index.php?topic=442255.30
 [2]: https://www.totalphase.com/support/articles/200349176-7-bit-8-bit-and-10-bit-I2C-Slave-Addressing
