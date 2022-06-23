@@ -1,12 +1,31 @@
 On this page we'll provide some troubleshooting tips to help you try and find the cause of any problems when using mt32-pi. This helps us if it can prevent the need to open an issue unnecessarily, or it might help us understand your issue better if you have tried some of the procedures here.
 
-One of the most basic tests is to ensure that all of your hardware is working properly outside of mt32-pi by testing it under Linux. If similar unexpected behaviour is experienced under Linux, then the issue is most likely **not** with mt32-pi, and you will need to correct any hardware problems or replace faulty components.
+## Reading mt32-pi's logs
 
-## Raspberry Pi OS setup
+It can be very useful to see some logs when troubleshooting problems. Special debug builds of mt32-pi log messages to a framebuffer console that can seen via a monitor connected to the Raspberry Pi's HDMI port.
 
-We'll prepare a Linux environment on the Raspberry Pi running [Munt](https://github.com/munt/munt) that we can use to check behavior against mt32-pi.
+> ⚠️ **Note:** Release builds of mt32-pi do not output anything via HDMI for performance/latency reasons.
 
-1. Begin by preparing an SD card with a desktop-enabled edition of [Raspberry Pi OS](https://www.raspberrypi.org/downloads/raspberry-pi-os/) (formerly known as Raspbian). Ensure that you can reach the desktop and that you have internet connectivity.
+To see mt32-pi's logs, you can download and test a debug version as follows (note that you must have a GitHub account and be logged in):
+
+1. Go to the [Actions] area and find the workflow run corresponding to the latest release by typing `branch:vXX.YY.ZZ` into the search box. For example, to find the workflow run for v0.12.1, type `branch:v0.12.1`. Click the title of the result to visit the summary page.
+   - Alternatively, you may have been given a direct link to a specific test build during troubleshooting. In that case, use the link provided instead.
+2. In the "Artifacts" section near the bottom of the page, click on `kernels-hdmi` and download the ZIP archive. **Note that you must be logged in to GitHub to see the artifacts**.
+3. Extract the `kernel*.img` files from the archive and replace the kernels on the Raspberry Pi's SD card with the ones from this archive. These are the debug kernels with HDMI logging enabled. You may wish to back up the old kernels.
+4. Connect an HDMI monitor to the Raspberry Pi and start mt32-pi as usual. Make sure you connect the monitor **BEFORE** powering on the Raspberry Pi.
+5. You should see the message log scroll by as mt32-pi starts up.
+6. Check for any error messages that may be related to your problem. Take photos of any messages of interest and provide them to whoever may be helping with your issue.
+7. To revert to a non-debug build (recommended, as performance is lower with debug builds), you can download the `kernels` artifact (i.e. not `kernels-hdmi`) from the same summary page as before and simply replace the kernel files again. Alternatively, restore the kernel files from your backup.
+
+## Testing your hardware with Linux
+
+It may be useful to test that your hardware is working properly outside of mt32-pi by testing it under Linux. If similar unexpected behaviour is experienced under Linux, then the issue may not be with mt32-pi, and you will need to correct any hardware problems or replace faulty components.
+
+### Raspberry Pi OS setup
+
+We'll prepare a Linux environment on the Raspberry Pi running [Munt] that we can use to check behavior against mt32-pi.
+
+1. Begin by preparing an SD card with a desktop-enabled edition of [Raspberry Pi OS] (formerly known as Raspbian). Ensure that you can reach the desktop and that you have internet connectivity.
 2. Update your OS packages and reboot the Raspberry Pi by issuing the following commands in a terminal:
    ```
    $ sudo apt-get update
@@ -29,7 +48,7 @@ We'll prepare a Linux environment on the Raspberry Pi running [Munt](https://git
 5. If compilation was successful, you can now start Munt by running `mt32emu-qt`.
 6. Copy your `MT32_CONTROL.ROM` and `MT32_PCM.ROM` files somewhere convenient, and use the *Options -> ROM Configuration* menu to locate and enable them.
 
-### Setting up and testing a GPIO MIDI interface
+#### Setting up and testing a GPIO MIDI interface
 
 If you are trying to troubleshoot a GPIO MIDI interface, some further steps are required.
 N.B. USB MIDI interfaces should not require any further setup.
@@ -51,11 +70,11 @@ N.B. USB MIDI interfaces should not require any further setup.
    ```
    $ ./ttymidi -b 38400 -s /dev/ttyAMA0 -v
    ```
-4. Connect a MIDI source such as a keyboard to the GPIO MIDI input and play some notes, or play a song using a connected computer and MIDI player. Verify that the events appear correctly in the terminal. You could use a Windows PC with USB MIDI interface and [Pocket MIDI](https://www.morson.jp/pocketmidi-webpage/) to send MIDI notes by playing an on-screen keyboard. This way you can ensure that all key presses result in a corresponding *Note On* and *Note Off* pair. Try playing keys rapidly - if any *Note Off*s are missing, you probably have a hardware issue and missing/hanging notes will occur.
+4. Connect a MIDI source such as a keyboard to the GPIO MIDI input and play some notes, or play a song using a connected computer and MIDI player. Verify that the events appear correctly in the terminal. You could use a Windows PC with USB MIDI interface and [Pocket MIDI] to send MIDI notes by playing an on-screen keyboard. This way you can ensure that all key presses result in a corresponding *Note On* and *Note Off* pair. Try playing keys rapidly - if any *Note Off*s are missing, you probably have a hardware issue and missing/hanging notes will occur.
 
-## Testing with Munt
+### Testing with Munt
 
-If you want to test an I2S DAC, follow its documentation to get it working under Linux. However, you should only troubleshoot one thing at a time - i.e. if you're having MIDI issues, just use the Pi's headphone jack until you have resolved it.
+If you want to test an I²S DAC, follow its documentation to get it working under Linux. However, you should only troubleshoot one thing at a time - i.e. if you're having MIDI issues, just use the Pi's headphone jack until you have resolved it.
 
 With a MIDI interface connected and set up, and Munt running, you can test it with Munt as follows:
 
@@ -83,3 +102,8 @@ With a MIDI interface connected and set up, and Munt running, you can test it wi
    > **Note:** You will probably experience clicks/pops and very high latency with this far-from-ideal setup - this is **not** a Linux low-latency audio guide. We just want to get something fairly listenable for testing purposes. If you can assist with documenting a better JACK-based configuration, feel free to edit this wiki page. Also feel free to try other values if these ones give you problems - for me, it worked with some occasional clicks/pops on a Pi 3 B+. Your mileage may vary.
 8. If you're using the headphone jack, right-click the speaker at the top-right of the screen and set the output to *AV Jack*.
 9. Click *Start* and start your MIDI source. You should hear Munt making sound.
+
+[Actions]: https://github.com/dwhinham/mt32-pi/actions
+[Munt]: https://github.com/munt/munt
+[Pocket MIDI]: https://www.morson.jp/pocketmidi-webpage/
+[Raspberry Pi OS]: https://www.raspberrypi.org/downloads/raspberry-pi-os/
