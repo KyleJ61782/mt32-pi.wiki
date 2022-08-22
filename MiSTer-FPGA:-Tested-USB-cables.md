@@ -19,7 +19,7 @@ These cables have been tested with mt32-pi hardware that features a **female USB
 | [CY black right-angle A-A]                            |  20cm  |    ✔     | Tested by @darkymtp.                                                                              |
 | [deleyCON black/blue A-A]                             |  50cm  |    ❌     | I²C corruption. Tested by @anakin.                                                                |
 | [Delock 65341]/[Delock 65342] right-angle adaptors    |  N/A   |    ❌     | I²C corruption/OLED screen black when used to extend a cable. Tested by @ottj.                    |
-| [DTECH 0.25m USB 3.0 black A-A]                       |  25cm  |    ✔     | Sold by Amazon in at least Australia and US. Tested by @wizdude and @Dinierto.                    |
+| [DTECH 0.25m USB 3.0 black A-A]                       |  25cm  |    ✔     | Sold by Amazon in at least Australia and US. Tested by @wizdude and @Dinierto.  @Kreeblah had bootloops when using it for power.                    |
 | [Good Connections black A-A]                          |  50cm  |    ❌     | I²C corruption. Tested by @bzeiss.                                                                |
 | [iCAN USB 3.0 to USB-A 3.0 Cable]                     |  1.5ft |    ✔     | Tested by @sbugliarisi.                                                                |
 | [InLine USB 3.0 A-A (35203)]                          |  30cm  |    ✔     | Tested by @bzeiss.                                                                                |
