@@ -27,7 +27,7 @@ These cables have been tested with mt32-pi hardware that features a **female USB
 | [Innov8 blue A-A]                                     |  50cm  |    ✔     | Tested by @dwhinham.                                                                              |
 | [Innov8 white A-A]                                    |  30cm  |    ✔     | Tested by @dwhinham.                                                                              |
 | [Monoprice 15ft Extension Cable]                      |  15ft  |    ❌     | Long active extension cable. I²C corruption. Tested by @sbugliarisi.                            |
-| [MyCableMart USB 3.2 A-A]                             |  15cm  |    ✔     | Tested by @hernan43.                                                                              |
+| [MyCableMart USB 3.2 A-A]                             |  15cm  |    ✔     | Tested by @hernan43.  @Kreeblah experienced boot loops when using it for power.                                                                              |
 | [Tomost Short USB 3.0 A-A]                            |  20cm  |    ✔     | Sold by Amazon UK. Tested by @allyourbasekris and @zoopster.                                      |
 | [TUPower TP-U3-K55]                                   |  50cm  |    ❌     | Sold by Amazon DE. I²C corruption/OLED screen black. Power & I²S ok. Tested by @bzeiss.           |
 | [Ugreen 10369]                                        |  50cm  |    ❌     | Sold on Amazon US as "1.5ft". I²C corruption. Tested by @dwhinham.                                |
