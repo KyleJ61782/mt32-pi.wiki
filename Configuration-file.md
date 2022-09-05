@@ -163,24 +163,6 @@ sample_rate = 48000
 # Values: 2-2048 (256*)
 chunk_size = 256
 
-# Set address (hexadecimal) of I2C DAC control interface.
-#
-# This will be used for the initialization sequence (see below) if enabled.
-# You can find the address of your DAC by using the i2cdetect utility in Linux.
-#
-# Values: 00-80 (4c*)
-i2c_dac_address = 4c
-
-# Select an initialization sequence for the DAC.
-#
-# Some DACs require some initialization commands to be sent via I2C before they
-# will produce any sound.
-#
-# Values: none*, pcm51xx
-#
-# pcm51xx: for DACs based on PCM5121 or similar (e.g. PCM5141, PCM5242)
-i2c_dac_init = none
-
 # -----------------------------------------------------------------------------
 # Control options
 # -----------------------------------------------------------------------------
@@ -337,9 +319,10 @@ polyphony = 200
 # The following settings set the default parameters for FluidSynth's master
 # volume gain, reverb and chorus effects.
 #
-# Each setting can be overridden on a per-SoundFont basis by adding extra
-# sections, e.g. [fluidsynth.soundfont.x], where x is the zero-based index of
-# the SoundFont. See the next section for an example.
+# Each setting can be overridden on a per-SoundFont basis by creating a .cfg
+# file adjacent to the SoundFont file with the same name. For example,
+# when "foo.sf2" is loaded, mt32-pi will look for a file called "foo.cfg" and
+# apply any effects settings found inside it.
 #
 # Full descriptions and valid value ranges for each setting can be found in the
 # FluidSynth documentation: https://www.fluidsynth.org/api/fluidsettings.xml
@@ -356,26 +339,6 @@ chorus_depth = 8.0
 chorus_level = 2.0
 chorus_voices = 3
 chorus_speed = 0.3
-
-# -----------------------------------------------------------------------------
-# FluidSynth effects profile for SoundFont 0 (GeneralUser GS)
-# -----------------------------------------------------------------------------
-[fluidsynth.soundfont.0]
-
-# The following settings are recommended for GeneralUser GS by its author.
-gain = 0.2
-
-reverb = on
-reverb_damping = 0.19
-reverb_level = 0.5
-reverb_room_size = 0.7
-reverb_width = 0.75
-
-chorus = on
-chorus_depth = 4.5
-chorus_level = 0.5
-chorus_voices = 3
-chorus_speed = 0.35
 
 # -----------------------------------------------------------------------------
 # LCD/OLED display options
@@ -407,7 +370,10 @@ type = none
 # Note that not all dimension settings are valid; see documentation for valid
 # configurations for each LCD driver.
 #
-# Values: 20-128 (128*)
+# If set to 132, assume this display is an SSD1305 (see wiki).
+# Note: the correct settings for the SSD1305 may change in future.
+#
+# Values: 20-132 (128*)
 width = 128
 
 # Set the height of the LCD.
