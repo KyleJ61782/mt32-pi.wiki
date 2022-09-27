@@ -17,6 +17,7 @@
 - [[GY-PCM5102 DAC module]]
 
 ### [[📺 LCD and OLED displays|LCD and OLED displays]]
+- [[Hardware hacks|LCD and OLED displays: Hardware hacks]]
 
 ### [[🖧 Networking|Networking]]
 - [[RTP-MIDI (AppleMIDI)|Networking: RTP-MIDI (AppleMIDI)]]

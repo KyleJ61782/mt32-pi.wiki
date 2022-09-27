@@ -57,7 +57,9 @@ Currently, only 128x32 and 128x64 variants are supported. These displays can be 
 
 Some displays can be used with both I²C and SPI interfaces and may need to be reconfigured by setting some resistors on the back of the assembly. mt32-pi currently only supports I²C displays, so read your display's documentation to learn how to put it into I²C mode.
 
-This driver should also work with SSD1309 displays such as the [Diymore 2.42" OLED][2.42" OLED], but the display may need some small modifications to ensure it is in I²C mode, that the address is correct, and to deal with any reset signals.
+This driver is also reported to work with:
+- SSD1309 displays such as the [Diymore 2.42" OLED][2.42" OLED], but the display may need some [[hardware hacks|LCD and OLED displays: Hardware hacks]] to ensure it is in I²C mode, that the address is correct, and to deal with any reset signals.
+- SSD1305 displays such as the [Waveshare 1.3" OLED HAT] by setting a magic `width` value of 132. Again, [[hardware hacks|LCD and OLED displays: Hardware hacks]] may be required.
 
 <br clear="right"/>
 
@@ -69,9 +71,11 @@ This controller is very similar to the SSD1306 and is found in the larger 1.3" m
 
 Again, these devices usually have an I²C address of `0x3c`.
 
+<br clear="right"/>
+
 ## A note on "8-bit" I²C addresses
 
-The valid 7-bit address range for an I²C device is from `0x08` to `0x77` inclusive [[2]]. Some OLED screens may be marked with a silkscreen or have documentation showing I²C addresses outside of this range, e.g `0x78` or `0x7a`.
+The valid 7-bit address range for an I²C device is from `0x08` to `0x77` inclusive [[1]]. Some OLED screens may be marked with a silkscreen or have documentation showing I²C addresses outside of this range, e.g `0x78` or `0x7a`.
 
 This is simply because the manufacturer has (mistakenly) added the read/write bit to the end of the 7-bit address in the least-significant position, making it 8 bits. This bit is not really part of the address. If the address given by the manufacturer falls outside of the `0x08` to `0x77` range, then the correct address for use in the configuration file can be found by shifting this value one bit to the right (e.g. in a programmer's calculator).
 
@@ -79,45 +83,26 @@ To use our examples above:
 - `(0x78 >> 1) == 0x3c`
 - `(0x7a >> 1) == 0x3d`
 
-### Getting the Waveshare 1.3inch OLED hat to work
-
-These hats offer a nice control interface and display that is sized to a Pi Zero. Unfortunately, they require some hardware modification to work on the MT32-pi lite.
-
-First, you need to move the 5 resistors to the i2c state as it is shown in the table printed on the back of the HAT (DIN, CLK, DC, CS and BS1 resistors need to be repositions). In addition, you need to tie the reset pin to high (VCC) which was the reason for why the display was not working on the I2C mode. Also, adding a pair of 4.7k pull up resistors will assure the functionality of the display flawlessly. Now, in order to get the buttons work, you cannot simply remap them in software and get them work, rather you have to cut the traces and rewire them other compatible pins. This is due to the fact that the existing pins used on the hat for buttons are used for I2S communication between the mt32-pi and the MiSTer. Here is a picture of a modified hat to get it work.
-
-![Waveshare 1.3 OLED Hat on the MT32-Pi Lite](https://user-images.githubusercontent.com/69168929/173514494-91f1642f-3b95-45cd-9f63-c713718e19b0.png)
-
-![Waveshare 1.3 OLED Hat Mods to Support i2c and MT32-Pi](https://user-images.githubusercontent.com/69168929/173514324-9b6370c9-c59d-4b2e-b881-173e609d3f17.png)
-
-### Getting the Waveshare 2.23 inch OLED hat to work
-This hat offer a large 128x32 OLED display that is sized to a Pi Zero. You need to modify the resistors on the back to make work with i2c as it is shown.
-
-![image](https://user-images.githubusercontent.com/69168929/173514833-f5a9453a-6b0b-44fa-a96e-5ebaccf8b13d.png)
-
-Subsequently you need make some changes to the driver (which I already applied them as a git pull) and make sure you choose the 132x32 resolution in the config file. Here is the display working on the MT32-Pi Lite.
-
-![image](https://user-images.githubusercontent.com/69168929/173514913-15e938be-2040-4d90-89ce-f57360a9d57b.png)
-
-<br clear="right"/>
-
 ## Compatibility
 
 The following displays and configurations have been confirmed as working by our testers. Please note the necessary configuration file options.
 
-| Manufacturer   | Device              | Config file options                                                        | Comments                                                                                                                                                                 |
-|----------------|---------------------|----------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| BuyDisplay.com | [2002-1 Series]     | `type = hd44780_i2c`, `width = 20`, `height = 2`, `i2c_lcd_address = 27`   | Very bright and inexpensive 20x2 LCD. Tested by @dwhinham.                                                                                                               |
-| Diymore        | [1.3" OLED]         | `type = sh1106_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c`  | Small 128x64 OLED. Widely available on AliExpress and eBay. Tested by @dwhinham.                                                                                         |
-| Diymore        | [2.42" OLED]        | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c` | Large 128x64 OLED. Requires modifications: R4 removed, R3 shorted, R5 shorted, DC tied to GND, RES tied to VCC via a 10K pull-up resistor and to GND through a 1uF cap [[1]]. Tested by @flynnsbit and @callanbrown [[2]]. |
-| Generic        | [0.91" 128x32 OLED] | `type = ssd1306_i2c`, `width = 128`, `height = 32`, `i2c_lcd_address = 3c` | Extremely cheap yet nice and bright mini OLED. Widely available on AliExpress and eBay. Tested by @dwhinham.                                                             |
-| Generic        | [0.96" 128x64 OLED] | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c` | Similar to the 32 pixel high OLED, just with more rows. Tested by @dwhinham.                                                                                             |
-| Generic        | [0.96" 128x64 OLED (SSD1312)] | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c`, `mirror = mirrored` | Similar to the 0.96" display above, except with a low vertical profile. Requires "mirrored" option to be set. Tested by @nikitalita. |
-| Raystar        | [REC002004B]        | `type = hd44780_4bit`, `width = 20`, `height = 4`                          | High-contrast 20x4 OLED display. Tested by @dwhinham.    
-| Waveshare        | [1.3" OLED Hat]        | `type = sh1106_i2c`, `width = 128`, `height = 64` , `i2c_lcd_address = 3c`                                 | Requires changes to the resistor to enable I2C as well as tying RST to VCC. To enable the buttons, traces should be cut and replaced. The placement of the original buttons conflicts with the i2s pins for the Audio  . Tested by @ahmadexp.       
-| Waveshare        | [2.23" OLED Hat]        | `type = ssd1306_i2c`, `width = 132`, `height = 32` , `i2c_lcd_address = 3c`                               | Requires changes to the resistor to enable I2C. Latest kernel should be used in order to have the SSD1305 compatibility. Tested by @ahmadexp.                                                                                                            
+| Manufacturer   | Device                        | Config file options                                                                             | Comments                                                                                                                                                                                                                          |
+|----------------|-------------------------------|-------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BuyDisplay.com | [2002-1 Series]               | `type = hd44780_i2c`, `width = 20`, `height = 2`, `i2c_lcd_address = 27`                        | Very bright and inexpensive 20x2 LCD. Tested by @dwhinham.                                                                                                                                                                        |
+| Diymore        | [1.3" OLED]                   | `type = sh1106_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c`                       | Small 128x64 OLED. Widely available on AliExpress and eBay. Tested by @dwhinham.                                                                                                                                                  |
+| Diymore        | [2.42" OLED]                  | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c`                      | Large 128x64 OLED. Requires modifications: R4 removed, R3 shorted, R5 shorted, DC tied to GND, RES tied to VCC via a 10K pull-up resistor and to GND through a 1uF cap [[2]]. Tested by @flynnsbit and @callanbrown [[3]].        |
+| Generic        | [0.91" 128x32 OLED]           | `type = ssd1306_i2c`, `width = 128`, `height = 32`, `i2c_lcd_address = 3c`                      | Extremely cheap yet nice and bright mini OLED. Widely available on AliExpress and eBay. Tested by @dwhinham.                                                                                                                      |
+| Generic        | [0.96" 128x64 OLED]           | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c`                      | Similar to the 32 pixel high OLED, just with more rows. Tested by @dwhinham.                                                                                                                                                      |
+| Generic        | [0.96" 128x64 OLED (SSD1312)] | `type = ssd1306_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c`, `mirror = mirrored` | Similar to the 0.96" display above, except with a low vertical profile. Requires "mirrored" option to be set. Tested by @nikitalita.                                                                                              |
+| Raystar        | [REC002004B]                  | `type = hd44780_4bit`, `width = 20`, `height = 4`                                               | High-contrast 20x4 OLED display. Tested by @dwhinham.                                                                                                                                                                             |
+| Waveshare      | [Waveshare 1.3" OLED HAT]     | `type = sh1106_i2c`, `width = 128`, `height = 64`, `i2c_lcd_address = 3c`                       | Requires changes to the resistors to enable I²C as well as tying RST to VCC. To enable the buttons, traces should be cut and replaced (the original button pinout conflicts with the I²S signals for audio). Tested by @ahmadexp. |
+| Waveshare      | [Waveshare 2.23" OLED HAT]    | `type = ssd1306_i2c`, `width = 132`, `height = 32` , `i2c_lcd_address = 3c`                     | Requires changes to the resistors to enable I²C. Uses the magic `width` value of 132 to enable the SSD1305 using the `ssd1306_i2c` driver. Tested by @ahmadexp.                                                                   |
 
-[1]: https://forum.arduino.cc/index.php?topic=442255.30
-[2]: https://www.totalphase.com/support/articles/200349176-7-bit-8-bit-and-10-bit-I2C-Slave-Addressing
+[1]: https://www.totalphase.com/support/articles/200349176-7-bit-8-bit-and-10-bit-I2C-Slave-Addressing
+[2]: https://forum.arduino.cc/index.php?topic=442255.30
+[3]: https://twitter.com/callanbrown/status/1374011010860916741
+
 [0.91" 128x32 OLED]: https://www.aliexpress.com/item/32661842518.html
 [0.96" 128x64 OLED]: https://www.aliexpress.com/item/32233334632.html
 [0.96" 128x64 OLED (SSD1312)]: https://www.aliexpress.com/item/1005003749452625.html
@@ -126,7 +111,6 @@ The following displays and configurations have been confirmed as working by our 
 [2002-1 Series]: https://www.buydisplay.com/character-lcd-display-module/20x2-character
 [I²C displays]: https://www.aliexpress.com/wholesale?&SearchText=i2c+hd44780
 [I²C adaptors]: https://www.aliexpress.com/wholesale?SearchText=PCF8574+i2c+adapter
-[1.3" OLED Hat]: https://www.waveshare.com/wiki/1.3inch_OLED_HAT
-[2.23" OLED Hat]: https://www.waveshare.com/wiki/2.23inch_OLED_HAT
 [REC002004B]: https://www.raystar-optronics.com/oled-character-display-module/REC002004B.html
-[2]: https://twitter.com/callanbrown/status/1374011010860916741
+[Waveshare 1.3" OLED HAT]: https://www.waveshare.com/wiki/1.3inch_OLED_HAT
+[Waveshare 2.23" OLED HAT]: https://www.waveshare.com/wiki/2.23inch_OLED_HAT
