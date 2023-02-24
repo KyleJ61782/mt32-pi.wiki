@@ -2,10 +2,6 @@
 
 <h3 align="center" margin>
     <img width="80%" title="mt32-pi - Baremetal synthesizer system" src="https://github.com/dwhinham/mt32-pi/raw/master/images/mt32pi_logo.svg">
-    <br><br>
-    🚧 This wiki is a work-in-progress, and needs your help. 🚧
-    <br>
-    🚧 Please feel free to add new pages or improve existing ones! 🚧
 </h3>
 
 ---
