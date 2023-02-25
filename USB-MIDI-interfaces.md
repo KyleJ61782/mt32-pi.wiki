@@ -1,31 +1,46 @@
 USB MIDI interfaces are commonly used to send and receive MIDI data from a modern PC. You can also use a USB MIDI interface to receive data on mt32-pi.
 
+Additionally, many USB MIDI controller keyboards are available which you can connect directly to the Raspberry Pi for playing live.
+
 ## Compatibility
 
-If you want to receive MIDI on the Pi using a USB MIDI interface, any class-compliant interface should work fine. If the interface works on Windows or Linux PCs without requiring any drivers, there's a high chance it will work with mt32-pi.
+If you want to receive MIDI on the Pi using a USB MIDI interface or controller, any class-compliant device should work fine. If the device works on Windows or Linux PCs without requiring any drivers, there's a high chance it will work with mt32-pi.
 
 If you're shopping for a USB MIDI interface, the following devices have been confirmed as working properly (or not) by our testers. Feel free to contribute test results with your own MIDI interfaces and we can list known working ones!
 
-| Manufacturer  | Device                 | Send* | Receive† | Comments                                                                                                                                                                                                                                                                                           |
-|---------------|------------------------|:-----:|:--------:|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| AZSMZ         | [USB MIDI Converter]   |   ❓   |   ✔/❌    | 1 in, 1 out; female DIN sockets. Received notes and passed to pi but sounded incorrect. I assume it was missing SysEx. Tested by @cturczynskyj.                                                                                                                                                    |
-| iConnectivity | [mio]                  |   ❓   |    ✔     | 1 in, 1 out; male DIN plugs. May need [power-up delay](#power-up-delay). Tested by @sdstrowes.                                                                                                                                                                                                     |
-| IK Multimedia | [iRig MIDI 2]          |   ❓   |    ✔     | 1 in, 1 out, 1 thru; female DIN sockets. Tested by @lucjanssen.                                                                                                                                                                                                                                    |
-| M-Audio       | [MIDISport 1x1]        |   ✔   |    ✔     | 1 in, 1 out; female DIN sockets. Tested by @nswaldman.                                                                                                                                                                                                                                             |
-| M-Audio       | [Uno]                  |   ✔   |   ✔/❌    | 1 in, 1 out; male DIN plugs. May need [power-up delay](#power-up-delay). Some serial number ranges may be [defective and subject to a product recall][Uno recall], others may simply be incompatible for receiving with the Pi. Tested by @dwhinham.                                               |
-| Midiman       | MIDISport 1x1          |   ❓   |    ❌     | 1 in, 1 out; female DIN sockets. This is an older MIDISport with Midiman labeling. Would not respond to any MIDI input. No lights turned on either. Adding [power-up delay](#power-up-delay) had no effect. Testing in Raspbian I had to apt install midisport-firmware to get it to work. Tested by @cturczynskyj. |
-| Miditech      | [MIDIFace II THRU 1x1] |   ❓   |    ✔     | 1 in, 1 out, 1 thru; female DIN sockets. Tested by @cturczynskyj.                                                                                                                                                                                                                                  |
-| Roland        | [UM-1EX]               |   ✔   |    ❓     | 1 in, 1 out; male DIN plugs. Tested by @Higgy69.                                                                                                                                                                                                                                                   |
-| Roland        | [UM-ONE mk2]           |   ✔   |    ✔     | 1 in, 1 out; male DIN plugs. Tested by @nswaldman.                                                                                                                                                                                                                                                 |
-| Yamaha        | [UX16]                 |   ❓   |    ❌     | Discontinued. Not class compliant. Tested by @jake_worrell.                                                                                                                                                                                                                                        |
+### Interfaces and cables
 
-### Notes
-- __*__ The **Send** column indicates that the device has been tested for **sending** data to mt32-pi (i.e. the **USB connection is made with a PC** or other device).
-- __†__ The **Receive** column indicates that the device has been tested for **receiving** data (the **USB connection is made with the Raspberry Pi**).
+| Manufacturer  | Device                 | PC send* | mt32-pi receive† | Comments                                                                                                                                                                                                                                                                                                            |
+|---------------|------------------------|:--------:|:----------------:|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| AZSMZ         | [USB MIDI Converter]   |    ❓     |       ✔/❌        | 1 in, 1 out; female DIN sockets. Received notes and passed to Pi but sounded incorrect. I assume it was missing SysEx. Tested by @cturczynskyj.                                                                                                                                                                     |
+| iConnectivity | [mio]                  |    ❓     |        ✔         | 1 in, 1 out; male DIN plugs. May need [power-up delay](#power-up-delay). Tested by @sdstrowes.                                                                                                                                                                                                                      |
+| IK Multimedia | [iRig MIDI 2]          |    ❓     |        ✔         | 1 in, 1 out, 1 thru; female DIN sockets. Tested by @lucjanssen.                                                                                                                                                                                                                                                     |
+| M-Audio       | [MIDISport 1x1]        |    ✔     |        ✔         | 1 in, 1 out; female DIN sockets. Tested by @nswaldman.                                                                                                                                                                                                                                                              |
+| M-Audio       | [Uno]                  |    ✔     |       ✔/❌        | 1 in, 1 out; male DIN plugs. May need [power-up delay](#power-up-delay). Some serial number ranges may be [defective and subject to a product recall][Uno recall], others may simply be incompatible for receiving with the Pi. Tested by @dwhinham.                                                                |
+| Midiman       | MIDISport 1x1          |    ❓     |        ❌         | 1 in, 1 out; female DIN sockets. This is an older MIDISport with Midiman labeling. Would not respond to any MIDI input. No lights turned on either. Adding [power-up delay](#power-up-delay) had no effect. Testing in Raspbian I had to apt install midisport-firmware to get it to work. Tested by @cturczynskyj. |
+| Miditech      | [MIDIFace II THRU 1x1] |    ❓     |        ✔         | 1 in, 1 out, 1 thru; female DIN sockets. Tested by @cturczynskyj.                                                                                                                                                                                                                                                   |
+| Roland        | [UM-1EX]               |    ✔     |        ❓         | 1 in, 1 out; male DIN plugs. Tested by @Higgy69.                                                                                                                                                                                                                                                                    |
+| Roland        | [UM-ONE mk2]           |    ✔     |        ✔         | 1 in, 1 out; male DIN plugs. Tested by @nswaldman.                                                                                                                                                                                                                                                                  |
+| Yamaha        | [UX16]                 |    ❓     |        ❌         | Discontinued. Not class compliant. Tested by @jake_worrell.                                                                                                                                                                                                                                                         |
 
-## Power-up delay
+#### Notes
+- __*__ The **PC send** column indicates that the device has been tested for **sending** data to mt32-pi (i.e. the **USB connection is made with a PC** or other device).
+- __†__ The **mt32-pi Receive** column indicates that the device has been tested for **receiving** data (the **USB connection is made with the Raspberry Pi**).
 
-If you are trying to use a class-compliant USB MIDI interface and it doesn't seem to work or only works in certain ports, it may need some extra time to power up.
+### MIDI keyboards/controllers
+
+| Manufacturer | Device                 | Working? | Comments                                                                     |
+|--------------|------------------------|:--------:|------------------------------------------------------------------------------|
+| Arturia      | [KeyLab 61] (original) |    ✔     | Requires [USB boost](#USB-boost) to avoid dropped data. Tested by @LuckyNES. |
+| Novation     | [Launchkey Mini]       |    ✔     | Tested by @dwhinham.                                                         |
+
+## Troubleshooting
+
+If you are trying to use a class-compliant USB MIDI interface and it doesn't seem to work reliably or only works in certain ports, there are a couple of things you can try.
+
+### Power-up delay
+
+The device may need some extra time to power up.
 
 Try editing your `cmdline.txt` on the SD card to add `usbpowerdelay=2000` to the end of the first line, i.e. so that it reads:
 ```
@@ -36,9 +51,20 @@ This sets the number of milliseconds to wait between powering on the device and 
 
 If this works, you can try lowering it in increments to optimize startup time.
 
+### USB boost
+
+The device may need slightly faster handling of USB bulk transactions in order to avoid lost MIDI events. If you frequently encounter stuck notes or missed key-presses, try this option.
+
+Edit your `cmdline.txt` on the SD card to add `usbboost=true` to the end of the first line, i.e. so that it reads:
+```
+fast=true usbboost=true
+```
+
+This option may put more load on the system. It is currently unknown if this will have any consequences for audio quality or performance.
+
 ## Cheap/generic USB interfaces
 
-[<img width="280rem" align="right" src="images/generic_usb_midi.jpg">](images/generic_usb_midi.jpg)
+[<img width="280rem" align="right" src="images/generic_usb_midi.png">](images/generic_usb_midi.png)
 
 If you are looking to purchase a USB MIDI interface, it is **strongly recommended** that you avoid no-name cheap interfaces. Don't be tempted by their cheap price. The device pictured on the right is still widely available from online sellers, and is particularly notorious for its poor quality.
 
@@ -71,3 +97,6 @@ Otherwise, consider purchasing a MIDI interface from a trusted manufacturer.
 [Uno recall]: https://web.archive.org/web/20100324020051/http://www.m-audio.com/index.php?do=support.faq&ID=5f6baafd6de1313d0541d78b021b2da1
 [Uno]: https://m-audio.com/products/view/uno
 [UX16]: https://uk.yamaha.com/en/products/musical_instruments/keyboards/accessories/ux1
+
+[KeyLab 61]: https://www.arturia.com/products/keylab61/resources
+[Launchkey Mini]: https://novationmusic.com/en/keys/launchkey-mini
