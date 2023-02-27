@@ -4,8 +4,7 @@ Controls are enabled by setting the `scheme` option in the `[control]` section o
 
 ## Control schemes
 
-Currently, two "simple" control schemes are implemented. An MT-32-style 10-button scheme is planned, which may or may not make use of a GPIO port expander.
-The following schemes will eventually gain additional actions through combinations or long-presses. A menu system and other interactive controls are also planned for future versions.
+Currently, two "simple" control schemes are implemented. The following schemes will eventually gain additional actions through combinations or long-presses. A menu system and other interactive controls are also planned for future versions.
 
 ### `simple_buttons`
 
