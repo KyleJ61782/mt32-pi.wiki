@@ -1,7 +1,7 @@
 ## Welcome to the mt32-pi wiki!
 
 <h3 align="center" margin>
-    <img width="80%" title="mt32-pi - Baremetal synthesizer system" src="https://github.com/dwhinham/mt32-pi/raw/master/images/mt32pi_logo.svg">
+    <img width="80%" title="mt32-pi - Baremetal synthesizer system" src="https://github.com/dwhinham/mt32-pi/raw/main/images/mt32pi_logo.svg">
 </h3>
 
 ---
