@@ -1,4 +1,4 @@
-The quickest way to get up and running with MiSTer FPGA is to use the new interactive [mt32-pi installer script](https://github.com/dwhinham/mt32-pi/tree/master/scripts).
+The quickest way to get up and running with MiSTer FPGA is to use the new interactive [mt32-pi installer script](https://github.com/dwhinham/mt32-pi/tree/main/scripts).
 
 Otherwise, for a manual installation, follow the [quick-start guide in the main README](https://github.com/dwhinham/mt32-pi#-quick-start-guide), but ignore the last two steps regarding MIDI and audio connections.
 

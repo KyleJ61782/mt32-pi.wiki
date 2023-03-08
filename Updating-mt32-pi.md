@@ -6,7 +6,7 @@ This is **NEVER** recommended, because the configuration files will be overwritt
 
 ## Automatic update
 
-<a href="https://github.com/dwhinham/mt32-pi/blob/master/images/mt32pi_updater.gif?raw=1"><img title="mt32pi_updater.py in action." width="400rem" align="right" src="https://github.com/dwhinham/mt32-pi/blob/master/images/mt32pi_updater.gif?raw=1"></a>
+<a href="https://github.com/dwhinham/mt32-pi/raw/main/images/mt32pi_updater.gif"><img title="mt32pi_updater.py in action." width="400rem" align="right" src="https://github.com/dwhinham/mt32-pi/raw/main/images/mt32pi_updater.gif"></a>
 
 Some [scripts] are available that assist with installing and updating mt32-pi, which can be run from a Linux PC or MiSTer FPGA system. The updater script aims to preserve all your settings and safely upgrade the rest of the system.
 
@@ -44,5 +44,5 @@ Read the [changelog] to see what's new since the old version. The changelog ofte
 5. Repeat step 4 for `config.txt` and `wpa_supplicant.cfg`. These two files will rarely change, but the changelog will say so if they do.
 6. Test mt32-pi. If something isn't working, check the config files for typos you may have introduced during your edits. If all else fails, either restore your backup and try again, or perform a clean installation of the latest version following the [quick-start guide in the main README](https://github.com/dwhinham/mt32-pi#-quick-start-guide).
 
-[Changelog]: https://github.com/dwhinham/mt32-pi/blob/master/CHANGELOG.md
-[scripts]: https://github.com/dwhinham/mt32-pi/tree/master/scripts
+[Changelog]: https://github.com/dwhinham/mt32-pi/blob/main/CHANGELOG.md
+[scripts]: https://github.com/dwhinham/mt32-pi/tree/main/scripts
