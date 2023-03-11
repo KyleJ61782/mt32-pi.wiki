@@ -33,6 +33,7 @@ If you're shopping for a USB MIDI interface, the following devices have been con
 |--------------|------------------------|:--------:|------------------------------------------------------------------------------|
 | Arturia      | [KeyLab 61] (original) |    ✔     | Requires [USB boost](#USB-boost) to avoid dropped data. Tested by @LuckyNES. |
 | Novation     | [Launchkey Mini]       |    ✔     | Tested by @dwhinham.                                                         |
+| iRig         | [Keys Pro]             |    ✔     | Tested by @danbee.                                                           |
 
 ## Troubleshooting
 
@@ -100,3 +101,4 @@ Otherwise, consider purchasing a MIDI interface from a trusted manufacturer.
 
 [KeyLab 61]: https://www.arturia.com/products/keylab61/resources
 [Launchkey Mini]: https://novationmusic.com/en/keys/launchkey-mini
+[Keys Pro]: https://www.ikmultimedia.com/products/irigkeyspro/
