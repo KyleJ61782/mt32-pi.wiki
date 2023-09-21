@@ -51,4 +51,4 @@ None of the following SoundFonts seem perfect, but may get you close enough.
 
 - [OmegaGMGS2 by Ricsim78](https://musescore.org/en/node/109371)
 - [Phoenix GS/XG/GM2/MT-32 by Jexu](https://musical-artifacts.com/artifacts/1356)
-- [Yamaha XG Sound Set Ver. 2.0 by Logue](https://logue.dev/smfplayer.js/Yamaha%20XG%20Sound%20Set%20Ver.2.0.sf2)
+- [Yamaha XG Sound Set Ver. 2.0 by Logue](https://github.com/logue/sf2synth.js/raw/develop/public/Yamaha%20XG%20Sound%20Set%20Ver.2.0.sf2)
