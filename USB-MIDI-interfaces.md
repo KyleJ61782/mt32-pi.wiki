@@ -22,7 +22,6 @@ If you're shopping for a USB MIDI interface, the following devices have been con
 | Roland        | [UM-1EX]               |    ✔     |        ❓         | 1 in, 1 out; male DIN plugs. Tested by @Higgy69.                                                                                                                                                                                                                                                                    |
 | Roland        | [UM-1G]                |    ✔     |        ✔         | 1 in, 1 out; male DIN plugs. Tested by @kuroken.                                                                                                                                                                                                                                                                  |
 | Roland        | [UM-ONE mk2]           |    ✔     |        ✔         | 1 in, 1 out; male DIN plugs. Tested by @nswaldman.                                                                                                                                                                                                                                                                  |
-
 | Yamaha        | [UX16]                 |    ❓     |        ❌         | Discontinued. Not class compliant. Tested by @jake_worrell.                                                                                                                                                                                                                                                         |
 
 #### Notes
@@ -96,6 +95,7 @@ Otherwise, consider purchasing a MIDI interface from a trusted manufacturer.
 [MIDISport 1x1]: https://m-audio.com/products/view/midisport-1x1
 [mio]: https://www.iconnectivity.com/products/midi/mio
 [UM-1EX]: https://www.roland.com/global/products/um-1ex/
+[UM-1G]: https://www.roland.com/global/products/um-1g/
 [UM-ONE mk2]: https://www.roland.com/global/products/um-one_mk2/
 [Uno recall]: https://web.archive.org/web/20100324020051/http://www.m-audio.com/index.php?do=support.faq&ID=5f6baafd6de1313d0541d78b021b2da1
 [Uno]: https://m-audio.com/products/view/uno
