@@ -30,12 +30,12 @@ If you're shopping for a USB MIDI interface, the following devices have been con
 
 ### MIDI keyboards/controllers
 
-| Manufacturer | Device                 | Working? | Comments                                                                     |
-|--------------|------------------------|:--------:|------------------------------------------------------------------------------|
-| Arturia      | [KeyLab 61] (original) |    ✔     | Requires [USB boost](#USB-boost) to avoid dropped data. Tested by @LuckyNES. |
-| Novation     | [Launchkey Mini]       |    ✔     | Tested by @dwhinham.                                                         |
-| iRig         | [Keys Pro]             |    ✔     | Tested by @danbee.                                                           |
-
+| Manufacturer | Device                  | Working? | Comments                                                                     |
+|--------------|-------------------------|:--------:|------------------------------------------------------------------------------|
+| Arturia      | [KeyLab 61] (original)  |    ✔     | Requires [USB boost](#USB-boost) to avoid dropped data. Tested by @LuckyNES. |
+| Novation     | [Launchkey Mini]        |    ✔     | Tested by @dwhinham.                                                         |
+| iRig         | [Keys Pro]              |    ✔     | Tested by @danbee.                                                           |
+| M-AUDIO      | [Keystation Mini 32 MK3]|    ✔     | Tested by @kuroken.                                                          |
 ## Troubleshooting
 
 If you are trying to use a class-compliant USB MIDI interface and it doesn't seem to work reliably or only works in certain ports, there are a couple of things you can try.
@@ -104,3 +104,4 @@ Otherwise, consider purchasing a MIDI interface from a trusted manufacturer.
 [KeyLab 61]: https://www.arturia.com/products/keylab61/resources
 [Launchkey Mini]: https://novationmusic.com/en/keys/launchkey-mini
 [Keys Pro]: https://www.ikmultimedia.com/products/irigkeyspro/
+[Keystation Mini 32 MK3]: https://m-audio.com/keystation-mini32-mk3
