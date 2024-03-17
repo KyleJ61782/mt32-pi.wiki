@@ -63,5 +63,5 @@ It may be useful to create scripts (e.g. a DOS batch file) that send mt32-pi ROM
 If you add a [[control surface]] to your Raspberry Pi, ROM sets can be switched using Button 2.
 
 [Munt]: https://github.com/munt/munt
-[MT-32 game compatibility list]: https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#IBM_PC_compatibles
+[MT-32 game compatibility list]: https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games
 [Roland MT-32]: https://en.wikipedia.org/wiki/Roland_MT-32
