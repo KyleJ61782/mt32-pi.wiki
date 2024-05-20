@@ -40,7 +40,7 @@ The following models of DAC have been confirmed as working by our testers. Pleas
 [DAC+ ADC]: https://www.hifiberry.com/shop/boards/hifiberry-dac-adc/
 [digital-to-analog converter]: https://en.wikipedia.org/wiki/Digital-to-analog_converter
 [GY-PCM5102]: https://www.aliexpress.com/item/4000049720221.html
-[MAX98357]: https://nl.aliexpress.com/item/1005004280540810.html
+[MAX98357]: https://www.aliexpress.com/item/1005004280540810.html
 [HiFi DAC HAT]: https://www.amazon.com/gp/product/B07D13QWV9/
 [mt32-pi-midi-hat]: https://github.com/chris-jh/mt32-pi-midi-hat
 [Pi-DAC Pro]: https://web.archive.org/web/20191126140807/http://iqaudio.co.uk/hats/47-pi-dac-pro.html
