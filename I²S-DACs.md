@@ -45,6 +45,6 @@ The following models of DAC have been confirmed as working by our testers. Pleas
 [mt32-pi-midi-hat]: https://github.com/chris-jh/mt32-pi-midi-hat
 [Pi-DAC Pro]: https://web.archive.org/web/20191126140807/http://iqaudio.co.uk/hats/47-pi-dac-pro.html
 [Pi-Fi DAC+ v2.0]: https://www.aliexpress.com/item/32872005777.html
-[PI-MIDI]: https://www.arananet.net/pedidos/product/pi-midi-a-baremetal-mt32-emulator-using-raspberry-pi3
+[PI-MIDI]: https://www.arananet.net/pedidos/product/pi-midi-1-3-a-baremetal-mt32-emulator-using-raspberry-pi
 [Pisound]: https://blokas.io/pisound/
 [WM8960 Audio HAT]: https://www.waveshare.com/wm8960-audio-hat.htm
