@@ -4,11 +4,11 @@ On this page you can find some useful utilities for controlling mt32-pi by sendi
 
 These utilities have been written with mt32-pi in mind and offer specific commands/options to control mt32-pi's features.
 
-| Name              | Platform(s)             | Comments                                                           |
-|-------------------|-------------------------|--------------------------------------------------------------------|
-| [mpuctl]          | MS-DOS                  | Included with the MiSTer FPGA project, aimed at AO486 users.       |
-| [mt32-pi-control] | Amiga, Atari ST, MS-DOS | Has some nice features for sending SC-55 graphics from .BMP files. |
-| [RaspMIDI]        | Amiga                   | Graphical tool for Workbench built with MUI.                       |
+| Name              | Platform(s)                             | Comments                                                           |
+|-------------------|-----------------------------------------|--------------------------------------------------------------------|
+| [mpuctl]          | MS-DOS                                  | Included with the MiSTer FPGA project, aimed at AO486 users.       |
+| [mt32-pi-control] | Amiga, Atari ST, MS-DOS, Linux, Windows | Has some nice features for sending SC-55 graphics from .BMP files. |
+| [RaspMIDI]        | Amiga                                   | Graphical tool for Workbench built with MUI.                       |
 
 ## Generic SysEx utilities
 
