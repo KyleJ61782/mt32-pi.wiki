@@ -1,3 +1,4 @@
+# Dale's original message
 mt32-pi is a free and open-source project, and always will be. I work on it in my spare time as a hobby, because I enjoy writing software and I love music-related projects!
 
 The difference between this project and my other work is that this one requires hardware for testing existing functionality and developing new features - hardware that must be purchased. Sometimes, this hardware fails or gets worn out and must be replaced. Therefore, mt32-pi requires time and money to keep moving forward.
